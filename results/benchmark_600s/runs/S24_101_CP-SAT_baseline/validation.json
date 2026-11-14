@@ -1,0 +1,18 @@
+{
+  "valid": true,
+  "errors": [],
+  "not_checked": [
+    "electives",
+    "individual_choice",
+    "asynchronous_or_different_subject_groups",
+    "partial_subject_splitting",
+    "alternating_weeks",
+    "travel_time",
+    "textbook_weight",
+    "within_lesson_screen_time",
+    "full_sanitary_audit",
+    "medical_or_pedagogical_effectiveness"
+  ],
+  "lesson_count": 840,
+  "class_lesson_count": 720
+}

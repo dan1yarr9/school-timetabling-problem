@@ -1,0 +1,77 @@
+{
+  "policy": {
+    "start_at_first_period": true
+  },
+  "constraint": "o[c,d,P1] = 1 for every class and active day",
+  "solver_seed": 17,
+  "workers": {
+    "CP-SAT": 4,
+    "SCIP": 1
+  },
+  "final_time_limit": 600,
+  "baseline": "stop at first feasible solution, maximum 600 seconds",
+  "final_runs": [
+    {
+      "instance": "S6_202",
+      "backend": "CP-SAT",
+      "mode": "baseline"
+    },
+    {
+      "instance": "S6_202",
+      "backend": "CP-SAT",
+      "mode": "optimization"
+    },
+    {
+      "instance": "S6_101",
+      "backend": "SCIP",
+      "mode": "baseline"
+    },
+    {
+      "instance": "S6_101",
+      "backend": "SCIP",
+      "mode": "optimization"
+    },
+    {
+      "instance": "S6_101",
+      "backend": "CP-SAT",
+      "mode": "optimization"
+    },
+    {
+      "instance": "S6_303",
+      "backend": "CP-SAT",
+      "mode": "optimization"
+    }
+  ],
+  "inputs": {
+    "S6_101": {
+      "path": "data/start_p1_study/instances/S6_101.json",
+      "input_hash": "9d9396c5f93e12ea9cb486eacf8ba79af8addcb59163db7a30a35a96d9caa82d",
+      "canonical_parent_hash": "7c6eedc8ed92a4982534d461ef1cccaad17546b0304c6982d099455561168298"
+    },
+    "S6_202": {
+      "path": "data/start_p1_study/instances/S6_202.json",
+      "input_hash": "9ea6da844979feffba92b6f4ff40e363c27097a08dcd28fa054d566d026147c1",
+      "canonical_parent_hash": "c375b2f2f266e59d5d90b3ed915ba88447b9f6b954cf1ae7932585480015b855"
+    },
+    "S6_303": {
+      "path": "data/start_p1_study/instances/S6_303.json",
+      "input_hash": "67918cdacaa3e741bab56d879e7fd4e1cbe355dae11d4f3c6d7ed8909733db1d",
+      "canonical_parent_hash": "b2d09b5faf5cb78e945ebdf03265f8150f28633af6e40c7c98569e01791f8997"
+    }
+  },
+  "environment": {
+    "python": "3.12.3",
+    "ortools": "9.15.6755",
+    "scip": "SCIP 10.0.0 [LP solver: SoPlex 8.0.0]",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "logical_cpu_count": 12,
+    "cpu_affinity_count": 12,
+    "cpu_quota": "max 100000",
+    "source_sha256": {
+      "src/model.py": "a02e42f69903d69f69e8c6260dae6838ba3b6f0d264fb7c50f301adc0fa43d57",
+      "src/validator.py": "4743def5de87d5430ec0af5036b65850a647f2978791f51bf729663895e50e89",
+      "src/metrics.py": "869ec6899435f821afb5aabe18261f8543326520ef52485a0e98f83b4ed05a41"
+    }
+  }
+}

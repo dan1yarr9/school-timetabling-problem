@@ -1,0 +1,37 @@
+permute transformed problem using random seed 17
+presolving:
+(round 1, fast)       450 del vars, 427 del conss, 0 add conss, 123 chg bounds, 0 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 6836 clqs, 0 implints
+(round 2, fast)       548 del vars, 780 del conss, 0 add conss, 123 chg bounds, 0 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 6970 clqs, 0 implints
+(round 3, medium)     607 del vars, 780 del conss, 0 add conss, 123 chg bounds, 0 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 6906 clqs, 0 implints
+(round 4, fast)       612 del vars, 844 del conss, 0 add conss, 123 chg bounds, 0 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 6906 clqs, 0 implints
+(round 5, exhaustive) 612 del vars, 851 del conss, 0 add conss, 123 chg bounds, 7 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 6906 clqs, 0 implints
+(round 6, exhaustive) 612 del vars, 851 del conss, 0 add conss, 123 chg bounds, 7 chg sides, 0 chg coeffs, 7397 upgd conss, 0 impls, 6906 clqs, 0 implints
+(round 7, medium)     612 del vars, 881 del conss, 210 add conss, 123 chg bounds, 217 chg sides, 1470 chg coeffs, 7397 upgd conss, 0 impls, 7115 clqs, 0 implints
+   (2.8s) probing: 1000/26996 (3.7%) - 0 fixings, 0 aggregations, 108495 implications, 0 bound changes
+   (2.8s) probing: 1001/26996 (3.7%) - 0 fixings, 0 aggregations, 108606 implications, 0 bound changes
+   (2.8s) probing aborted: 1000/1000 successive useless probings
+   Deactivated symmetry handling methods, since SCIP was built without symmetry detector (SYM=none).
+   Deactivated symmetry handling methods, since SCIP was built without symmetry detector (SYM=none).
+presolving (8 rounds: 8 fast, 5 medium, 3 exhaustive):
+ 612 deleted vars, 881 deleted constraints, 210 added constraints, 123 tightened bounds, 0 added holes, 217 changed sides, 1470 changed coefficients
+ 0 implications, 61591 cliques, 0 implied integral variables (0 bin, 0 int, 0 cont)
+presolved problem has 26996 variables (26996 bin, 0 int, 0 cont) and 7649 constraints
+    461 constraints of type <knapsack>
+   7116 constraints of type <setppc>
+     72 constraints of type <linear>
+transformed objective value is always integral (scale: 1)
+Presolving Time: 2.82
+
+ time | node  | left  |LP iter|LP it/n|mem/heur|mdpt |vars |cons |rows |cuts |sepa|confs|strbr|  dualbound   | primalbound  |  gap   | compl. 
+  8.7s|     1 |     0 | 13425 |     - |   166M |   0 |  26k|7697 |7649 |   0 |  0 |  59 |   0 | 0.000000e+00 |      --      |    Inf | unknown
+ 28.1s|     1 |     0 | 35678 |     - |   178M |   0 |  26k|7697 |7663 |  67 |  1 |  60 |   0 | 0.000000e+00 |      --      |    Inf | unknown
+ 30.0s|     1 |     0 | 36407 |     - |   179M |   0 |  26k|7679 |7632 | 110 |  2 |  61 |   0 | 0.000000e+00 |      --      |    Inf | unknown
+(node 1) LP solver hit time limit in LP 14 -- using pseudo solution instead
+
+SCIP Status        : solving was interrupted [time limit reached]
+Solving Time (sec) : 30.00
+Solving Nodes      : 1
+Primal Bound       : +1.00000000000000e+20 (0 solutions)
+Dual Bound         : +0.00000000000000e+00
+Gap                : infinite
+{"native_status": "NOT_SOLVED", "validation_status": "NO_SOLUTION", "F": null, "solve_time": 27.102989748000255}

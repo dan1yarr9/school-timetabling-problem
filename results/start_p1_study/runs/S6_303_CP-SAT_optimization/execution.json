@@ -1,0 +1,46 @@
+{
+  "instance": "S6_303",
+  "input_seed": 303,
+  "backend": "CP-SAT",
+  "mode": "optimization",
+  "time_limit": 600,
+  "start_at_first_period": true,
+  "started_utc": "2026-10-12T10:21:44.509285+00:00",
+  "command": [
+    "/home/srim3/rknp-cloud-main/.venv/bin/python",
+    "/home/srim3/rknp-cloud-main/run.py",
+    "solve",
+    "--input",
+    "/home/srim3/rknp-cloud-main/data/start_p1_study/instances/S6_303.json",
+    "--output",
+    "/home/srim3/rknp-cloud-main/results/start_p1_study/runs/S6_303_CP-SAT_optimization/solver-output",
+    "--backend",
+    "CP-SAT",
+    "--mode",
+    "optimization",
+    "--time-limit",
+    "600",
+    "--seed",
+    "17",
+    "--workers",
+    "4"
+  ],
+  "environment": {
+    "python": "3.12.3",
+    "ortools": "9.15.6755",
+    "scip": "SCIP 10.0.0 [LP solver: SoPlex 8.0.0]",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "logical_cpu_count": 12,
+    "cpu_affinity_count": 12,
+    "cpu_quota": "max 100000",
+    "source_sha256": {
+      "src/model.py": "a02e42f69903d69f69e8c6260dae6838ba3b6f0d264fb7c50f301adc0fa43d57",
+      "src/validator.py": "4743def5de87d5430ec0af5036b65850a647f2978791f51bf729663895e50e89",
+      "src/metrics.py": "869ec6899435f821afb5aabe18261f8543326520ef52485a0e98f83b4ed05a41"
+    }
+  },
+  "returncode": 0,
+  "finished_utc": "2026-10-12T10:31:45.287954+00:00",
+  "wall_seconds": 550.9392440650008
+}

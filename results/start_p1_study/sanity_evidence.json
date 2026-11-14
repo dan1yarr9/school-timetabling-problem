@@ -1,0 +1,6 @@
+{
+  "policy_feasibility_verified": true,
+  "CP_SAT": "sanity/smoke_30s/S6_202_CP-SAT_optimization",
+  "SCIP": "runs/S6_101_SCIP_baseline",
+  "note": "SCIP optimization 30 s / 300 s and baseline 30 s found no incumbent. The first full-budget baseline execution proves feasibility and is retained as the requested final baseline without rerunning it."
+}

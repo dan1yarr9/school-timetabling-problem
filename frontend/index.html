@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="kk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#dfe7e7" />
+    <meta
+      name="description"
+      content="Мектеп кестесін CP-SAT және MILP / SCIP арқылы зерттеу."
+    />
+    <title>SCTP · Зерттеу нәтижелері</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#content">Мазмұнға өту</a>
+    <div class="shell">
+      <aside class="rail">
+        <a class="brand" href="#overview"
+          ><span class="instrument-mark" aria-hidden="true">╋</span
+          ><span>SCTP<small>КЕСТЕНІ ОҢТАЙЛАНДЫРУ</small></span></a
+        >
+        <div class="rail-label">ЗЕРТТЕУ</div>
+        <nav aria-label="Зерттеу бөлімдері">
+          <a href="#overview" data-route="overview">Нәтиже</a>
+          <a href="#timetable" data-route="timetable">Кесте</a>
+          <a href="#comparison" data-route="comparison">Салыстыру</a>
+          <a href="#live" data-route="live"
+            >Live run <span id="live-dot"></span
+          ></a>
+          <a href="#model" data-route="model">Үлгі</a>
+        </nav>
+        <div class="rail-bottom">
+          <span class="small-label">ӘДІС</span>
+          <p>CP-SAT<br />MILP / SCIP</p>
+          <a href="/paper.pdf" target="_blank" rel="noopener"
+            >Зерттеу жұмысы ↗</a
+          ><small>600 s · seed 17<br />Синтетикалық мектептер</small>
+        </div>
+      </aside>
+      <div class="workspace">
+        <header class="topbar">
+          <span
+            >Комбинаторлық оңтайландыру <span class="muted">/</span>
+            <strong id="breadcrumb">Кесте</strong></span
+          >
+          <div id="dataset-control"></div>
+        </header>
+        <div
+          id="research-strip"
+          class="research-strip"
+          aria-label="Зерттеу көрсеткіштері"
+        ></div>
+        <main id="content" tabindex="-1">
+          <p role="status">Деректер жүктелуде…</p>
+        </main>
+        <footer>
+          <span>SCTP · Тәуелсіз validator · Дәл рационал көрсеткіштер</span
+          ><span><span id="dataset-provenance"></span></span>
+        </footer>
+      </div>
+    </div>
+    <div
+      id="announcement"
+      class="sr-only"
+      role="status"
+      aria-live="polite"
+    ></div>
+    <script type="module" src="/app.ts"></script>
+  </body>
+</html>

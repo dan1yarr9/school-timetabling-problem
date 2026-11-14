@@ -1,0 +1,30 @@
+import {test,expect} from '@playwright/test';
+
+test('dataset switch updates evidence, timetable, comparisons and provenance together',async({page})=>{
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('/');
+ await expect(page.locator('#dataset-select')).toHaveValue('revised');
+ await expect(page.locator('.representative')).toContainText('S6_303 / C05');
+ await expect(page.locator('.overview-evidence')).toContainText('0.192986');
+ await expect(page.locator('.overview-comparison')).toContainText('27.07%');
+ await expect(page.locator('#dataset-provenance')).toContainText('results/start_p1_study');
+ await expect(page.locator('.timetable tbody tr').first().locator('.lesson')).toHaveCount(5);
+ await expect(page.locator('.timetable tbody tr').last().locator('.free')).toHaveCount(5);
+ await page.goto('/#experiments');await expect(page.locator('#run-count')).toHaveText('6 / 6');
+ await expect(page.locator('#runs-table')).toContainText('NO_SOLUTION');
+ await page.selectOption('#dataset-select','published');await expect(page.locator('#run-count')).toHaveText('36 / 36');
+ await page.goto('/#overview');await expect(page.locator('.overview-evidence')).toContainText('30.41%');
+ await expect(page.locator('.representative')).toContainText('S6_202 / C05');
+ await expect(page.locator('.timetable tbody tr').first().locator('td').first()).toHaveClass('free');
+ await page.selectOption('#dataset-select','revised');
+ await page.goto('/#timetable');await expect(page.locator('.source-label').first()).toContainText('Revised P1');
+ await page.selectOption('#timetable-run','S6_101_SCIP_optimization');await expect(page.locator('.empty')).toContainText('NO_SOLUTION');
+ await page.selectOption('#timetable-run','S6_303_CP-SAT_optimization');await expect(page.locator('.comparison-glance')).toContainText('жұбы жоқ');
+ await page.goto('/#comparison');await expect(page.locator('.pair-heading')).toContainText('27.07%');
+ await expect(page.locator('#pair-instance option')).toHaveCount(2);
+ await page.selectOption('#pair-instance','S6_101');await expect(page.locator('#pair-backend')).toHaveValue('SCIP');
+ await expect(page.locator('.pair-summary')).toContainText('екі VALID');
+ await page.goto('/#live');await expect(page.locator('.policy-config')).toContainText('P1 policy: enabled');
+ await expect(page.locator('.published-reference')).toContainText('Revised P1');
+ expect(errors).toEqual([]);
+});

@@ -1,0 +1,252 @@
+{
+  "start_at_first_period": true,
+  "valid": true,
+  "class_day_count": 30,
+  "p1_occupied_count": 30,
+  "all_start_at_P1": true,
+  "all_occupancy_1111110": true,
+  "no_internal_gaps": true,
+  "synchronized_groups": true,
+  "class_days": [
+    {
+      "class_id": "C01",
+      "day": "D1",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C01",
+      "day": "D2",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C01",
+      "day": "D3",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C01",
+      "day": "D4",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C01",
+      "day": "D5",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C02",
+      "day": "D1",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C02",
+      "day": "D2",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C02",
+      "day": "D3",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C02",
+      "day": "D4",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C02",
+      "day": "D5",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C03",
+      "day": "D1",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C03",
+      "day": "D2",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C03",
+      "day": "D3",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C03",
+      "day": "D4",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C03",
+      "day": "D5",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C04",
+      "day": "D1",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C04",
+      "day": "D2",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C04",
+      "day": "D3",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C04",
+      "day": "D4",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C04",
+      "day": "D5",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C05",
+      "day": "D1",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C05",
+      "day": "D2",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C05",
+      "day": "D3",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C05",
+      "day": "D4",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C05",
+      "day": "D5",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C06",
+      "day": "D1",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C06",
+      "day": "D2",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C06",
+      "day": "D3",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C06",
+      "day": "D4",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    },
+    {
+      "class_id": "C06",
+      "day": "D5",
+      "pattern": "1111110",
+      "p1_occupied": true,
+      "p1_to_p6_occupied_p7_empty": true,
+      "no_internal_gaps": true
+    }
+  ]
+}
