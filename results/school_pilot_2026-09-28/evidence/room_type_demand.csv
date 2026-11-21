@@ -1,0 +1,145 @@
+﻿subject,slot,junior_classes,pilot_before,pilot_after
+biology,D1:P1,,,11б
+biology,D1:P2,9в,,
+biology,D1:P3,,,11а
+biology,D1:P4,,,10а
+biology,D1:P5,,,10б
+biology,D1:P6,,10б 11в,11в
+biology,D2:P1,7а 9б,,
+biology,D2:P2,7в 9а,,
+biology,D2:P5,,10в,
+biology,D2:P6,7б 9в,,
+biology,D2:P7,8б,,
+biology,D3:P1,8а 9б,11а,
+biology,D3:P2,7б 8в,10а,
+biology,D3:P3,,,10в
+biology,D3:P4,,11б,
+biology,D3:P5,,10б,11в
+biology,D3:P6,8б,,
+biology,D3:P7,7б,,
+biology,D4:P1,7в 8б 9б,,
+biology,D4:P2,7а,,
+biology,D4:P4,,,10а
+biology,D4:P5,,10а,11а
+biology,D4:P6,,10в,10в
+biology,D5:P1,8в 9а,,
+biology,D5:P2,7б 8а,,
+biology,D5:P4,8б,,
+biology,D5:P5,,11в,10б
+biology,D5:P6,,11б,11б
+biology,D5:P7,,11а,
+chemistry,D1:P1,8а,10б,
+chemistry,D1:P2,,,11в
+chemistry,D1:P3,7в,11а,
+chemistry,D1:P4,9а,,
+chemistry,D1:P5,8б,,
+chemistry,D1:P6,7а 7б,,
+chemistry,D2:P1,,10а,10в
+chemistry,D2:P2,9б,,
+chemistry,D2:P3,9в,11б,
+chemistry,D2:P4,,10в,
+chemistry,D2:P5,,,10в
+chemistry,D2:P6,8в,,
+chemistry,D2:P7,,10б,11б
+chemistry,D3:P1,,,10б
+chemistry,D3:P2,9в,,
+chemistry,D3:P3,,11в,
+chemistry,D3:P4,7а 7б,,
+chemistry,D3:P5,8б,,
+chemistry,D3:P6,7в,,
+chemistry,D3:P7,,,10а
+chemistry,D4:P2,,10в,
+chemistry,D4:P4,,,11в
+chemistry,D4:P5,9а,,
+chemistry,D4:P6,,11а,10а
+chemistry,D4:P7,8б,10а,
+chemistry,D5:P1,8а,,
+chemistry,D5:P2,9б,,
+chemistry,D5:P3,,11б,11а
+chemistry,D5:P4,,,11б
+chemistry,D5:P5,8в,,
+chemistry,D5:P6,,11в,10б
+chemistry,D5:P7,,,11а
+informatics,D2:P1,,10б,10б
+informatics,D2:P2,,11б,11б
+informatics,D2:P5,,11в,11в
+informatics,D3:P1,,11в,11в
+informatics,D3:P2,,11а,11а
+informatics,D3:P5,7в,,
+informatics,D3:P6,8а,,
+informatics,D4:P1,,10в,10в
+informatics,D4:P2,,10б,10б
+informatics,D4:P3,9в,,
+informatics,D4:P4,7б,,
+informatics,D4:P5,7а,,
+informatics,D4:P6,8в,,
+informatics,D5:P1,,10а,10а
+informatics,D5:P2,,11б,11б
+informatics,D5:P3,8б,,
+informatics,D5:P4,,10в,10в
+informatics,D5:P5,9а,,
+informatics,D5:P6,9б,,
+pe,D1:P1,7б,,
+pe,D1:P2,7в 8в,,
+pe,D1:P3,8б 9в,,
+pe,D1:P4,7а 8а,,
+pe,D1:P5,9а,10в,10в
+pe,D1:P6,9б,,
+pe,D2:P1,,11а,11а
+pe,D2:P2,8в,,
+pe,D2:P3,8б,,
+pe,D2:P4,8а 9а,,
+pe,D2:P6,,10б 11б,10б 11б
+pe,D2:P7,,10а 11в,10а 11в
+pe,D3:P1,7б,,
+pe,D3:P2,,11в,11в
+pe,D3:P3,7а,,
+pe,D3:P4,9в,10в,10в
+pe,D3:P5,,10а,10а
+pe,D3:P6,9б,,
+pe,D4:P1,,11в,11в
+pe,D4:P2,7в 8в,,
+pe,D4:P3,7б 8а,,
+pe,D4:P4,7а,,
+pe,D4:P5,,10б 11б,10б 11б
+pe,D4:P6,8б,,
+pe,D4:P7,,11а,11а
+pe,D5:P1,,10в 11б,10в 11б
+pe,D5:P2,7в,,
+pe,D5:P3,9в,,
+pe,D5:P4,,10б,10б
+pe,D5:P5,,11а,11а
+pe,D5:P6,9а,10а,10а
+pe,D5:P7,9б,,
+physics,D1:P1,,10в,10в
+physics,D1:P2,9а,11б,
+physics,D1:P3,,10а 10б,11б
+physics,D1:P4,8в 9б,,
+physics,D1:P5,,11в,11в
+physics,D1:P6,,,10б
+physics,D2:P1,,,10а
+physics,D2:P2,7б,,
+physics,D2:P3,,10б,11б
+physics,D2:P4,8б 9в,,
+physics,D2:P5,7а,11а,
+physics,D2:P6,7в 8а,,
+physics,D2:P7,,,10б
+physics,D3:P1,7в 8в,,
+physics,D3:P3,8б,11б,
+physics,D3:P4,,11а,10б
+physics,D3:P5,,10в 11в,10в
+physics,D3:P6,9в,10б,
+physics,D3:P7,,,11а
+physics,D4:P1,,11б,11б
+physics,D4:P2,,,11в
+physics,D4:P3,7в,,
+physics,D4:P4,9а,10а,
+physics,D4:P5,9б,,
+physics,D4:P6,7б 9в,,
+physics,D5:P1,,11в,11а
+physics,D5:P2,8в,,
+physics,D5:P3,7а,,
+physics,D5:P4,8а,,
+physics,D5:P5,,,11в
+physics,D5:P6,,10в,10в
+physics,D5:P7,,,10а

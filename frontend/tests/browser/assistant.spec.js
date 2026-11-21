@@ -3,7 +3,10 @@ import fs from 'node:fs';
 
 async function status(page, available = true) {
   await page.route('**/api/assistant/status', (route) =>
-    route.fulfill({ json: { available, model: 'gemini-4-hydrogen' } }),
+    route.fulfill({ json: {
+      available: typeof available === 'function' ? available() : available,
+      model: 'gemini-4-hydrogen',
+    } }),
   );
 }
 function reply(body, extra = {}) {
@@ -25,14 +28,37 @@ test('unavailable AI leaves datasets and normal solver controls usable', async (
   page,
 }) => {
   await status(page, false);
-  await page.goto('/');
-  await expect(page.locator('#ai-toggle')).toBeDisabled();
-  await expect(page.locator('#ai-toggle')).toHaveText('AI қолжетімсіз');
-  await expect(page.locator('#ai-panel')).toBeHidden();
+  await page.goto('/#assistant');
+  await expect(page).toHaveURL(/#school$/);
+  await expect(page.locator('a[href="#assistant"], #ai-panel')).toHaveCount(0);
+  await page.keyboard.press('Control+k');
+  await page.locator('#command-search').fill('assistant');
+  await expect(page.locator('.command-empty')).toBeVisible();
+  await page.keyboard.press('Escape');
+  await page.locator('[data-route=overview]').click();
   await page.selectOption('#dataset-select', 'published');
-  await expect(page.locator('.overview-evidence')).toContainText('30.41%');
+  await expect(page.locator('.research-finding')).toContainText('30.41%');
   await page.locator('nav a[data-route="live"]').click();
   await expect(page.locator('#start-run')).toBeEnabled();
+});
+
+test('pending probe keeps the schedule usable and adds AI after confirmation', async ({ page }) => {
+  let confirm;
+  const pending = new Promise(resolve => { confirm = resolve; });
+  await page.route('**/api/assistant/status', async route => {
+    await pending;
+    await route.fulfill({ json: { available: true } });
+  });
+  await page.goto('/#overview');
+  await expect(page.locator('.timetable')).toBeVisible();
+  await expect(page.locator('a[href="#assistant"], #ai-panel')).toHaveCount(0);
+  await page.selectOption('#overview-class', 'C02');
+  confirm();
+  await page.locator('.ask-assistant').click();
+  await expect(page.locator('#assistant-nav')).toHaveAttribute('aria-current', 'page');
+  await expect(page.locator('main #ai-context')).toContainText('C02');
+  await page.locator('#ai-back').click();
+  await expect(page.locator('#overview-class')).toHaveValue('C02');
 });
 
 test('Kazakh explanations use selected context and escape generated HTML', async ({
@@ -50,8 +76,8 @@ test('Kazakh explanations use selected context and escape generated HTML', async
       }),
     });
   });
-  await page.goto('/');
-  await page.locator('#ai-toggle').click();
+  await page.goto('/#overview');
+  await page.locator('#assistant-nav').click();
   await expect(page.locator('#ai-context')).toContainText('Revised P1');
   await page.locator('[data-question]').first().click();
   await expect(page.locator('.from-ai')).toContainText('Нәтиже VALID.');
@@ -81,47 +107,45 @@ test('Kazakh explanations use selected context and escape generated HTML', async
 });
 
 for (const failure of ['503', 'network']) {
-  test(`AI ${failure} disables only the chat and supports recovery`, async ({
+  test(`AI ${failure} removes the section and supports automatic recovery`, async ({
     page,
   }) => {
-    await status(page);
+    let available = true;
+    await page.clock.install();
+    await status(page, () => available);
     await page.route('**/api/assistant/chat', (route) =>
       failure === '503'
         ? route.fulfill({ status: 503, json: { available: false } })
         : route.abort('internetdisconnected'),
     );
-    await page.goto('/');
-    await page.locator('#ai-toggle').click();
+    await page.goto('/#timetable');
+    await page.locator('#assistant-nav').click();
     await page.locator('#ai-input').fill('Benchmark нәтижесін түсіндір');
+    available = false;
     await page.locator('#ai-send').click();
-    await expect(page.locator('#ai-input')).toBeDisabled();
-    await expect(page.locator('#ai-send')).toBeDisabled();
-    await expect(page.locator('#ai-status')).toContainText('уақытша өшірулі');
-    await expect(page.locator('#ai-input')).toHaveValue(
-      'Benchmark нәтижесін түсіндір',
-    );
-    await page.locator('#ai-close').click();
-    await page.locator('nav a[data-route="live"]').click();
-    await expect(page.locator('#start-run')).toBeEnabled();
-    await page.locator('#ai-retry').click();
-    await expect(page.locator('#ai-toggle')).toBeEnabled();
+    await expect(page).toHaveURL(/#timetable$/);
+    await expect(page.locator('.timetable')).toBeVisible();
+    await expect(page.locator('a[href="#assistant"], #ai-panel')).toHaveCount(0);
+    available = true;
+    await page.clock.fastForward(30000);
+    await page.locator('#assistant-nav').click();
+    await expect(page.locator('#ai-input')).toHaveValue('Benchmark нәтижесін түсіндір');
   });
 }
 
-test('offline disables the open chat immediately and reconnect restores it', async ({
+test('offline removes the open chat immediately and reconnect restores navigation', async ({
   page,
   context,
 }) => {
   await status(page);
-  await page.goto('/');
-  await page.locator('#ai-toggle').click();
+  await page.goto('/#overview');
+  await page.locator('#assistant-nav').click();
   await page.locator('#ai-input').fill('Менің сұрағым');
   await context.setOffline(true);
-  await expect(page.locator('#ai-input')).toBeDisabled();
-  await expect(page.locator('#ai-toggle')).toBeDisabled();
-  await expect(page.locator('#ai-status')).toContainText('Байланыс жоқ');
+  await expect(page).toHaveURL(/#overview$/);
+  await expect(page.locator('a[href="#assistant"], #ai-panel')).toHaveCount(0);
   await context.setOffline(false);
-  await expect(page.locator('#ai-input')).toBeEnabled();
+  await page.locator('#assistant-nav').click();
   await expect(page.locator('#ai-input')).toHaveValue('Менің сұрағым');
 });
 
@@ -191,8 +215,8 @@ test('AI proposes parameters and only a user click invokes the solver API', asyn
       body: 'id: 1\ndata: {"id":1,"type":"RESULT","elapsed":0,"stage":"result","state":"COMPLETED","terminal":true,"message":"QA"}\n\n',
     }),
   );
-  await page.goto('/');
-  await page.locator('#ai-toggle').click();
+  await page.goto('/#overview');
+  await page.locator('#assistant-nav').click();
   await page.locator('[data-question]').last().click();
   await expect(page.locator('.ai-run')).toBeVisible();
   expect(starts).toEqual([]);
@@ -204,35 +228,37 @@ test('AI proposes parameters and only a user click invokes the solver API', asyn
   expect(starts).toEqual([{ preset: 'A', time_limit: 60 }]);
   await page.locator('#open-live-timetable').click();
   await expect(page).toHaveURL(/#timetable$/);
-  await page.locator('#ai-toggle').click();
+  await page.locator('#assistant-nav').click();
   await expect(page.locator('#ai-context')).toContainText('Live run · P1');
-  await page.locator('#ai-close').click();
+  await page.locator('#ai-back').click();
   await page.locator('nav a[data-route="comparison"]').click();
-  await page.locator('#ai-toggle').click();
+  await page.locator('#compare-grids').check();
+  await page.locator('.synchronized-grids section').first().locator('.lesson').first().click();
+  await page.locator('#assistant-nav').click();
   await expect(page.locator('#ai-context')).not.toContainText('Live run');
   await page.locator('[data-question]').first().click();
   await expect.poll(() => chats.length).toBe(2);
   expect(chats[1]).not.toHaveProperty('live_id');
+  expect(chats[1].run_id).toBe('S6_202_CP-SAT_baseline');
 });
 
-test('mobile chat fits the viewport and closes with Escape', async ({
+test('mobile assistant fits the viewport width and returns to the schedule', async ({
   page,
 }) => {
   await status(page);
   await page.setViewportSize({ width: 375, height: 667 });
-  await page.goto('/');
-  await page.locator('#ai-toggle').click();
-  await expect(page.locator('#ai-input')).toBeFocused();
+  await page.goto('/#overview');
+  await page.locator('#assistant-nav').click();
+  await expect(page.locator('#ai-input')).toBeVisible();
   const box = await page.locator('#ai-panel').boundingBox();
   expect(box.x).toBeGreaterThanOrEqual(0);
   expect(box.x + box.width).toBeLessThanOrEqual(375);
-  expect(box.y).toBeGreaterThanOrEqual(0);
-  expect(box.y + box.height).toBeLessThanOrEqual(667);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(375);
   await page.screenshot({
     path: 'test-results/assistant-mobile.png',
     fullPage: true,
   });
-  await page.keyboard.press('Escape');
-  await expect(page.locator('#ai-panel')).toBeHidden();
-  await expect(page.locator('#ai-toggle')).toBeFocused();
+  await page.locator('#ai-back').click();
+  await expect(page.locator('#ai-panel')).toHaveCount(0);
+  await expect(page.locator('.timetable')).toBeVisible();
 });

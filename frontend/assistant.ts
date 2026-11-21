@@ -18,86 +18,77 @@ interface Reply {
 export function mountAssistant(options: {
   context: () => AssistantContext;
   onRun: (preset: string, limit: number) => Promise<void>;
+  onAvailability: (available: boolean) => void;
 }) {
-  const host = document.createElement('div');
-  host.className = 'assistant';
+  const host = document.createElement('section');
+  host.id = 'ai-panel';
+  host.className = 'assistant-workspace';
+  host.setAttribute('aria-labelledby', 'ai-heading');
   host.innerHTML = `
-    <section id="ai-panel" class="assistant-panel" aria-label="AI көмекші" hidden>
-      <header class="assistant-heading">
-        <div><strong>Кестені бірге түсінейік</strong><small>Gemini · AI көмекші</small></div>
-        <button id="ai-close" type="button" aria-label="AI чатты жабу">×</button>
-      </header>
-      <p class="assistant-intro">Нәтиже нені білдіреді? Қай әдіс тиімді? Нақты есептеулерге сүйеніп түсіндіремін.</p>
-      <p id="ai-context" class="assistant-context"></p>
-      <div id="ai-messages" class="assistant-messages" role="log" aria-label="Сөйлесу" aria-live="polite" aria-relevant="additions"></div>
-      <div class="assistant-questions">
-        <button type="button" data-question="Таңдалған нәтижені түсіндір. Оның мектеп кестесін құрудағы пайдасы қандай?">Нәтижені түсіндір</button>
-        <button type="button" data-question="Осы деректер жиынындағы benchmark нені көрсетеді? Нақты сандармен түсіндір.">Benchmark туралы</button>
-        <button type="button" data-question="P1 саясаты бар жаңа CP-SAT есептеуін 60 секундқа ұсын.">Есептеу ұсын</button>
+    <header class="view-title page-heading">
+      <div class="page-heading-copy">
+        <span class="small-label">Gemini</span>
+        <h1 id="ai-heading">AI көмекші</h1>
+        <p class="view-description">Кесте, solver немесе таңдалған нәтиже туралы қазақша сұраңыз.</p>
       </div>
-      <p id="ai-status" class="assistant-status" role="status">Байланыс тексерілуде…</p>
-      <form id="ai-form" class="assistant-form">
-        <label for="ai-input" class="sr-only">AI көмекшіге сұрақ</label>
-        <textarea id="ai-input" rows="2" maxlength="2000" placeholder="Кесте туралы сұраңыз…" disabled></textarea>
-        <button id="ai-send" class="primary" type="submit" disabled>Жіберу</button>
-      </form>
-      <p class="assistant-footnote">Есептеуді solver орындайды. AI тек түсіндіреді.</p>
-    </section>
-    <div class="assistant-launcher">
-      <button id="ai-retry" class="assistant-retry" type="button" aria-label="AI байланысын қайта тексеру">Қайта тексеру</button>
-      <button id="ai-toggle" type="button" aria-controls="ai-panel" aria-expanded="false" disabled>AI тексерілуде…</button>
+      <a id="ai-back" class="button" href="#overview">← Зерттеу</a>
+    </header>
+    <div class="assistant-layout">
+      <div class="assistant-conversation">
+        <div id="ai-empty" class="assistant-empty">
+          <span aria-hidden="true">✦</span>
+          <h2>Кестені бірге талдайық.</h2>
+          <p>Дайын сұрақты таңдаңыз немесе өз сұрағыңызды жазыңыз.</p>
+        </div>
+        <div id="ai-messages" class="assistant-messages" role="log" aria-label="Сөйлесу" aria-live="polite" aria-relevant="additions"></div>
+        <p id="ai-status" class="assistant-status" role="status"></p>
+        <form id="ai-form" class="assistant-form">
+          <label for="ai-input" class="sr-only">AI көмекшіге сұрақ</label>
+          <textarea id="ai-input" rows="2" maxlength="2000" placeholder="Мысалы, F көрсеткіші нені білдіреді?"></textarea>
+          <button id="ai-send" class="primary" type="submit">Жіберу <span aria-hidden="true">↗</span></button>
+        </form>
+      </div>
+      <aside class="assistant-context">
+        <h2>Таңдалған деректер</h2>
+        <p id="ai-context"></p>
+        <h2>Неден бастауға болады?</h2>
+        <div class="assistant-questions">
+          <button type="button" data-question="Таңдалған нәтижені түсіндір. Оның мектеп кестесін құрудағы пайдасы қандай?">Нәтижені түсіндір <span aria-hidden="true">↗</span></button>
+          <button type="button" data-question="Осы деректер жиынындағы benchmark нені көрсетеді? Нақты сандармен түсіндір.">Benchmark туралы <span aria-hidden="true">↗</span></button>
+          <button type="button" data-question="P1 саясаты бар жаңа CP-SAT есептеуін 60 секундқа ұсын.">Есептеу ұсын <span aria-hidden="true">↗</span></button>
+        </div>
+      </aside>
     </div>`;
-  document.body.append(host);
   const el = <T extends HTMLElement>(selector: string) =>
     host.querySelector<T>(selector)!;
-  const panel = el<HTMLElement>('#ai-panel');
-  const toggle = el<HTMLButtonElement>('#ai-toggle');
+  const back = el<HTMLAnchorElement>('#ai-back');
   const input = el<HTMLTextAreaElement>('#ai-input');
   const send = el<HTMLButtonElement>('#ai-send');
   const messages = el<HTMLElement>('#ai-messages');
+  const empty = el<HTMLElement>('#ai-empty');
   const status = el<HTMLElement>('#ai-status');
-  const retry = el<HTMLButtonElement>('#ai-retry');
-  let available = false;
+  let available: boolean | null = null;
   let busy = false;
-  let checking = false;
   let fingerprint = '';
   let version = 0;
   let request: AbortController | null = null;
+  let statusRequest: AbortController | null = null;
   let history: { role: string; text: string }[] = [];
 
-  function controls(message?: string) {
-    toggle.disabled = !available;
-    toggle.textContent = available ? 'AI көмекші' : 'AI қолжетімсіз';
-    toggle.title = available
-      ? 'Нәтижені қазақша түсіндіру'
-      : 'AI уақытша өшірулі. Кесте мен solver қолжетімді.';
-    retry.hidden = available;
-    retry.disabled = checking || !navigator.onLine;
+  function controls() {
     input.disabled = !available || busy;
-    send.disabled = !available || busy;
-    send.textContent = busy ? 'Күтіңіз…' : 'Жіберу';
+    send.disabled = !available || busy || !input.value.trim();
     host
       .querySelectorAll<HTMLButtonElement>('[data-question], .ai-run')
       .forEach((button) => (button.disabled = !available || busy));
-    if (message) status.textContent = message;
-    panel.setAttribute('aria-busy', String(busy));
+    empty.hidden = messages.childElementCount > 0;
   }
-  function close() {
-    panel.hidden = true;
-    toggle.setAttribute('aria-expanded', 'false');
-    if (!toggle.disabled) toggle.focus();
+  function setAvailability(next: boolean) {
+    if (available === next) return;
+    available = next;
+    controls();
+    options.onAvailability(next);
   }
-  toggle.onclick = () => {
-    if (!available) return;
-    contextChanged();
-    panel.hidden = !panel.hidden;
-    toggle.setAttribute('aria-expanded', String(!panel.hidden));
-    if (!panel.hidden && !busy) input.focus();
-  };
-  el<HTMLButtonElement>('#ai-close').onclick = close;
-  host.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape') close();
-  });
   function contextLabel(context: AssistantContext) {
     const source = context.live_id
       ? `Live run · ${context.dataset === 'revised' ? 'P1' : 'тарихи'}`
@@ -118,9 +109,8 @@ export function mountAssistant(options: {
       busy = false;
       history = [];
       messages.replaceChildren();
-      controls(
-        available ? 'Таңдалған деректер бойынша жауап беремін.' : undefined,
-      );
+      status.textContent = '';
+      controls();
     }
     return context;
   }
@@ -146,12 +136,15 @@ export function mountAssistant(options: {
     if (!available || busy || !question.trim()) return;
     const context = contextChanged();
     const currentVersion = version;
+    statusRequest?.abort();
+    statusRequest = null;
     busy = true;
     request = new AbortController();
     const controller = request;
     input.value = '';
-    bubble('user', question);
-    controls('Нақты нәтижелерге сүйеніп жауап дайындауда…');
+    const questionItem = bubble('user', question);
+    status.textContent = 'Нақты нәтижелерге сүйеніп жауап дайындауда…';
+    controls();
     try {
       const response = await fetch('/api/assistant/chat', {
         method: 'POST',
@@ -162,32 +155,35 @@ export function mountAssistant(options: {
         ]),
         body: JSON.stringify({ ...context, message: question, history }),
       });
-      if (currentVersion !== version) return;
       const payload = await response.json();
+      if (currentVersion !== version || controller.signal.aborted) return;
       if (!response.ok) {
         if (response.status === 400 || response.status === 409) {
           status.textContent = payload.error || 'Сұрақты қайта жазыңыз.';
           input.value = question;
+          questionItem.remove();
           return;
         }
         throw new Error('Unavailable');
       }
       const reply = payload as Reply;
-      if (typeof reply.answer !== 'string' || !reply.source)
+      if (
+        typeof reply.answer !== 'string' || !reply.answer.trim() ||
+        !reply.source || typeof reply.source.run_id !== 'string'
+      )
         throw new Error('Invalid response');
+      const proposal = reply.proposal;
+      if (proposal && (
+        !['A', 'B'].includes(proposal.preset) ||
+        ![60, 600].includes(proposal.time_limit)
+      )) throw new Error('Invalid proposal');
       const item = bubble('model', reply.answer, reply.source);
       history.push(
         { role: 'user', text: question },
         { role: 'model', text: reply.answer },
       );
       history = history.slice(-8);
-      if (reply.proposal) {
-        const proposal = reply.proposal;
-        if (
-          !['A', 'B'].includes(proposal.preset) ||
-          ![60, 600].includes(proposal.time_limit)
-        )
-          throw new Error('Invalid proposal');
+      if (proposal) {
         const details = document.createElement('div');
         details.className = 'assistant-proposal';
         const label = document.createElement('p');
@@ -201,7 +197,6 @@ export function mountAssistant(options: {
           action.disabled = true;
           try {
             await options.onRun(proposal.preset, proposal.time_limit);
-            close();
           } catch {
             status.textContent =
               'Алдымен ағымдағы есептеуді аяқтаңыз немесе тоқтатыңыз.';
@@ -213,14 +208,13 @@ export function mountAssistant(options: {
         item.append(details);
       }
       messages.scrollTop = messages.scrollHeight;
-      status.textContent = 'Жауап дайын · деректер көзі төменде көрсетілген.';
+      status.textContent = '';
     } catch {
-      if (controller.signal.aborted || currentVersion !== version) return;
-      available = false;
+      if (currentVersion !== version) return;
       input.value = question;
-      controls(
-        'Байланыс үзілді. AI чат уақытша өшірулі. Кесте мен solver жұмыс істейді.',
-      );
+      questionItem.remove();
+      status.textContent = '';
+      if (!controller.signal.aborted) setAvailability(false);
     } finally {
       if (currentVersion === version) {
         busy = false;
@@ -229,6 +223,7 @@ export function mountAssistant(options: {
       }
     }
   }
+  input.oninput = controls;
   el<HTMLFormElement>('#ai-form').onsubmit = (event) => {
     event.preventDefault();
     void ask(input.value.trim());
@@ -239,38 +234,30 @@ export function mountAssistant(options: {
       (button) => (button.onclick = () => void ask(button.dataset.question!)),
     );
   async function check() {
-    if (checking || busy) return;
-    if (!navigator.onLine) {
-      available = false;
-      controls('Байланыс жоқ. AI чат уақытша өшірулі.');
-      return;
-    }
-    checking = true;
-    controls();
+    if (!navigator.onLine || statusRequest || busy) return;
+    const controller = new AbortController();
+    statusRequest = controller;
+    let reachable = false;
     try {
       const response = await fetch('/api/assistant/status', {
-        signal: AbortSignal.timeout(6500),
+        signal: AbortSignal.any([controller.signal, AbortSignal.timeout(10000)]),
         cache: 'no-store',
       });
-      const payload = await response.json();
-      available = response.ok && payload.available === true && navigator.onLine;
+      reachable = response.ok && (await response.json())?.available === true;
     } catch {
-      available = false;
+      // The next poll can restore the assistant after a failed request.
     } finally {
-      checking = false;
-      controls(
-        available
-          ? 'AI дайын · нәтижені сұраңыз.'
-          : 'AI уақытша өшірулі. Кесте мен solver жұмыс істейді.',
-      );
+      if (statusRequest === controller) {
+        statusRequest = null;
+        setAvailability(reachable && navigator.onLine);
+      }
     }
   }
-  retry.onclick = () => void check();
   window.addEventListener('offline', () => {
-    available = false;
+    statusRequest?.abort();
+    statusRequest = null;
     request?.abort();
-    busy = false;
-    controls('Байланыс жоқ. AI чат уақытша өшірулі.');
+    setAvailability(false);
   });
   window.addEventListener('online', () => void check());
   document.addEventListener('visibilitychange', () => {
@@ -279,7 +266,14 @@ export function mountAssistant(options: {
   setInterval(() => {
     if (!document.hidden) void check();
   }, 30000);
-  contextChanged();
-  void check();
-  return { contextChanged };
+  return {
+    get availability() { return available; },
+    check: () => navigator.onLine ? check() : setAvailability(false),
+    show(container: HTMLElement, sourceRoute: string, sourceName: string) {
+      back.href = `#${sourceRoute}`;
+      back.textContent = `← ${sourceName}`;
+      contextChanged();
+      if (host.parentElement !== container) container.replaceChildren(host);
+    },
+  };
 }

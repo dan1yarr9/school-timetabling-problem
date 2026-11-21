@@ -1,0 +1,38 @@
+﻿status,classes,day,lesson,resource,grid_cells,tariff_cells,basis
+teacher_overlap_inferred,8а | 8б,Tuesday,1,Базарбаева Ә,F151 | G151,G27 | H27,One named candidate per class and subject in the draft tariff. Actual delivery or joint teaching unverified.
+teacher_overlap_inferred,7б | 9б,Tuesday,3,Мадина,D153 | J153,E26 | K26,One named candidate per class and subject in the draft tariff. Actual delivery or joint teaching unverified.
+teacher_overlap_inferred,7б | 9б,Friday,4,Мадина,D175 | J175,E26 | K26,One named candidate per class and subject in the draft tariff. Actual delivery or joint teaching unverified.
+teacher_overlap_conditional,7в | 11в,Wednesday,1,Ибрагимова Г,E158 | Q158,F29 | R31,Applies if both informatics tariff lines are concurrent groups and Ibragimova leads one of them.
+teacher_overlap_conditional,9в | 10в,Wednesday,7,Разихова А,K164 | N164,L20 | O20,Applies if Razikhova teaches the 10в Russian lesson on this slot.
+concurrent_room_type_demand,7в | 8в,Monday,2,Sports hall / PE area,E145 | H145,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,8б | 9в,Monday,3,Sports hall / PE area,G146 | K146,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,7а | 8а,Monday,4,Sports hall / PE area,C147 | F147,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,8в | 9б,Monday,4,Physics room / lab,H147 | J147,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,9а | 10в,Monday,5,Sports hall / PE area,I148 | N148,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,7а | 7б,Monday,6,Chemistry room / lab,C149 | D149,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,7а | 9б,Tuesday,1,Biology room / lab,C151 | J151,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,7в | 9а,Tuesday,2,Biology room / lab,E152 | I152,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,8а | 9а,Tuesday,4,Sports hall / PE area,F154 | I154,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,8б | 9в,Tuesday,4,Physics room / lab,G154 | K154,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,10б | 11б,Tuesday,6,Sports hall / PE area,M156 | P156,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,7б | 9в,Tuesday,6,Biology room / lab,D156 | K156,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,7в | 8а,Tuesday,6,Physics room / lab,E156 | F156,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,10а | 11в,Tuesday,7,Sports hall / PE area,L157 | Q157,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,7в | 8в,Wednesday,1,Physics room / lab,E158 | H158,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,8а | 9б,Wednesday,1,Biology room / lab,F158 | J158,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,7б | 8в,Wednesday,2,Biology room / lab,D159 | H159,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,7а | 7б,Wednesday,4,Chemistry room / lab,C161 | D161,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,9в | 10в,Wednesday,4,Sports hall / PE area,K161 | N161,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,7в | 8б | 9б,Thursday,1,Biology room / lab,E165 | G165 | J165,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,7в | 8в,Thursday,2,Sports hall / PE area,E166 | H166,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,7б | 8а,Thursday,3,Sports hall / PE area,D167 | F167,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,10б | 11б,Thursday,5,Sports hall / PE area,M169 | P169,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,7б | 9в,Thursday,6,Physics room / lab,D170 | K170,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,10в | 11б,Friday,1,Sports hall / PE area,N172 | P172,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,8в | 9а,Friday,1,Biology room / lab,H172 | I172,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,7б | 8а,Friday,2,Biology room / lab,D173 | F173,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+concurrent_room_type_demand,9а | 10а,Friday,6,Sports hall / PE area,I177 | L177,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
+parallel_group_resources_unverified,11в,Tuesday,2,English classrooms and two teachers,Q152,R17 | R19,"If both tariff lines are simultaneous groups, verify two teachers, room capacity and distinct room assignments under the model."
+parallel_group_resources_unverified,11в,Tuesday,5,Equipped computer rooms and two teachers,Q155,R31 | R33,"If both tariff lines are simultaneous groups, verify two teachers, room capacity and distinct room assignments under the model."
+parallel_group_resources_unverified,11в,Wednesday,1,Equipped computer rooms and two teachers,Q158,R31 | R33,"If both tariff lines are simultaneous groups, verify two teachers, room capacity and distinct room assignments under the model."
+parallel_group_resources_unverified,11в,Thursday,6,English classrooms and two teachers,Q170,R17 | R19,"If both tariff lines are simultaneous groups, verify two teachers, room capacity and distinct room assignments under the model."

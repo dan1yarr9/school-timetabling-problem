@@ -15,6 +15,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from assistant import (
     MODEL,
+    PROBE,
     SYSTEM,
     Assistant,
     AssistantBusy,
@@ -57,16 +58,15 @@ def generated(answer="F төмендеген сайын модельдік ке�
     }
 
 
-def transport(monkeypatch, service, output=None):
+def transport(monkeypatch, service, output=None, probe=None):
     calls = []
+    if probe is None:
+        probe = generated()
+        probe["candidates"][0]["content"]["parts"] = [{"text": "OK"}]
 
-    def request(key, payload=None):
+    def request(key, payload, *, timeout=20):
         calls.append((key, payload))
-        return (
-            {"supportedGenerationMethods": ["generateContent"]}
-            if payload is None
-            else (output or generated())
-        )
+        return probe if payload is PROBE else (output or generated())
 
     monkeypatch.setattr(service, "request", request)
     return calls
@@ -100,10 +100,17 @@ def test_model_health_is_cached_and_new_key_rechecks(service, monkeypatch):
     assert service.status()["available"] is True
     assert service.status()["available"] is True
     assert len(calls) == 1
+    assert calls[0][1] is PROBE
     monkeypatch.setenv("GEMINI_API_KEY", "replacement-key")
     assert service.status()["available"] is True
     assert len(calls) == 2
     assert "replacement-key" not in json.dumps(service.status())
+
+
+@pytest.mark.parametrize("probe", [generated(), {"candidates": []}, {}])
+def test_status_requires_a_usable_generation(service, monkeypatch, probe):
+    transport(monkeypatch, service, probe=probe)
+    assert service.status()["available"] is False
 
 
 @pytest.mark.parametrize(
@@ -240,7 +247,7 @@ def test_bad_context_cannot_trigger_generation(service, monkeypatch, body):
     calls = transport(monkeypatch, service)
     with pytest.raises(ValueError):
         service.chat(body)
-    assert all(payload is None for _, payload in calls)
+    assert calls == []
 
 
 @pytest.mark.parametrize(

@@ -1,5 +1,4 @@
 """Resolved JSON inputs; normative category lookup and experimental presets."""
-from fractions import Fraction as F
 from pathlib import Path
 import hashlib, json, os
 

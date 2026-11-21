@@ -2,16 +2,23 @@ import {test,expect} from '@playwright/test';
 
 async function noOverflow(page){expect(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)).toBe(false);}
 
-test('results lead with evidence and five labelled navigation sections',async({page})=>{
- await page.goto('/');
- await expect(page.locator('h1')).toHaveText('Зерттеу нәтижелері');
- await expect(page.locator('nav a')).toHaveCount(5);
- await expect(page.locator('nav [aria-current="page"]')).toHaveText('Нәтиже');
+test('the weekly calendar leads and evidence stays one tab away',async({page})=>{
+ await page.route('**/api/assistant/status',route=>route.fulfill({json:{available:false}}));
+ await page.goto('/#overview');
+ await expect(page.locator('h1')).toHaveText('Апталық сабақ кестесі');
+ await expect(page.locator('nav a')).toHaveCount(8);
+ await expect(page.locator('nav [aria-current="page"]')).toHaveText('Тәжірибелер');
+ await expect(page.locator('.timetable .lesson')).toHaveCount(30);
+ await expect(page.locator('.timetable')).toBeVisible();
+ await expect(page.locator('#inspector')).toBeHidden();
+ await expect(page.locator('.overview-evidence')).toBeHidden();
+ await page.getByRole('tab',{name:'Нәтиже мен дәлел'}).click();
+ await expect(page.locator('.overview-evidence')).toBeVisible();
  await expect(page.locator('.overview-evidence .measurement')).toHaveCount(4);
- for(const value of ['6','4 / 4','27.07%','0.192986'])await expect(page.locator('.overview-evidence')).toContainText(value);
+ for(const value of ['6','4 / 4','0.192986'])await expect(page.locator('.overview-evidence')).toContainText(value);
+ await expect(page.locator('.research-finding')).toContainText('27.07%');
  await expect(page.locator('.objective-comparison')).toContainText('0.266547');
  await expect(page.locator('.representative')).toContainText('S6_303 / C05');
- await expect(page.locator('.timetable .lesson')).toHaveCount(30);
  await page.getByRole('link',{name:'6 нәтижені қарау →'}).click();
  await expect(page.locator('#runs-table thead th')).toHaveText(['Дана','Backend','Режим','F','Δ%','Күй','Уақыт, s','Деректер']);
  await expect(page.locator('#inspector')).not.toContainText('Айнымалылар');
@@ -26,7 +33,7 @@ test('results lead with evidence and five labelled navigation sections',async({p
  await page.locator('[data-inspect="S6_101_CP-SAT_optimization"]').first().click();
  await page.locator('nav a[data-route="overview"]').click();
  await page.getByRole('link',{name:'6 нәтижені қарау →'}).click();
- await expect(page.locator('#inspector h2')).toHaveText('S6_101');
+ await expect(page.locator('[data-view="experiments"] #inspector h2')).toHaveText('S6_101');
  await expect(page.locator('.selected-row')).toContainText('S6_101');
 });
 
@@ -34,7 +41,8 @@ test('timetable selection and disclosure keep resources available by keyboard',a
  await page.goto('/#timetable');
  await expect(page.locator('#inspector .facts:visible')).toHaveCount(0);
  await expect(page.locator('.timetable thead')).not.toContainText('K ');
- await expect(page.locator('.lesson').first()).not.toContainText('L ');
+ await expect(page.locator('.lesson').first()).toContainText('L 9');
+ await expect(page.locator('.timetable tbody th').first()).toContainText('08:00');
  const lesson=page.locator('.lesson.split').first();await lesson.focus();await page.keyboard.press('Enter');
  await expect(lesson).toHaveAttribute('aria-pressed','true');
  await expect(page.locator('#inspector')).toContainText('Мұғалім');
@@ -52,7 +60,7 @@ test('timetable selection and disclosure keep resources available by keyboard',a
 test('main screens retain hierarchy at desktop zoom and mobile widths',async({browser})=>{
  for(const zoom of [1,1.25,.5]){
   const page=await browser.newPage({viewport:{width:Math.round(1440/zoom),height:Math.round(1050/zoom)},deviceScaleFactor:zoom});
-  for(const route of ['overview','timetable','experiments','comparison','live','model','inputs']){
+  for(const route of ['school','overview','timetable','experiments','comparison','live','model','inputs']){
    await page.goto('/#'+route);await expect(page.locator('h1')).toBeVisible();
    await test.step(`${route} at ${zoom*100}%`,async()=>await noOverflow(page));
    await page.screenshot({path:`test-results/ux-${route}-${zoom*100}.png`,fullPage:true});
@@ -62,7 +70,7 @@ test('main screens retain hierarchy at desktop zoom and mobile widths',async({br
  const page=await browser.newPage();
  for(const width of [820,390]){
   await page.setViewportSize({width,height:1000});
-  for(const route of ['overview','timetable','experiments','comparison','live','model','inputs']){
+  for(const route of ['school','overview','timetable','experiments','comparison','live','model','inputs']){
    await page.goto('/#'+route);await expect(page.locator('h1')).toBeVisible();await test.step(`${route} at width ${width}`,async()=>await noOverflow(page));
   }
  }
@@ -78,9 +86,9 @@ function contrast(foreground,background){
 }
 test('primary, secondary, selected and semantic text meets AA contrast',async({page})=>{
  await page.emulateMedia({reducedMotion:'reduce'});
- await page.goto('/');
+ await page.goto('/#overview');
  const pairs=await page.evaluate(()=>{
-  const selectors=['.measurement strong','.measurement span','.overview-intro','nav a.active','.section-head>a.primary','.status.valid','summary','.lesson','.free'];
+  const selectors=['.calendar-heading h1','.calendar-source','nav a.active','.export-button','.status.valid','.day-load small','.grid-details summary','.lesson','.lesson small','.free'];
   return selectors.map(selector=>{
    const el=document.querySelector(selector),style=getComputedStyle(el);let node=el;
    while(node&&getComputedStyle(node).backgroundColor==='rgba(0, 0, 0, 0)')node=node.parentElement;
@@ -88,10 +96,15 @@ test('primary, secondary, selected and semantic text meets AA contrast',async({p
   });
  });
  for(const pair of pairs)expect(contrast(pair.color,pair.background),JSON.stringify(pair)).toBeGreaterThanOrEqual(4.5);
+ await page.getByRole('tab',{name:'Апта кестесі'}).click();
  await page.locator('.lesson.split').first().click();
  const selected=await page.locator('.lesson.selected').evaluate(el=>({color:getComputedStyle(el).color,background:getComputedStyle(el).backgroundColor}));
  expect(contrast(selected.color,selected.background)).toBeGreaterThanOrEqual(4.5);
  await page.goto('/#timetable');await expect(page.locator('h1')).toHaveText('Апталық кесте');
- const warning=await page.locator('.status.feasible').first().evaluate(el=>({color:getComputedStyle(el).color,background:getComputedStyle(el).backgroundColor}));
+ const warning=await page.locator('.status.feasible').first().evaluate(el=>{
+  let surface=el;
+  while(surface.parentElement&&getComputedStyle(surface).backgroundColor==='rgba(0, 0, 0, 0)')surface=surface.parentElement;
+  return {color:getComputedStyle(el).color,background:getComputedStyle(surface).backgroundColor};
+ });
  expect(contrast(warning.color,warning.background)).toBeGreaterThanOrEqual(4.5);
 });

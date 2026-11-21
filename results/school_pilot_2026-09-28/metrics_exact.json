@@ -1,0 +1,28 @@
+{
+  "before": {
+    "hours": 197,
+    "W": 1674,
+    "D_K": "714/5",
+    "B": 1538,
+    "Z": 47,
+    "F": "10269749/40594500"
+  },
+  "after": {
+    "hours": 197,
+    "W": 1674,
+    "D_K": "584/5",
+    "B": 1532,
+    "Z": 23,
+    "F": "8346893/40594500"
+  },
+  "F_improvement_percent": "192285600/10269749",
+  "F_improvement_percent_decimal": "18.723496",
+  "solver": {
+    "status": "OPTIMAL",
+    "objective": "166937860",
+    "best_bound": "166937860",
+    "objective_scale": "811890000",
+    "bound_on_F": "8346893/40594500"
+  },
+  "input_hash": "d25234bbea1573609aa2c338f3b4058eca4317c49ae71e77fb00ed39038491ed"
+}

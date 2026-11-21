@@ -1,0 +1,10 @@
+﻿teacher,slot,classes,subjects,grid_cells,tariff_cells,scope,mapping
+Базарбаева Ә,D2:P1,8а | 8б,math | math,F151 | G151,G27 | H27,junior_only,all_unique_candidates
+Базарова Ш,D1:P6,10б | 11в,biology | biology,M149 | Q149,N36 | R36,includes_pilot,all_unique_candidates
+Ибрагимова Г,D3:P1,7в | 11в,physics | informatics,E158 | Q158,F29 | R31,includes_pilot,conditional
+Мадина,D2:P3,7б | 9б,math | math,D153 | J153,E26 | K26,junior_only,all_unique_candidates
+Мадина,D5:P4,7б | 9б,math | math,D175 | J175,E26 | K26,junior_only,all_unique_candidates
+Нугманова А,D1:P4,10б | 10в,russian | russian,M147 | N147,N22 | O22,includes_pilot,conditional
+Разихова А,D1:P5,10а | 11б,russian | russian,L148 | P148,M20 | Q20,includes_pilot,all_unique_candidates
+Разихова А,D3:P7,9в | 10в,russian | russian,K164 | N164,L20 | O20,includes_pilot,conditional
+Тажигалиева Б,D1:P3,7в | 11а,chemistry | chemistry,E146 | O146,F38 | P38,includes_pilot,all_unique_candidates

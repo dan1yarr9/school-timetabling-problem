@@ -1,0 +1,1611 @@
+{
+  "lessons": [
+    {
+      "class": "10а",
+      "subject": "history",
+      "teacher": "Жауынбаева А",
+      "room": "unverified:11б",
+      "day": "D1",
+      "period": "P5"
+    },
+    {
+      "class": "10а",
+      "subject": "history",
+      "teacher": "Жауынбаева А",
+      "room": "unverified:10в",
+      "day": "D2",
+      "period": "P2"
+    },
+    {
+      "class": "10а",
+      "subject": "history",
+      "teacher": "Жауынбаева А",
+      "room": "unverified:11б",
+      "day": "D2",
+      "period": "P4"
+    },
+    {
+      "class": "10а",
+      "subject": "history",
+      "teacher": "Жауынбаева А",
+      "room": "unverified:10в",
+      "day": "D3",
+      "period": "P2"
+    },
+    {
+      "class": "10а",
+      "subject": "history",
+      "teacher": "Жауынбаева А",
+      "room": "unverified:11а",
+      "day": "D3",
+      "period": "P4"
+    },
+    {
+      "class": "10а",
+      "subject": "history",
+      "teacher": "Жауынбаева А",
+      "room": "unverified:10б",
+      "day": "D4",
+      "period": "P3"
+    },
+    {
+      "class": "10а",
+      "subject": "history",
+      "teacher": "Жауынбаева А",
+      "room": "unverified:11а",
+      "day": "D4",
+      "period": "P5"
+    },
+    {
+      "class": "10а",
+      "subject": "english",
+      "teacher": "unverified:10а:english",
+      "room": "unverified:10а",
+      "day": "D1",
+      "period": "P2"
+    },
+    {
+      "class": "10а",
+      "subject": "english",
+      "teacher": "unverified:10а:english",
+      "room": "unverified:10в",
+      "day": "D2",
+      "period": "P5"
+    },
+    {
+      "class": "10а",
+      "subject": "english",
+      "teacher": "unverified:10а:english",
+      "room": "unverified:11б",
+      "day": "D4",
+      "period": "P2"
+    },
+    {
+      "class": "10а",
+      "subject": "physics",
+      "teacher": "Джукабаева Г",
+      "room": "proxy:physics",
+      "day": "D2",
+      "period": "P1"
+    },
+    {
+      "class": "10а",
+      "subject": "physics",
+      "teacher": "Джукабаева Г",
+      "room": "proxy:physics",
+      "day": "D5",
+      "period": "P7"
+    },
+    {
+      "class": "10а",
+      "subject": "kazakh",
+      "teacher": "Сапиева А",
+      "room": "unverified:10б",
+      "day": "D1",
+      "period": "P1"
+    },
+    {
+      "class": "10а",
+      "subject": "kazakh",
+      "teacher": "Сапиева А",
+      "room": "unverified:10б",
+      "day": "D1",
+      "period": "P3"
+    },
+    {
+      "class": "10а",
+      "subject": "kazakh",
+      "teacher": "Сапиева А",
+      "room": "unverified:11б",
+      "day": "D2",
+      "period": "P6"
+    },
+    {
+      "class": "10а",
+      "subject": "kazakh",
+      "teacher": "Сапиева А",
+      "room": "unverified:11б",
+      "day": "D4",
+      "period": "P1"
+    },
+    {
+      "class": "10а",
+      "subject": "kazakh",
+      "teacher": "Сапиева А",
+      "room": "unverified:11а",
+      "day": "D5",
+      "period": "P5"
+    },
+    {
+      "class": "10а",
+      "subject": "russian",
+      "teacher": "Разихова А",
+      "room": "unverified:10б",
+      "day": "D3",
+      "period": "P1"
+    },
+    {
+      "class": "10а",
+      "subject": "russian",
+      "teacher": "Разихова А",
+      "room": "unverified:11б",
+      "day": "D5",
+      "period": "P2"
+    },
+    {
+      "class": "10а",
+      "subject": "russian",
+      "teacher": "Разихова А",
+      "room": "unverified:11а",
+      "day": "D5",
+      "period": "P4"
+    },
+    {
+      "class": "10а",
+      "subject": "chemistry",
+      "teacher": "Ғалиматолла М",
+      "room": "proxy:chemistry",
+      "day": "D3",
+      "period": "P7"
+    },
+    {
+      "class": "10а",
+      "subject": "chemistry",
+      "teacher": "Ғалиматолла М",
+      "room": "proxy:chemistry",
+      "day": "D4",
+      "period": "P6"
+    },
+    {
+      "class": "10а",
+      "subject": "geography",
+      "teacher": "Аккайнанова Н",
+      "room": "unverified:11а",
+      "day": "D3",
+      "period": "P6"
+    },
+    {
+      "class": "10а",
+      "subject": "geography",
+      "teacher": "Аккайнанова Н",
+      "room": "unverified:11в",
+      "day": "D4",
+      "period": "P7"
+    },
+    {
+      "class": "10а",
+      "subject": "math",
+      "teacher": "Базарбаева Ә",
+      "room": "unverified:11а",
+      "day": "D1",
+      "period": "P6"
+    },
+    {
+      "class": "10а",
+      "subject": "math",
+      "teacher": "Базарбаева Ә",
+      "room": "unverified:11а",
+      "day": "D2",
+      "period": "P3"
+    },
+    {
+      "class": "10а",
+      "subject": "math",
+      "teacher": "Базарбаева Ә",
+      "room": "unverified:11в",
+      "day": "D3",
+      "period": "P3"
+    },
+    {
+      "class": "10а",
+      "subject": "pe",
+      "teacher": "Жалелов Ермек",
+      "room": "unverified:10б",
+      "day": "D2",
+      "period": "P7"
+    },
+    {
+      "class": "10а",
+      "subject": "pe",
+      "teacher": "Жалелов Ермек",
+      "room": "unverified:10в",
+      "day": "D3",
+      "period": "P5"
+    },
+    {
+      "class": "10а",
+      "subject": "pe",
+      "teacher": "Жалелов Ермек",
+      "room": "unverified:10а",
+      "day": "D5",
+      "period": "P6"
+    },
+    {
+      "class": "10а",
+      "subject": "biology",
+      "teacher": "Базарова Ш",
+      "room": "proxy:biology",
+      "day": "D1",
+      "period": "P4"
+    },
+    {
+      "class": "10а",
+      "subject": "biology",
+      "teacher": "Базарова Ш",
+      "room": "proxy:biology",
+      "day": "D4",
+      "period": "P4"
+    },
+    {
+      "class": "10а",
+      "subject": "informatics",
+      "teacher": "unverified:10а:informatics",
+      "room": "unverified:10в",
+      "day": "D5",
+      "period": "P1"
+    },
+    {
+      "class": "10а",
+      "subject": "military",
+      "teacher": "Каллепесов Т",
+      "room": "unverified:10а",
+      "day": "D5",
+      "period": "P3"
+    },
+    {
+      "class": "10б",
+      "subject": "history",
+      "teacher": "unverified:10б:history",
+      "room": "unverified:11б",
+      "day": "D2",
+      "period": "P5"
+    },
+    {
+      "class": "10б",
+      "subject": "history",
+      "teacher": "unverified:10б:history",
+      "room": "unverified:10в",
+      "day": "D4",
+      "period": "P1"
+    },
+    {
+      "class": "10б",
+      "subject": "history",
+      "teacher": "unverified:10б:history",
+      "room": "unverified:10б",
+      "day": "D5",
+      "period": "P3"
+    },
+    {
+      "class": "10б",
+      "subject": "english",
+      "teacher": "unverified:10б:english",
+      "room": "unverified:11а",
+      "day": "D2",
+      "period": "P4"
+    },
+    {
+      "class": "10б",
+      "subject": "english",
+      "teacher": "unverified:10б:english",
+      "room": "unverified:10б",
+      "day": "D4",
+      "period": "P4"
+    },
+    {
+      "class": "10б",
+      "subject": "physics",
+      "teacher": "Ибрагимова Г",
+      "room": "proxy:physics",
+      "day": "D1",
+      "period": "P6"
+    },
+    {
+      "class": "10б",
+      "subject": "physics",
+      "teacher": "Ибрагимова Г",
+      "room": "proxy:physics",
+      "day": "D2",
+      "period": "P7"
+    },
+    {
+      "class": "10б",
+      "subject": "physics",
+      "teacher": "Ибрагимова Г",
+      "room": "proxy:physics",
+      "day": "D3",
+      "period": "P4"
+    },
+    {
+      "class": "10б",
+      "subject": "kazakh",
+      "teacher": "Куандыкова Э",
+      "room": "unverified:11б",
+      "day": "D1",
+      "period": "P1"
+    },
+    {
+      "class": "10б",
+      "subject": "kazakh",
+      "teacher": "Куандыкова Э",
+      "room": "unverified:11б",
+      "day": "D1",
+      "period": "P4"
+    },
+    {
+      "class": "10б",
+      "subject": "kazakh",
+      "teacher": "Куандыкова Э",
+      "room": "unverified:11б",
+      "day": "D3",
+      "period": "P5"
+    },
+    {
+      "class": "10б",
+      "subject": "russian",
+      "teacher": "Нугманова А",
+      "room": "unverified:10в",
+      "day": "D3",
+      "period": "P6"
+    },
+    {
+      "class": "10б",
+      "subject": "russian",
+      "teacher": "Нугманова А",
+      "room": "unverified:10а",
+      "day": "D4",
+      "period": "P6"
+    },
+    {
+      "class": "10б",
+      "subject": "chemistry",
+      "teacher": "Тажигалиева Б",
+      "room": "proxy:chemistry",
+      "day": "D3",
+      "period": "P1"
+    },
+    {
+      "class": "10б",
+      "subject": "chemistry",
+      "teacher": "Тажигалиева Б",
+      "room": "proxy:chemistry",
+      "day": "D5",
+      "period": "P6"
+    },
+    {
+      "class": "10б",
+      "subject": "geography",
+      "teacher": "Аккайнанова Н",
+      "room": "unverified:11в",
+      "day": "D2",
+      "period": "P3"
+    },
+    {
+      "class": "10б",
+      "subject": "geography",
+      "teacher": "Аккайнанова Н",
+      "room": "unverified:11б",
+      "day": "D3",
+      "period": "P3"
+    },
+    {
+      "class": "10б",
+      "subject": "math",
+      "teacher": "Бисенгалиева Г",
+      "room": "unverified:10в",
+      "day": "D1",
+      "period": "P2"
+    },
+    {
+      "class": "10б",
+      "subject": "math",
+      "teacher": "Бисенгалиева Г",
+      "room": "unverified:11а",
+      "day": "D1",
+      "period": "P3"
+    },
+    {
+      "class": "10б",
+      "subject": "math",
+      "teacher": "Бисенгалиева Г",
+      "room": "unverified:11а",
+      "day": "D2",
+      "period": "P2"
+    },
+    {
+      "class": "10б",
+      "subject": "math",
+      "teacher": "Бисенгалиева Г",
+      "room": "unverified:11б",
+      "day": "D3",
+      "period": "P2"
+    },
+    {
+      "class": "10б",
+      "subject": "math",
+      "teacher": "Бисенгалиева Г",
+      "room": "unverified:10в",
+      "day": "D4",
+      "period": "P3"
+    },
+    {
+      "class": "10б",
+      "subject": "pe",
+      "teacher": "Жалелов Ермек",
+      "room": "unverified:11а",
+      "day": "D2",
+      "period": "P6"
+    },
+    {
+      "class": "10б",
+      "subject": "pe",
+      "teacher": "Жалелов Ермек",
+      "room": "unverified:10б",
+      "day": "D4",
+      "period": "P5"
+    },
+    {
+      "class": "10б",
+      "subject": "pe",
+      "teacher": "Жалелов Ермек",
+      "room": "unverified:10в",
+      "day": "D5",
+      "period": "P4"
+    },
+    {
+      "class": "10б",
+      "subject": "biology",
+      "teacher": "Базарова Ш",
+      "room": "proxy:biology",
+      "day": "D1",
+      "period": "P5"
+    },
+    {
+      "class": "10б",
+      "subject": "biology",
+      "teacher": "Базарова Ш",
+      "room": "proxy:biology",
+      "day": "D5",
+      "period": "P5"
+    },
+    {
+      "class": "10б",
+      "subject": "informatics",
+      "teacher": "unverified:10б:informatics",
+      "room": "unverified:11а",
+      "day": "D2",
+      "period": "P1"
+    },
+    {
+      "class": "10б",
+      "subject": "informatics",
+      "teacher": "unverified:10б:informatics",
+      "room": "unverified:10в",
+      "day": "D4",
+      "period": "P2"
+    },
+    {
+      "class": "10б",
+      "subject": "military",
+      "teacher": "Каллепесов Т",
+      "room": "unverified:10б",
+      "day": "D5",
+      "period": "P1"
+    },
+    {
+      "class": "10б",
+      "subject": "safety",
+      "teacher": "unverified:10б:safety",
+      "room": "unverified:10б",
+      "day": "D3",
+      "period": "P7"
+    },
+    {
+      "class": "10б",
+      "subject": "law",
+      "teacher": "unverified:10б:law",
+      "room": "unverified:11а",
+      "day": "D5",
+      "period": "P2"
+    },
+    {
+      "class": "10в",
+      "subject": "history",
+      "teacher": "unverified:10в:history",
+      "room": "unverified:10в",
+      "day": "D2",
+      "period": "P6"
+    },
+    {
+      "class": "10в",
+      "subject": "history",
+      "teacher": "unverified:10в:history",
+      "room": "unverified:10б",
+      "day": "D3",
+      "period": "P6"
+    },
+    {
+      "class": "10в",
+      "subject": "history",
+      "teacher": "unverified:10в:history",
+      "room": "unverified:10а",
+      "day": "D5",
+      "period": "P5"
+    },
+    {
+      "class": "10в",
+      "subject": "english",
+      "teacher": "unverified:10в:english",
+      "room": "unverified:10б",
+      "day": "D2",
+      "period": "P3"
+    },
+    {
+      "class": "10в",
+      "subject": "english",
+      "teacher": "unverified:10в:english",
+      "room": "unverified:10а",
+      "day": "D4",
+      "period": "P3"
+    },
+    {
+      "class": "10в",
+      "subject": "physics",
+      "teacher": "Ибрагимова Г",
+      "room": "proxy:physics",
+      "day": "D1",
+      "period": "P1"
+    },
+    {
+      "class": "10в",
+      "subject": "physics",
+      "teacher": "Ибрагимова Г",
+      "room": "proxy:physics",
+      "day": "D3",
+      "period": "P5"
+    },
+    {
+      "class": "10в",
+      "subject": "physics",
+      "teacher": "Ибрагимова Г",
+      "room": "proxy:physics",
+      "day": "D5",
+      "period": "P6"
+    },
+    {
+      "class": "10в",
+      "subject": "kazakh",
+      "teacher": "Сдихова Ж",
+      "room": "unverified:11а",
+      "day": "D1",
+      "period": "P2"
+    },
+    {
+      "class": "10в",
+      "subject": "kazakh",
+      "teacher": "Сдихова Ж",
+      "room": "unverified:11б",
+      "day": "D2",
+      "period": "P2"
+    },
+    {
+      "class": "10в",
+      "subject": "kazakh",
+      "teacher": "Сдихова Ж",
+      "room": "unverified:11б",
+      "day": "D4",
+      "period": "P4"
+    },
+    {
+      "class": "10в",
+      "subject": "russian",
+      "teacher": "unverified:10в:russian",
+      "room": "unverified:10в",
+      "day": "D1",
+      "period": "P4"
+    },
+    {
+      "class": "10в",
+      "subject": "russian",
+      "teacher": "unverified:10в:russian",
+      "room": "unverified:10а",
+      "day": "D3",
+      "period": "P7"
+    },
+    {
+      "class": "10в",
+      "subject": "chemistry",
+      "teacher": "Ғалиматолла М",
+      "room": "proxy:chemistry",
+      "day": "D2",
+      "period": "P1"
+    },
+    {
+      "class": "10в",
+      "subject": "chemistry",
+      "teacher": "Ғалиматолла М",
+      "room": "proxy:chemistry",
+      "day": "D2",
+      "period": "P5"
+    },
+    {
+      "class": "10в",
+      "subject": "geography",
+      "teacher": "Аккайнанова Н",
+      "room": "unverified:10в",
+      "day": "D2",
+      "period": "P4"
+    },
+    {
+      "class": "10в",
+      "subject": "geography",
+      "teacher": "Аккайнанова Н",
+      "room": "unverified:11б",
+      "day": "D5",
+      "period": "P3"
+    },
+    {
+      "class": "10в",
+      "subject": "math",
+      "teacher": "Ғазизов Р",
+      "room": "unverified:10в",
+      "day": "D1",
+      "period": "P3"
+    },
+    {
+      "class": "10в",
+      "subject": "math",
+      "teacher": "Ғазизов Р",
+      "room": "unverified:11б",
+      "day": "D3",
+      "period": "P1"
+    },
+    {
+      "class": "10в",
+      "subject": "math",
+      "teacher": "Ғазизов Р",
+      "room": "unverified:10б",
+      "day": "D4",
+      "period": "P2"
+    },
+    {
+      "class": "10в",
+      "subject": "math",
+      "teacher": "Ғазизов Р",
+      "room": "unverified:11б",
+      "day": "D4",
+      "period": "P5"
+    },
+    {
+      "class": "10в",
+      "subject": "math",
+      "teacher": "Ғазизов Р",
+      "room": "unverified:10в",
+      "day": "D5",
+      "period": "P2"
+    },
+    {
+      "class": "10в",
+      "subject": "pe",
+      "teacher": "Жалелов Ермек",
+      "room": "unverified:10б",
+      "day": "D1",
+      "period": "P5"
+    },
+    {
+      "class": "10в",
+      "subject": "pe",
+      "teacher": "Жалелов Ермек",
+      "room": "unverified:10б",
+      "day": "D3",
+      "period": "P4"
+    },
+    {
+      "class": "10в",
+      "subject": "pe",
+      "teacher": "Жалелов Ермек",
+      "room": "unverified:10а",
+      "day": "D5",
+      "period": "P1"
+    },
+    {
+      "class": "10в",
+      "subject": "biology",
+      "teacher": "Базарова Ш",
+      "room": "proxy:biology",
+      "day": "D3",
+      "period": "P3"
+    },
+    {
+      "class": "10в",
+      "subject": "biology",
+      "teacher": "Базарова Ш",
+      "room": "proxy:biology",
+      "day": "D4",
+      "period": "P6"
+    },
+    {
+      "class": "10в",
+      "subject": "informatics",
+      "teacher": "unverified:10в:informatics",
+      "room": "unverified:11а",
+      "day": "D4",
+      "period": "P1"
+    },
+    {
+      "class": "10в",
+      "subject": "informatics",
+      "teacher": "unverified:10в:informatics",
+      "room": "unverified:10а",
+      "day": "D5",
+      "period": "P4"
+    },
+    {
+      "class": "10в",
+      "subject": "military",
+      "teacher": "Каллепесов Т",
+      "room": "unverified:10б",
+      "day": "D3",
+      "period": "P2"
+    },
+    {
+      "class": "10в",
+      "subject": "law",
+      "teacher": "unverified:10в:law",
+      "room": "unverified:10в",
+      "day": "D1",
+      "period": "P6"
+    },
+    {
+      "class": "10в",
+      "subject": "math_special",
+      "teacher": "unverified:10в:math_special",
+      "room": "unverified:10а",
+      "day": "D2",
+      "period": "P7"
+    },
+    {
+      "class": "10в",
+      "subject": "math_special",
+      "teacher": "unverified:10в:math_special",
+      "room": "unverified:10б",
+      "day": "D5",
+      "period": "P7"
+    },
+    {
+      "class": "11а",
+      "subject": "history",
+      "teacher": "Жұмабаева А",
+      "room": "unverified:11б",
+      "day": "D1",
+      "period": "P2"
+    },
+    {
+      "class": "11а",
+      "subject": "history",
+      "teacher": "Жұмабаева А",
+      "room": "unverified:10а",
+      "day": "D2",
+      "period": "P3"
+    },
+    {
+      "class": "11а",
+      "subject": "history",
+      "teacher": "Жұмабаева А",
+      "room": "unverified:10б",
+      "day": "D3",
+      "period": "P3"
+    },
+    {
+      "class": "11а",
+      "subject": "history",
+      "teacher": "Жұмабаева А",
+      "room": "unverified:11в",
+      "day": "D4",
+      "period": "P2"
+    },
+    {
+      "class": "11а",
+      "subject": "history",
+      "teacher": "Жұмабаева А",
+      "room": "unverified:11в",
+      "day": "D4",
+      "period": "P6"
+    },
+    {
+      "class": "11а",
+      "subject": "history",
+      "teacher": "Жұмабаева А",
+      "room": "unverified:11б",
+      "day": "D5",
+      "period": "P4"
+    },
+    {
+      "class": "11а",
+      "subject": "history",
+      "teacher": "Жұмабаева А",
+      "room": "unverified:11б",
+      "day": "D5",
+      "period": "P6"
+    },
+    {
+      "class": "11а",
+      "subject": "english",
+      "teacher": "unverified:11а:english",
+      "room": "unverified:10а",
+      "day": "D1",
+      "period": "P5"
+    },
+    {
+      "class": "11а",
+      "subject": "english",
+      "teacher": "unverified:11а:english",
+      "room": "unverified:10б",
+      "day": "D2",
+      "period": "P6"
+    },
+    {
+      "class": "11а",
+      "subject": "english",
+      "teacher": "unverified:11а:english",
+      "room": "unverified:10а",
+      "day": "D4",
+      "period": "P1"
+    },
+    {
+      "class": "11а",
+      "subject": "physics",
+      "teacher": "Жулдаева С",
+      "room": "proxy:physics",
+      "day": "D3",
+      "period": "P7"
+    },
+    {
+      "class": "11а",
+      "subject": "physics",
+      "teacher": "Жулдаева С",
+      "room": "proxy:physics",
+      "day": "D5",
+      "period": "P1"
+    },
+    {
+      "class": "11а",
+      "subject": "kazakh",
+      "teacher": "Сапиева А",
+      "room": "unverified:10б",
+      "day": "D1",
+      "period": "P4"
+    },
+    {
+      "class": "11а",
+      "subject": "kazakh",
+      "teacher": "Сапиева А",
+      "room": "unverified:11в",
+      "day": "D2",
+      "period": "P7"
+    },
+    {
+      "class": "11а",
+      "subject": "kazakh",
+      "teacher": "Сапиева А",
+      "room": "unverified:11б",
+      "day": "D3",
+      "period": "P6"
+    },
+    {
+      "class": "11а",
+      "subject": "kazakh",
+      "teacher": "Сапиева А",
+      "room": "unverified:11в",
+      "day": "D4",
+      "period": "P4"
+    },
+    {
+      "class": "11а",
+      "subject": "kazakh",
+      "teacher": "Сапиева А",
+      "room": "unverified:10б",
+      "day": "D5",
+      "period": "P2"
+    },
+    {
+      "class": "11а",
+      "subject": "russian",
+      "teacher": "Нугманова А",
+      "room": "unverified:10в",
+      "day": "D1",
+      "period": "P1"
+    },
+    {
+      "class": "11а",
+      "subject": "russian",
+      "teacher": "Нугманова А",
+      "room": "unverified:11в",
+      "day": "D3",
+      "period": "P1"
+    },
+    {
+      "class": "11а",
+      "subject": "russian",
+      "teacher": "Нугманова А",
+      "room": "unverified:11а",
+      "day": "D4",
+      "period": "P3"
+    },
+    {
+      "class": "11а",
+      "subject": "chemistry",
+      "teacher": "Тажигалиева Б",
+      "room": "proxy:chemistry",
+      "day": "D5",
+      "period": "P3"
+    },
+    {
+      "class": "11а",
+      "subject": "chemistry",
+      "teacher": "Тажигалиева Б",
+      "room": "proxy:chemistry",
+      "day": "D5",
+      "period": "P7"
+    },
+    {
+      "class": "11а",
+      "subject": "geography",
+      "teacher": "Аккайнанова Н",
+      "room": "unverified:10б",
+      "day": "D1",
+      "period": "P6"
+    },
+    {
+      "class": "11а",
+      "subject": "geography",
+      "teacher": "Аккайнанова Н",
+      "room": "unverified:10а",
+      "day": "D2",
+      "period": "P5"
+    },
+    {
+      "class": "11а",
+      "subject": "math",
+      "teacher": "Ғазизов Р",
+      "room": "unverified:11в",
+      "day": "D2",
+      "period": "P2"
+    },
+    {
+      "class": "11а",
+      "subject": "math",
+      "teacher": "Ғазизов Р",
+      "room": "unverified:11в",
+      "day": "D2",
+      "period": "P4"
+    },
+    {
+      "class": "11а",
+      "subject": "math",
+      "teacher": "Ғазизов Р",
+      "room": "unverified:11б",
+      "day": "D3",
+      "period": "P4"
+    },
+    {
+      "class": "11а",
+      "subject": "pe",
+      "teacher": "Муратов Сабыржан",
+      "room": "unverified:10в",
+      "day": "D2",
+      "period": "P1"
+    },
+    {
+      "class": "11а",
+      "subject": "pe",
+      "teacher": "Муратов Сабыржан",
+      "room": "unverified:11б",
+      "day": "D4",
+      "period": "P7"
+    },
+    {
+      "class": "11а",
+      "subject": "pe",
+      "teacher": "Муратов Сабыржан",
+      "room": "unverified:11б",
+      "day": "D5",
+      "period": "P5"
+    },
+    {
+      "class": "11а",
+      "subject": "biology",
+      "teacher": "Құбайдуллина Р",
+      "room": "proxy:biology",
+      "day": "D1",
+      "period": "P3"
+    },
+    {
+      "class": "11а",
+      "subject": "biology",
+      "teacher": "Құбайдуллина Р",
+      "room": "proxy:biology",
+      "day": "D4",
+      "period": "P5"
+    },
+    {
+      "class": "11а",
+      "subject": "informatics",
+      "teacher": "unverified:11а:informatics",
+      "room": "unverified:10а",
+      "day": "D3",
+      "period": "P2"
+    },
+    {
+      "class": "11а",
+      "subject": "military",
+      "teacher": "Каллепесов Т",
+      "room": "unverified:10б",
+      "day": "D3",
+      "period": "P5"
+    },
+    {
+      "class": "11б",
+      "subject": "history",
+      "teacher": "Дармуханова А",
+      "room": "unverified:11в",
+      "day": "D1",
+      "period": "P2"
+    },
+    {
+      "class": "11б",
+      "subject": "history",
+      "teacher": "Дармуханова А",
+      "room": "unverified:10б",
+      "day": "D2",
+      "period": "P4"
+    },
+    {
+      "class": "11б",
+      "subject": "history",
+      "teacher": "Дармуханова А",
+      "room": "unverified:10а",
+      "day": "D3",
+      "period": "P5"
+    },
+    {
+      "class": "11б",
+      "subject": "history",
+      "teacher": "Дармуханова А",
+      "room": "unverified:11в",
+      "day": "D5",
+      "period": "P3"
+    },
+    {
+      "class": "11б",
+      "subject": "english",
+      "teacher": "unverified:11б:english",
+      "room": "unverified:10б",
+      "day": "D2",
+      "period": "P1"
+    },
+    {
+      "class": "11б",
+      "subject": "english",
+      "teacher": "unverified:11б:english",
+      "room": "unverified:10а",
+      "day": "D4",
+      "period": "P4"
+    },
+    {
+      "class": "11б",
+      "subject": "physics",
+      "teacher": "Джукабаева Г",
+      "room": "proxy:physics",
+      "day": "D1",
+      "period": "P3"
+    },
+    {
+      "class": "11б",
+      "subject": "physics",
+      "teacher": "Джукабаева Г",
+      "room": "proxy:physics",
+      "day": "D2",
+      "period": "P3"
+    },
+    {
+      "class": "11б",
+      "subject": "physics",
+      "teacher": "Джукабаева Г",
+      "room": "proxy:physics",
+      "day": "D4",
+      "period": "P1"
+    },
+    {
+      "class": "11б",
+      "subject": "kazakh",
+      "teacher": "Нәдірғожа Г",
+      "room": "unverified:10а",
+      "day": "D1",
+      "period": "P6"
+    },
+    {
+      "class": "11б",
+      "subject": "kazakh",
+      "teacher": "Нәдірғожа Г",
+      "room": "unverified:10а",
+      "day": "D3",
+      "period": "P3"
+    },
+    {
+      "class": "11б",
+      "subject": "kazakh",
+      "teacher": "Нәдірғожа Г",
+      "room": "unverified:11б",
+      "day": "D4",
+      "period": "P3"
+    },
+    {
+      "class": "11б",
+      "subject": "russian",
+      "teacher": "Разихова А",
+      "room": "unverified:11в",
+      "day": "D3",
+      "period": "P2"
+    },
+    {
+      "class": "11б",
+      "subject": "russian",
+      "teacher": "Разихова А",
+      "room": "unverified:11в",
+      "day": "D3",
+      "period": "P4"
+    },
+    {
+      "class": "11б",
+      "subject": "chemistry",
+      "teacher": "Ғалиматолла М",
+      "room": "proxy:chemistry",
+      "day": "D2",
+      "period": "P7"
+    },
+    {
+      "class": "11б",
+      "subject": "chemistry",
+      "teacher": "Ғалиматолла М",
+      "room": "proxy:chemistry",
+      "day": "D5",
+      "period": "P4"
+    },
+    {
+      "class": "11б",
+      "subject": "geography",
+      "teacher": "Аккайнанова Н",
+      "room": "unverified:11в",
+      "day": "D1",
+      "period": "P4"
+    },
+    {
+      "class": "11б",
+      "subject": "geography",
+      "teacher": "Аккайнанова Н",
+      "room": "unverified:10б",
+      "day": "D5",
+      "period": "P5"
+    },
+    {
+      "class": "11б",
+      "subject": "math",
+      "teacher": "Бисенгалиева Г",
+      "room": "unverified:11в",
+      "day": "D1",
+      "period": "P5"
+    },
+    {
+      "class": "11б",
+      "subject": "math",
+      "teacher": "Бисенгалиева Г",
+      "room": "unverified:11в",
+      "day": "D2",
+      "period": "P5"
+    },
+    {
+      "class": "11б",
+      "subject": "math",
+      "teacher": "Бисенгалиева Г",
+      "room": "unverified:10а",
+      "day": "D3",
+      "period": "P6"
+    },
+    {
+      "class": "11б",
+      "subject": "math",
+      "teacher": "Бисенгалиева Г",
+      "room": "unverified:10а",
+      "day": "D4",
+      "period": "P2"
+    },
+    {
+      "class": "11б",
+      "subject": "math",
+      "teacher": "Бисенгалиева Г",
+      "room": "unverified:11а",
+      "day": "D4",
+      "period": "P6"
+    },
+    {
+      "class": "11б",
+      "subject": "pe",
+      "teacher": "Муратов Сабыржан",
+      "room": "unverified:11в",
+      "day": "D2",
+      "period": "P6"
+    },
+    {
+      "class": "11б",
+      "subject": "pe",
+      "teacher": "Муратов Сабыржан",
+      "room": "unverified:10а",
+      "day": "D4",
+      "period": "P5"
+    },
+    {
+      "class": "11б",
+      "subject": "pe",
+      "teacher": "Муратов Сабыржан",
+      "room": "unverified:11в",
+      "day": "D5",
+      "period": "P1"
+    },
+    {
+      "class": "11б",
+      "subject": "biology",
+      "teacher": "Құбайдуллина Р",
+      "room": "proxy:biology",
+      "day": "D1",
+      "period": "P1"
+    },
+    {
+      "class": "11б",
+      "subject": "biology",
+      "teacher": "Құбайдуллина Р",
+      "room": "proxy:biology",
+      "day": "D5",
+      "period": "P6"
+    },
+    {
+      "class": "11б",
+      "subject": "informatics",
+      "teacher": "unverified:11б:informatics",
+      "room": "unverified:10б",
+      "day": "D2",
+      "period": "P2"
+    },
+    {
+      "class": "11б",
+      "subject": "informatics",
+      "teacher": "unverified:11б:informatics",
+      "room": "unverified:10а",
+      "day": "D5",
+      "period": "P2"
+    },
+    {
+      "class": "11б",
+      "subject": "military",
+      "teacher": "Каллепесов Т",
+      "room": "unverified:10а",
+      "day": "D3",
+      "period": "P1"
+    },
+    {
+      "class": "11в",
+      "subject": "history",
+      "teacher": "Жұмабаева А",
+      "room": "unverified:10а",
+      "day": "D1",
+      "period": "P4"
+    },
+    {
+      "class": "11в",
+      "subject": "history",
+      "teacher": "Жұмабаева А",
+      "room": "unverified:10а",
+      "day": "D2",
+      "period": "P4"
+    },
+    {
+      "class": "11в",
+      "subject": "history",
+      "teacher": "Жұмабаева А",
+      "room": "unverified:11в",
+      "day": "D3",
+      "period": "P6"
+    },
+    {
+      "class": "11в",
+      "subject": "history",
+      "teacher": "Жұмабаева А",
+      "room": "unverified:11в",
+      "day": "D4",
+      "period": "P3"
+    },
+    {
+      "class": "11в",
+      "subject": "english",
+      "teacher": "unverified:11в:english",
+      "room": "unverified:10а",
+      "day": "D2",
+      "period": "P2"
+    },
+    {
+      "class": "11в",
+      "subject": "english",
+      "teacher": "unverified:11в:english",
+      "room": "unverified:10в",
+      "day": "D4",
+      "period": "P6"
+    },
+    {
+      "class": "11в",
+      "subject": "physics",
+      "teacher": "Жулдаева С",
+      "room": "proxy:physics",
+      "day": "D1",
+      "period": "P5"
+    },
+    {
+      "class": "11в",
+      "subject": "physics",
+      "teacher": "Жулдаева С",
+      "room": "proxy:physics",
+      "day": "D4",
+      "period": "P2"
+    },
+    {
+      "class": "11в",
+      "subject": "physics",
+      "teacher": "Жулдаева С",
+      "room": "proxy:physics",
+      "day": "D5",
+      "period": "P5"
+    },
+    {
+      "class": "11в",
+      "subject": "kazakh",
+      "teacher": "Куандыкова Э",
+      "room": "unverified:10а",
+      "day": "D3",
+      "period": "P4"
+    },
+    {
+      "class": "11в",
+      "subject": "kazakh",
+      "teacher": "Куандыкова Э",
+      "room": "unverified:11в",
+      "day": "D4",
+      "period": "P5"
+    },
+    {
+      "class": "11в",
+      "subject": "kazakh",
+      "teacher": "Куандыкова Э",
+      "room": "unverified:11в",
+      "day": "D5",
+      "period": "P2"
+    },
+    {
+      "class": "11в",
+      "subject": "russian",
+      "teacher": "Разихова А",
+      "room": "unverified:10а",
+      "day": "D1",
+      "period": "P3"
+    },
+    {
+      "class": "11в",
+      "subject": "russian",
+      "teacher": "Разихова А",
+      "room": "unverified:10а",
+      "day": "D2",
+      "period": "P6"
+    },
+    {
+      "class": "11в",
+      "subject": "chemistry",
+      "teacher": "Ғалиматолла М",
+      "room": "proxy:chemistry",
+      "day": "D1",
+      "period": "P2"
+    },
+    {
+      "class": "11в",
+      "subject": "chemistry",
+      "teacher": "Ғалиматолла М",
+      "room": "proxy:chemistry",
+      "day": "D4",
+      "period": "P4"
+    },
+    {
+      "class": "11в",
+      "subject": "geography",
+      "teacher": "Аккайнанова Н",
+      "room": "unverified:11в",
+      "day": "D5",
+      "period": "P4"
+    },
+    {
+      "class": "11в",
+      "subject": "geography",
+      "teacher": "Аккайнанова Н",
+      "room": "unverified:10б",
+      "day": "D5",
+      "period": "P6"
+    },
+    {
+      "class": "11в",
+      "subject": "math",
+      "teacher": "Ғазизов Р",
+      "room": "unverified:11б",
+      "day": "D2",
+      "period": "P1"
+    },
+    {
+      "class": "11в",
+      "subject": "math",
+      "teacher": "Ғазизов Р",
+      "room": "unverified:11б",
+      "day": "D2",
+      "period": "P3"
+    },
+    {
+      "class": "11в",
+      "subject": "math",
+      "teacher": "Ғазизов Р",
+      "room": "unverified:11а",
+      "day": "D3",
+      "period": "P3"
+    },
+    {
+      "class": "11в",
+      "subject": "math",
+      "teacher": "Ғазизов Р",
+      "room": "unverified:11б",
+      "day": "D5",
+      "period": "P1"
+    },
+    {
+      "class": "11в",
+      "subject": "math",
+      "teacher": "Ғазизов Р",
+      "room": "unverified:10в",
+      "day": "D5",
+      "period": "P3"
+    },
+    {
+      "class": "11в",
+      "subject": "pe",
+      "teacher": "Муратов Сабыржан",
+      "room": "unverified:11б",
+      "day": "D2",
+      "period": "P7"
+    },
+    {
+      "class": "11в",
+      "subject": "pe",
+      "teacher": "Муратов Сабыржан",
+      "room": "unverified:11а",
+      "day": "D3",
+      "period": "P2"
+    },
+    {
+      "class": "11в",
+      "subject": "pe",
+      "teacher": "Муратов Сабыржан",
+      "room": "unverified:11в",
+      "day": "D4",
+      "period": "P1"
+    },
+    {
+      "class": "11в",
+      "subject": "biology",
+      "teacher": "Базарова Ш",
+      "room": "proxy:biology",
+      "day": "D1",
+      "period": "P6"
+    },
+    {
+      "class": "11в",
+      "subject": "biology",
+      "teacher": "Базарова Ш",
+      "room": "proxy:biology",
+      "day": "D3",
+      "period": "P5"
+    },
+    {
+      "class": "11в",
+      "subject": "informatics",
+      "teacher": "unverified:11в:informatics",
+      "room": "unverified:11а",
+      "day": "D2",
+      "period": "P5"
+    },
+    {
+      "class": "11в",
+      "subject": "informatics",
+      "teacher": "unverified:11в:informatics",
+      "room": "unverified:10в",
+      "day": "D3",
+      "period": "P1"
+    },
+    {
+      "class": "11в",
+      "subject": "military",
+      "teacher": "Каллепесов Т",
+      "room": "unverified:10а",
+      "day": "D1",
+      "period": "P1"
+    },
+    {
+      "class": "11в",
+      "subject": "math_special",
+      "teacher": "unverified:11в:math_special",
+      "room": "unverified:11б",
+      "day": "D3",
+      "period": "P7"
+    },
+    {
+      "class": "11в",
+      "subject": "math_special",
+      "teacher": "unverified:11в:math_special",
+      "room": "unverified:10а",
+      "day": "D4",
+      "period": "P7"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "not_checked": [
+      "electives",
+      "individual_choice",
+      "asynchronous_or_different_subject_groups",
+      "partial_subject_splitting",
+      "alternating_weeks",
+      "travel_time",
+      "textbook_weight",
+      "within_lesson_screen_time",
+      "full_sanitary_audit",
+      "medical_or_pedagogical_effectiveness"
+    ],
+    "lesson_count": 197,
+    "class_lesson_count": 197
+  },
+  "metrics": {
+    "D": "584/5",
+    "B": "1532",
+    "Z": "23",
+    "E": "146/4185",
+    "Bn": "383/837",
+    "Zn": "23/180",
+    "F": "8346893/40594500",
+    "I": "166937860",
+    "U": "811890000",
+    "D_LB": "198/25",
+    "D_minus_LB": "2722/25"
+  }
+}

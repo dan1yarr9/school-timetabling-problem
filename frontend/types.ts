@@ -28,13 +28,7 @@ export interface Timetable {
 export interface Instance {
   id: string;
   days: Record<string, string[]>;
-  bells: Record<
-    string,
-    {
-      start: string;
-      end: string;
-    }
-  >;
+  bells: Record<string, [start: number, end: number]>;
   classes: Record<
     string,
     {

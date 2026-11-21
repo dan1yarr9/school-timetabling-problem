@@ -1,0 +1,492 @@
+﻿resource,type,class_id,subject,slot,grid_cell,basis
+Мадина,teacher,7а,math,D1:P1,C144,unique_tariff_D26
+Жалелов Ермек,teacher,7б,pe,D1:P1,D144,unique_tariff_E41
+pe,room_type_demand,7б,pe,D1:P1,D144,grid_subject_room_unknown
+Бисенгалиева Г,teacher,7в,math,D1:P1,E144,unique_tariff_F24
+Ғалиматолла М,teacher,8а,chemistry,D1:P1,F144,unique_tariff_G37
+chemistry,room_type_demand,8а,chemistry,D1:P1,F144,grid_subject_room_unknown
+Разихова А,teacher,8б,russian,D1:P1,G144,unique_tariff_H20
+Таженова А,teacher,8в,english,D1:P1,H144,candidate_tariff_I16
+Шөлдепбергенова Л,teacher,8в,english,D1:P1,H144,candidate_tariff_I19
+Ғазизов Р,teacher,9а,math,D1:P1,I144,unique_tariff_J25
+Аккайнанова Н,teacher,9б,geography,D1:P1,J144,unique_tariff_K39
+Базарбаева Ә,teacher,9в,math,D1:P1,K144,unique_tariff_L27
+Жауынбаева А,teacher,7а,history,D1:P2,C145,unique_tariff_D13
+Разихова А,teacher,7б,russian,D1:P2,D145,unique_tariff_E20
+Жалелов Ермек,teacher,7в,pe,D1:P2,E145,unique_tariff_F41
+pe,room_type_demand,7в,pe,D1:P2,E145,grid_subject_room_unknown
+Базарбаева Ә,teacher,8а,math,D1:P2,F145,unique_tariff_G27
+Нәдірғожа Г,teacher,8б,kazakh,D1:P2,G145,unique_tariff_H10
+Муратов Сабыржан,teacher,8в,pe,D1:P2,H145,unique_tariff_I42
+pe,room_type_demand,8в,pe,D1:P2,H145,grid_subject_room_unknown
+Жулдаева С,teacher,9а,physics,D1:P2,I145,unique_tariff_J32
+physics,room_type_demand,9а,physics,D1:P2,I145,grid_subject_room_unknown
+Тулегенова К,teacher,9б,english,D1:P2,J145,candidate_tariff_K15
+Таженова А,teacher,9б,english,D1:P2,J145,candidate_tariff_K16
+Базарова Ш,teacher,9в,biology,D1:P2,K145,unique_tariff_L36
+biology,room_type_demand,9в,biology,D1:P2,K145,grid_subject_room_unknown
+Тулегенова К,teacher,7а,english,D1:P3,C146,candidate_tariff_D15
+Шөлдепбергенова Л,teacher,7а,english,D1:P3,C146,candidate_tariff_D19
+Жауынбаева А,teacher,7б,history,D1:P3,D146,unique_tariff_E13
+Тажигалиева Б,teacher,7в,chemistry,D1:P3,E146,unique_tariff_F38
+chemistry,room_type_demand,7в,chemistry,D1:P3,E146,grid_subject_room_unknown
+Нәдірғожа Г,teacher,8а,kazakh,D1:P3,F146,unique_tariff_G10
+Муратов Сабыржан,teacher,8б,pe,D1:P3,G146,unique_tariff_H42
+pe,room_type_demand,8б,pe,D1:P3,G146,grid_subject_room_unknown
+Аккайнанова Н,teacher,8в,geography,D1:P3,H146,unique_tariff_I39
+Нугманова А,teacher,9а,russian,D1:P3,I146,unique_tariff_J22
+Дармуханова А,teacher,9б,history,D1:P3,J146,unique_tariff_K12
+Тлектес,teacher,9в,pe,D1:P3,K146,unique_tariff_L43
+pe,room_type_demand,9в,pe,D1:P3,K146,grid_subject_room_unknown
+Жалелов Ермек,teacher,7а,pe,D1:P4,C147,unique_tariff_D41
+pe,room_type_demand,7а,pe,D1:P4,C147,grid_subject_room_unknown
+Мадина,teacher,7б,math,D1:P4,D147,unique_tariff_E26
+Тулегенова К,teacher,7в,english,D1:P4,E147,candidate_tariff_F15
+Шөлдепбергенова Л,teacher,7в,english,D1:P4,E147,candidate_tariff_F19
+Муратов Сабыржан,teacher,8а,pe,D1:P4,F147,unique_tariff_G42
+pe,room_type_demand,8а,pe,D1:P4,F147,grid_subject_room_unknown
+Базарбаева Ә,teacher,8б,math,D1:P4,G147,unique_tariff_H27
+Джукабаева Г,teacher,8в,physics,D1:P4,H147,unique_tariff_I28
+physics,room_type_demand,8в,physics,D1:P4,H147,grid_subject_room_unknown
+Тажигалиева Б,teacher,9а,chemistry,D1:P4,I147,unique_tariff_J38
+chemistry,room_type_demand,9а,chemistry,D1:P4,I147,grid_subject_room_unknown
+Ибрагимова Г,teacher,9б,physics,D1:P4,J147,unique_tariff_K29
+physics,room_type_demand,9б,physics,D1:P4,J147,grid_subject_room_unknown
+Нәдірғожа Г,teacher,9в,kazakh,D1:P4,K147,unique_tariff_L10
+Куандыкова Э,teacher,7а,kazakh,D1:P5,C148,unique_tariff_D7
+Сапиева А,teacher,7б,kazakh,D1:P5,D148,unique_tariff_E6
+Жұмабаева А,teacher,7в,history,D1:P5,E148,unique_tariff_F11
+Таженова А,teacher,8а,english,D1:P5,F148,candidate_tariff_G16
+Шөлдепбергенова Л,teacher,8а,english,D1:P5,F148,candidate_tariff_G19
+Тажигалиева Б,teacher,8б,chemistry,D1:P5,G148,unique_tariff_H38
+chemistry,room_type_demand,8б,chemistry,D1:P5,G148,grid_subject_room_unknown
+Нәдірғожа Г,teacher,8в,kazakh,D1:P5,H148,unique_tariff_I10
+Тлектес,teacher,9а,pe,D1:P5,I148,unique_tariff_J43
+pe,room_type_demand,9а,pe,D1:P5,I148,grid_subject_room_unknown
+Мадина,teacher,9б,math,D1:P5,J148,unique_tariff_K26
+Аккайнанова Н,teacher,9в,geography,D1:P5,K148,unique_tariff_L39
+Ғалиматолла М,teacher,7а,chemistry,D1:P6,C149,unique_tariff_D37
+chemistry,room_type_demand,7а,chemistry,D1:P6,C149,grid_subject_room_unknown
+Тажигалиева Б,teacher,7б,chemistry,D1:P6,D149,unique_tariff_E38
+chemistry,room_type_demand,7б,chemistry,D1:P6,D149,grid_subject_room_unknown
+Сапиева А,teacher,7в,kazakh,D1:P6,E149,unique_tariff_F6
+Есенгазы Аяжан,teacher,8а,geography,D1:P6,F149,unique_tariff_G40
+Таженова А,teacher,8б,english,D1:P6,G149,candidate_tariff_H16
+Шөлдепбергенова Л,teacher,8б,english,D1:P6,G149,candidate_tariff_H19
+Бисенгалиева Г,teacher,8в,math,D1:P6,H149,unique_tariff_I24
+Куандыкова Э,teacher,9а,kazakh,D1:P6,I149,unique_tariff_J7
+Тлектес,teacher,9б,pe,D1:P6,J149,unique_tariff_K43
+pe,room_type_demand,9б,pe,D1:P6,J149,grid_subject_room_unknown
+Разихова А,teacher,9в,russian,D1:P6,K149,unique_tariff_L20
+Жұмабаева А,teacher,7а,safety,D1:P7,C150,precaution_tariff_X11
+Жұмабаева А,teacher,8в,safety,D1:P7,H150,precaution_tariff_X11
+Имашова Ш.Б,teacher,7а,biology,D2:P1,C151,unique_tariff_D4
+biology,room_type_demand,7а,biology,D2:P1,C151,grid_subject_room_unknown
+Тулегенова К,teacher,7б,english,D2:P1,D151,candidate_tariff_E15
+Уразгалиева Г,teacher,7б,english,D2:P1,D151,candidate_tariff_E18
+Разихова А,teacher,7в,russian,D2:P1,E151,unique_tariff_F20
+Базарбаева Ә,teacher,8а,math,D2:P1,F151,unique_tariff_G27
+Базарбаева Ә,teacher,8б,math,D2:P1,G151,unique_tariff_H27
+Бисенгалиева Г,teacher,8в,math,D2:P1,H151,unique_tariff_I24
+Дармуханова А,teacher,9а,history,D2:P1,I151,unique_tariff_J12
+Умбеткалиева Ж.Ш,teacher,9б,biology,D2:P1,J151,unique_tariff_K5
+biology,room_type_demand,9б,biology,D2:P1,J151,grid_subject_room_unknown
+Жауынбаева А,teacher,9в,history,D2:P1,K151,unique_tariff_L13
+Куандыкова Э,teacher,7а,kazakh,D2:P2,C152,unique_tariff_D7
+Ибрагимова Г,teacher,7б,physics,D2:P2,D152,unique_tariff_E29
+physics,room_type_demand,7б,physics,D2:P2,D152,grid_subject_room_unknown
+Имашова Ш.Б,teacher,7в,biology,D2:P2,E152,unique_tariff_F4
+biology,room_type_demand,7в,biology,D2:P2,E152,grid_subject_room_unknown
+Нәдірғожа Г,teacher,8а,kazakh,D2:P2,F152,unique_tariff_G10
+Разихова А,teacher,8б,russian,D2:P2,G152,unique_tariff_H20
+Муратов Сабыржан,teacher,8в,pe,D2:P2,H152,unique_tariff_I42
+pe,room_type_demand,8в,pe,D2:P2,H152,grid_subject_room_unknown
+Базарова Ш,teacher,9а,biology,D2:P2,I152,unique_tariff_J36
+biology,room_type_demand,9а,biology,D2:P2,I152,grid_subject_room_unknown
+Ғалиматолла М,teacher,9б,chemistry,D2:P2,J152,unique_tariff_K37
+chemistry,room_type_demand,9б,chemistry,D2:P2,J152,grid_subject_room_unknown
+Базарбаева Ә,teacher,9в,math,D2:P2,K152,unique_tariff_L27
+Разихова А,teacher,7а,russian,D2:P3,C153,unique_tariff_D20
+Мадина,teacher,7б,math,D2:P3,D153,unique_tariff_E26
+Бисенгалиева Г,teacher,7в,math,D2:P3,E153,unique_tariff_F24
+Дармуханова А,teacher,8а,history,D2:P3,F153,unique_tariff_G12
+Муратов Сабыржан,teacher,8б,pe,D2:P3,G153,unique_tariff_H42
+pe,room_type_demand,8б,pe,D2:P3,G153,grid_subject_room_unknown
+Нәдірғожа Г,teacher,8в,kazakh,D2:P3,H153,unique_tariff_I10
+Куандыкова Э,teacher,9а,kazakh,D2:P3,I153,unique_tariff_J7
+Мадина,teacher,9б,math,D2:P3,J153,unique_tariff_K26
+Тажигалиева Б,teacher,9в,chemistry,D2:P3,K153,unique_tariff_L38
+chemistry,room_type_demand,9в,chemistry,D2:P3,K153,grid_subject_room_unknown
+Мадина,teacher,7а,math,D2:P4,C154,unique_tariff_D26
+Есенгазы Аяжан,teacher,7б,geography,D2:P4,D154,unique_tariff_E40
+Сапиева А,teacher,7в,kazakh,D2:P4,E154,unique_tariff_F6
+Муратов Сабыржан,teacher,8а,pe,D2:P4,F154,unique_tariff_G42
+pe,room_type_demand,8а,pe,D2:P4,F154,grid_subject_room_unknown
+Ибрагимова Г,teacher,8б,physics,D2:P4,G154,unique_tariff_H29
+physics,room_type_demand,8б,physics,D2:P4,G154,grid_subject_room_unknown
+Разихова А,teacher,8в,russian,D2:P4,H154,unique_tariff_I20
+Тлектес,teacher,9а,pe,D2:P4,I154,unique_tariff_J43
+pe,room_type_demand,9а,pe,D2:P4,I154,grid_subject_room_unknown
+Сдихова Ж,teacher,9б,kazakh,D2:P4,J154,candidate_tariff_K8
+Нәдірғожа Г,teacher,9б,kazakh,D2:P4,J154,candidate_tariff_K10
+Джукабаева Г,teacher,9в,physics,D2:P4,K154,unique_tariff_L28
+physics,room_type_demand,9в,physics,D2:P4,K154,grid_subject_room_unknown
+Джукабаева Г,teacher,7а,physics,D2:P5,C155,unique_tariff_D28
+physics,room_type_demand,7а,physics,D2:P5,C155,grid_subject_room_unknown
+Сапиева А,teacher,7б,kazakh,D2:P5,D155,unique_tariff_E6
+Жұмабаева А,teacher,7в,history,D2:P5,E155,unique_tariff_F11
+Разихова А,teacher,8а,russian,D2:P5,F155,unique_tariff_G20
+Қалыбек ағай,teacher,8б,history,D2:P5,G155,unique_tariff_H14
+Дармуханова А,teacher,8в,history,D2:P5,H155,unique_tariff_I12
+Ғазизов Р,teacher,9а,math,D2:P5,I155,unique_tariff_J25
+Тулегенова К,teacher,9б,english,D2:P5,J155,candidate_tariff_K15
+Таженова А,teacher,9б,english,D2:P5,J155,candidate_tariff_K16
+Нәдірғожа Г,teacher,9в,kazakh,D2:P5,K155,unique_tariff_L10
+Жауынбаева А,teacher,7а,history,D2:P6,C156,unique_tariff_D13
+Құбайдуллина Р,teacher,7б,biology,D2:P6,D156,unique_tariff_E35
+biology,room_type_demand,7б,biology,D2:P6,D156,grid_subject_room_unknown
+Ибрагимова Г,teacher,7в,physics,D2:P6,E156,unique_tariff_F29
+physics,room_type_demand,7в,physics,D2:P6,E156,grid_subject_room_unknown
+Джукабаева Г,teacher,8а,physics,D2:P6,F156,unique_tariff_G28
+physics,room_type_demand,8а,physics,D2:P6,F156,grid_subject_room_unknown
+Нәдірғожа Г,teacher,8б,kazakh,D2:P6,G156,unique_tariff_H10
+Ғалиматолла М,teacher,8в,chemistry,D2:P6,H156,unique_tariff_I37
+chemistry,room_type_demand,8в,chemistry,D2:P6,H156,grid_subject_room_unknown
+Тулегенова К,teacher,9а,english,D2:P6,I156,candidate_tariff_J15
+Таженова А,teacher,9а,english,D2:P6,I156,candidate_tariff_J16
+Дармуханова А,teacher,9б,history,D2:P6,J156,unique_tariff_K12
+Базарова Ш,teacher,9в,biology,D2:P6,K156,unique_tariff_L36
+biology,room_type_demand,9в,biology,D2:P6,K156,grid_subject_room_unknown
+Жұмабаева А,teacher,7б,safety,D2:P7,D157,precaution_tariff_X11
+Жұмабаева А,teacher,7в,safety,D2:P7,E157,precaution_tariff_X11
+Құбайдуллина Р,teacher,8б,biology,D2:P7,G157,special_possible_unique_tariff_H35
+biology,room_type_demand,8б,biology,D2:P7,G157,grid_subject_room_unknown
+Дармуханова А,teacher,9а,history,D2:P7,I157,unique_tariff_J12
+Разихова А,teacher,9б,russian,D2:P7,J157,unique_tariff_K20
+Тулегенова К,teacher,9в,english,D2:P7,K157,candidate_tariff_L15
+Таженова А,teacher,9в,english,D2:P7,K157,candidate_tariff_L16
+Мадина,teacher,7а,math,D3:P1,C158,unique_tariff_D26
+Жалелов Ермек,teacher,7б,pe,D3:P1,D158,unique_tariff_E41
+pe,room_type_demand,7б,pe,D3:P1,D158,grid_subject_room_unknown
+Ибрагимова Г,teacher,7в,physics,D3:P1,E158,unique_tariff_F29
+physics,room_type_demand,7в,physics,D3:P1,E158,grid_subject_room_unknown
+Имашова Ш.Б,teacher,8а,biology,D3:P1,F158,unique_tariff_G4
+biology,room_type_demand,8а,biology,D3:P1,F158,grid_subject_room_unknown
+Базарбаева Ә,teacher,8б,math,D3:P1,G158,unique_tariff_H27
+Джукабаева Г,teacher,8в,physics,D3:P1,H158,unique_tariff_I28
+physics,room_type_demand,8в,physics,D3:P1,H158,grid_subject_room_unknown
+Дармуханова А,teacher,9а,history,D3:P1,I158,unique_tariff_J12
+Умбеткалиева Ж.Ш,teacher,9б,biology,D3:P1,J158,unique_tariff_K5
+biology,room_type_demand,9б,biology,D3:P1,J158,grid_subject_room_unknown
+Тулегенова К,teacher,9в,english,D3:P1,K158,candidate_tariff_L15
+Таженова А,teacher,9в,english,D3:P1,K158,candidate_tariff_L16
+Куандыкова Э,teacher,7а,kazakh,D3:P2,C159,unique_tariff_D7
+Құбайдуллина Р,teacher,7б,biology,D3:P2,D159,unique_tariff_E35
+biology,room_type_demand,7б,biology,D3:P2,D159,grid_subject_room_unknown
+Есенгазы Аяжан,teacher,7в,geography,D3:P2,E159,unique_tariff_F40
+Дармуханова А,teacher,8а,history,D3:P2,F159,unique_tariff_G12
+Таженова А,teacher,8б,english,D3:P2,G159,candidate_tariff_H16
+Шөлдепбергенова Л,teacher,8б,english,D3:P2,G159,candidate_tariff_H19
+Имашова Ш.Б,teacher,8в,biology,D3:P2,H159,unique_tariff_I4
+biology,room_type_demand,8в,biology,D3:P2,H159,grid_subject_room_unknown
+Нугманова А,teacher,9а,russian,D3:P2,I159,unique_tariff_J22
+Мадина,teacher,9б,math,D3:P2,J159,unique_tariff_K26
+Тажигалиева Б,teacher,9в,chemistry,D3:P2,K159,unique_tariff_L38
+chemistry,room_type_demand,9в,chemistry,D3:P2,K159,grid_subject_room_unknown
+Жалелов Ермек,teacher,7а,pe,D3:P3,C160,unique_tariff_D41
+pe,room_type_demand,7а,pe,D3:P3,C160,grid_subject_room_unknown
+Мадина,teacher,7б,math,D3:P3,D160,unique_tariff_E26
+Бисенгалиева Г,teacher,7в,math,D3:P3,E160,unique_tariff_F24
+Таженова А,teacher,8а,english,D3:P3,F160,candidate_tariff_G16
+Шөлдепбергенова Л,teacher,8а,english,D3:P3,F160,candidate_tariff_G19
+Ибрагимова Г,teacher,8б,physics,D3:P3,G160,unique_tariff_H29
+physics,room_type_demand,8б,physics,D3:P3,G160,grid_subject_room_unknown
+Дармуханова А,teacher,8в,history,D3:P3,H160,unique_tariff_I12
+Куандыкова Э,teacher,9а,kazakh,D3:P3,I160,unique_tariff_J7
+Разихова А,teacher,9б,russian,D3:P3,J160,unique_tariff_K20
+Жауынбаева А,teacher,9в,history,D3:P3,K160,unique_tariff_L13
+Ғалиматолла М,teacher,7а,chemistry,D3:P4,C161,unique_tariff_D37
+chemistry,room_type_demand,7а,chemistry,D3:P4,C161,grid_subject_room_unknown
+Тажигалиева Б,teacher,7б,chemistry,D3:P4,D161,unique_tariff_E38
+chemistry,room_type_demand,7б,chemistry,D3:P4,D161,grid_subject_room_unknown
+Жұмабаева А,teacher,7в,history,D3:P4,E161,unique_tariff_F11
+Базарбаева Ә,teacher,8а,math,D3:P4,F161,unique_tariff_G27
+Есенгазы Аяжан,teacher,8б,geography,D3:P4,G161,unique_tariff_H40
+Бисенгалиева Г,teacher,8в,math,D3:P4,H161,unique_tariff_I24
+Тулегенова К,teacher,9а,english,D3:P4,I161,candidate_tariff_J15
+Таженова А,teacher,9а,english,D3:P4,I161,candidate_tariff_J16
+Сдихова Ж,teacher,9б,kazakh,D3:P4,J161,candidate_tariff_K8
+Нәдірғожа Г,teacher,9б,kazakh,D3:P4,J161,candidate_tariff_K10
+Тлектес,teacher,9в,pe,D3:P4,K161,unique_tariff_L43
+pe,room_type_demand,9в,pe,D3:P4,K161,grid_subject_room_unknown
+Тулегенова К,teacher,7а,english,D3:P5,C162,candidate_tariff_D15
+Шөлдепбергенова Л,teacher,7а,english,D3:P5,C162,candidate_tariff_D19
+Жауынбаева А,teacher,7б,history,D3:P5,D162,unique_tariff_E13
+Айман,teacher,7в,informatics,D3:P5,E162,candidate_tariff_F33
+Абилкакимова Э,teacher,7в,informatics,D3:P5,E162,candidate_tariff_F34
+informatics,room_type_demand,7в,informatics,D3:P5,E162,grid_subject_room_unknown
+Разихова А,teacher,8а,russian,D3:P5,F162,unique_tariff_G20
+Тажигалиева Б,teacher,8б,chemistry,D3:P5,G162,unique_tariff_H38
+chemistry,room_type_demand,8б,chemistry,D3:P5,G162,grid_subject_room_unknown
+Нәдірғожа Г,teacher,8в,kazakh,D3:P5,H162,unique_tariff_I10
+Ғазизов Р,teacher,9а,math,D3:P5,I162,unique_tariff_J25
+Усенова Эльза,teacher,9б,technology,D3:P5,J162,unique_tariff_K45
+Базарбаева Ә,teacher,9в,math,D3:P5,K162,unique_tariff_L27
+Жауынбаева А,teacher,7а,history,D3:P6,C163,unique_tariff_D13
+Тулегенова К,teacher,7б,english,D3:P6,D163,candidate_tariff_E15
+Уразгалиева Г,teacher,7б,english,D3:P6,D163,candidate_tariff_E18
+Тажигалиева Б,teacher,7в,chemistry,D3:P6,E163,unique_tariff_F38
+chemistry,room_type_demand,7в,chemistry,D3:P6,E163,grid_subject_room_unknown
+Айман,teacher,8а,informatics,D3:P6,F163,candidate_tariff_G33
+Абилкакимова Э,teacher,8а,informatics,D3:P6,F163,candidate_tariff_G34
+informatics,room_type_demand,8а,informatics,D3:P6,F163,grid_subject_room_unknown
+Құбайдуллина Р,teacher,8б,biology,D3:P6,G163,unique_tariff_H35
+biology,room_type_demand,8б,biology,D3:P6,G163,grid_subject_room_unknown
+Разихова А,teacher,8в,russian,D3:P6,H163,unique_tariff_I20
+Усенова Эльза,teacher,9а,technology,D3:P6,I163,unique_tariff_J45
+Тлектес,teacher,9б,pe,D3:P6,J163,unique_tariff_K43
+pe,room_type_demand,9б,pe,D3:P6,J163,grid_subject_room_unknown
+Джукабаева Г,teacher,9в,physics,D3:P6,K163,unique_tariff_L28
+physics,room_type_demand,9в,physics,D3:P6,K163,grid_subject_room_unknown
+Құбайдуллина Р,teacher,7б,biology,D3:P7,D164,special_possible_unique_tariff_E35
+biology,room_type_demand,7б,biology,D3:P7,D164,grid_subject_room_unknown
+Тулегенова К,teacher,7в,english,D3:P7,E164,candidate_tariff_F15
+Шөлдепбергенова Л,teacher,7в,english,D3:P7,E164,candidate_tariff_F19
+Қалыбек ағай,teacher,8б,history,D3:P7,G164,unique_tariff_H14
+Жұмабаева А,teacher,9а,safety,D3:P7,I164,precaution_tariff_X11
+Разихова А,teacher,9в,russian,D3:P7,K164,unique_tariff_L20
+Мадина,teacher,7а,math,D4:P1,C165,unique_tariff_D26
+Разихова А,teacher,7б,russian,D4:P1,D165,unique_tariff_E20
+Имашова Ш.Б,teacher,7в,biology,D4:P1,E165,unique_tariff_F4
+biology,room_type_demand,7в,biology,D4:P1,E165,grid_subject_room_unknown
+Дармуханова А,teacher,8а,history,D4:P1,F165,unique_tariff_G12
+Құбайдуллина Р,teacher,8б,biology,D4:P1,G165,unique_tariff_H35
+biology,room_type_demand,8б,biology,D4:P1,G165,grid_subject_room_unknown
+Бисенгалиева Г,teacher,8в,math,D4:P1,H165,unique_tariff_I24
+Ғазизов Р,teacher,9а,math,D4:P1,I165,unique_tariff_J25
+Умбеткалиева Ж.Ш,teacher,9б,biology,D4:P1,J165,unique_tariff_K5
+biology,room_type_demand,9б,biology,D4:P1,J165,grid_subject_room_unknown
+Тулегенова К,teacher,9в,english,D4:P1,K165,candidate_tariff_L15
+Таженова А,teacher,9в,english,D4:P1,K165,candidate_tariff_L16
+Имашова Ш.Б,teacher,7а,biology,D4:P2,C166,unique_tariff_D4
+biology,room_type_demand,7а,biology,D4:P2,C166,grid_subject_room_unknown
+Мадина,teacher,7б,math,D4:P2,D166,unique_tariff_E26
+Жалелов Ермек,teacher,7в,pe,D4:P2,E166,unique_tariff_F41
+pe,room_type_demand,7в,pe,D4:P2,E166,grid_subject_room_unknown
+Нәдірғожа Г,teacher,8а,kazakh,D4:P2,F166,unique_tariff_G10
+Разихова А,teacher,8б,russian,D4:P2,G166,unique_tariff_H20
+Муратов Сабыржан,teacher,8в,pe,D4:P2,H166,unique_tariff_I42
+pe,room_type_demand,8в,pe,D4:P2,H166,grid_subject_room_unknown
+Дармуханова А,teacher,9а,history,D4:P2,I166,unique_tariff_J12
+Тулегенова К,teacher,9б,english,D4:P2,J166,candidate_tariff_K15
+Таженова А,teacher,9б,english,D4:P2,J166,candidate_tariff_K16
+Базарбаева Ә,teacher,9в,math,D4:P2,K166,unique_tariff_L27
+Есенгазы Аяжан,teacher,7а,geography,D4:P3,C167,unique_tariff_D40
+Жалелов Ермек,teacher,7б,pe,D4:P3,D167,unique_tariff_E41
+pe,room_type_demand,7б,pe,D4:P3,D167,grid_subject_room_unknown
+Ибрагимова Г,teacher,7в,physics,D4:P3,E167,unique_tariff_F29
+physics,room_type_demand,7в,physics,D4:P3,E167,grid_subject_room_unknown
+Муратов Сабыржан,teacher,8а,pe,D4:P3,F167,unique_tariff_G42
+pe,room_type_demand,8а,pe,D4:P3,F167,grid_subject_room_unknown
+Базарбаева Ә,teacher,8б,math,D4:P3,G167,unique_tariff_H27
+Разихова А,teacher,8в,russian,D4:P3,H167,unique_tariff_I20
+Тулегенова К,teacher,9а,english,D4:P3,I167,candidate_tariff_J15
+Таженова А,teacher,9а,english,D4:P3,I167,candidate_tariff_J16
+Дармуханова А,teacher,9б,history,D4:P3,J167,unique_tariff_K12
+Айман,teacher,9в,informatics,D4:P3,K167,candidate_tariff_L33
+Абилкакимова Э,teacher,9в,informatics,D4:P3,K167,candidate_tariff_L34
+informatics,room_type_demand,9в,informatics,D4:P3,K167,grid_subject_room_unknown
+Жалелов Ермек,teacher,7а,pe,D4:P4,C168,unique_tariff_D41
+pe,room_type_demand,7а,pe,D4:P4,C168,grid_subject_room_unknown
+Айман,teacher,7б,informatics,D4:P4,D168,candidate_tariff_E33
+Абилкакимова Э,teacher,7б,informatics,D4:P4,D168,candidate_tariff_E34
+informatics,room_type_demand,7б,informatics,D4:P4,D168,grid_subject_room_unknown
+Бисенгалиева Г,teacher,7в,math,D4:P4,E168,unique_tariff_F24
+Разихова А,teacher,8а,russian,D4:P4,F168,unique_tariff_G20
+Нәдірғожа Г,teacher,8б,kazakh,D4:P4,G168,unique_tariff_H10
+Усенова Эльза,teacher,8в,technology,D4:P4,H168,unique_tariff_I45
+Жулдаева С,teacher,9а,physics,D4:P4,I168,unique_tariff_J32
+physics,room_type_demand,9а,physics,D4:P4,I168,grid_subject_room_unknown
+Мадина,teacher,9б,math,D4:P4,J168,unique_tariff_K26
+Жауынбаева А,teacher,9в,history,D4:P4,K168,unique_tariff_L13
+Айман,teacher,7а,informatics,D4:P5,C169,candidate_tariff_D33
+Абилкакимова Э,teacher,7а,informatics,D4:P5,C169,candidate_tariff_D34
+informatics,room_type_demand,7а,informatics,D4:P5,C169,grid_subject_room_unknown
+Сапиева А,teacher,7б,kazakh,D4:P5,D169,unique_tariff_E6
+Разихова А,teacher,7в,russian,D4:P5,E169,unique_tariff_F20
+Базарбаева Ә,teacher,8а,math,D4:P5,F169,unique_tariff_G27
+Усенова Эльза,teacher,8б,technology,D4:P5,G169,unique_tariff_H45
+Таженова А,teacher,8в,english,D4:P5,H169,candidate_tariff_I16
+Шөлдепбергенова Л,teacher,8в,english,D4:P5,H169,candidate_tariff_I19
+Тажигалиева Б,teacher,9а,chemistry,D4:P5,I169,unique_tariff_J38
+chemistry,room_type_demand,9а,chemistry,D4:P5,I169,grid_subject_room_unknown
+Ибрагимова Г,teacher,9б,physics,D4:P5,J169,unique_tariff_K29
+physics,room_type_demand,9б,physics,D4:P5,J169,grid_subject_room_unknown
+Нәдірғожа Г,teacher,9в,kazakh,D4:P5,K169,unique_tariff_L10
+Разихова А,teacher,7а,russian,D4:P6,C170,unique_tariff_D20
+Ибрагимова Г,teacher,7б,physics,D4:P6,D170,unique_tariff_E29
+physics,room_type_demand,7б,physics,D4:P6,D170,grid_subject_room_unknown
+Сапиева А,teacher,7в,kazakh,D4:P6,E170,unique_tariff_F6
+Усенова Эльза,teacher,8а,technology,D4:P6,F170,unique_tariff_G45
+Муратов Сабыржан,teacher,8б,pe,D4:P6,G170,unique_tariff_H42
+pe,room_type_demand,8б,pe,D4:P6,G170,grid_subject_room_unknown
+Айман,teacher,8в,informatics,D4:P6,H170,candidate_tariff_I33
+Абилкакимова Э,teacher,8в,informatics,D4:P6,H170,candidate_tariff_I34
+informatics,room_type_demand,8в,informatics,D4:P6,H170,grid_subject_room_unknown
+Аккайнанова Н,teacher,9а,geography,D4:P6,I170,unique_tariff_J39
+Сдихова Ж,teacher,9б,kazakh,D4:P6,J170,candidate_tariff_K8
+Нәдірғожа Г,teacher,9б,kazakh,D4:P6,J170,candidate_tariff_K10
+Джукабаева Г,teacher,9в,physics,D4:P6,K170,unique_tariff_L28
+physics,room_type_demand,9в,physics,D4:P6,K170,grid_subject_room_unknown
+Жұмабаева А,teacher,8а,safety,D4:P7,F171,precaution_tariff_X11
+Тажигалиева Б,teacher,8б,chemistry,D4:P7,G171,special_possible_unique_tariff_H38
+chemistry,room_type_demand,8б,chemistry,D4:P7,G171,grid_subject_room_unknown
+Дармуханова А,teacher,8в,history,D4:P7,H171,unique_tariff_I12
+Нугманова А,teacher,9а,russian,D4:P7,I171,unique_tariff_J22
+Жұмабаева А,teacher,9в,safety,D4:P7,K171,precaution_tariff_X11
+Жауынбаева А,teacher,7а,history,D5:P1,C172,unique_tariff_D13
+Тулегенова К,teacher,7б,english,D5:P1,D172,candidate_tariff_E15
+Уразгалиева Г,teacher,7б,english,D5:P1,D172,candidate_tariff_E18
+Усенова Эльза,teacher,7в,technology,D5:P1,E172,unique_tariff_F45
+Ғалиматолла М,teacher,8а,chemistry,D5:P1,F172,unique_tariff_G37
+chemistry,room_type_demand,8а,chemistry,D5:P1,F172,grid_subject_room_unknown
+Базарбаева Ә,teacher,8б,math,D5:P1,G172,unique_tariff_H27
+Имашова Ш.Б,teacher,8в,biology,D5:P1,H172,unique_tariff_I4
+biology,room_type_demand,8в,biology,D5:P1,H172,grid_subject_room_unknown
+Базарова Ш,teacher,9а,biology,D5:P1,I172,unique_tariff_J36
+biology,room_type_demand,9а,biology,D5:P1,I172,grid_subject_room_unknown
+Дармуханова А,teacher,9б,history,D5:P1,J172,unique_tariff_K12
+Разихова А,teacher,9в,russian,D5:P1,K172,unique_tariff_L20
+Тулегенова К,teacher,7а,english,D5:P2,C173,candidate_tariff_D15
+Шөлдепбергенова Л,teacher,7а,english,D5:P2,C173,candidate_tariff_D19
+Құбайдуллина Р,teacher,7б,biology,D5:P2,D173,unique_tariff_E35
+biology,room_type_demand,7б,biology,D5:P2,D173,grid_subject_room_unknown
+Жалелов Ермек,teacher,7в,pe,D5:P2,E173,unique_tariff_F41
+pe,room_type_demand,7в,pe,D5:P2,E173,grid_subject_room_unknown
+Имашова Ш.Б,teacher,8а,biology,D5:P2,F173,unique_tariff_G4
+biology,room_type_demand,8а,biology,D5:P2,F173,grid_subject_room_unknown
+Нәдірғожа Г,teacher,8б,kazakh,D5:P2,G173,unique_tariff_H10
+Джукабаева Г,teacher,8в,physics,D5:P2,H173,unique_tariff_I28
+physics,room_type_demand,8в,physics,D5:P2,H173,grid_subject_room_unknown
+Дармуханова А,teacher,9а,history,D5:P2,I173,unique_tariff_J12
+Ғалиматолла М,teacher,9б,chemistry,D5:P2,J173,unique_tariff_K37
+chemistry,room_type_demand,9б,chemistry,D5:P2,J173,grid_subject_room_unknown
+Базарбаева Ә,teacher,9в,math,D5:P2,K173,unique_tariff_L27
+Джукабаева Г,teacher,7а,physics,D5:P3,C174,unique_tariff_D28
+physics,room_type_demand,7а,physics,D5:P3,C174,grid_subject_room_unknown
+Сапиева А,teacher,7б,kazakh,D5:P3,D174,unique_tariff_E6
+Тулегенова К,teacher,7в,english,D5:P3,E174,candidate_tariff_F15
+Шөлдепбергенова Л,teacher,7в,english,D5:P3,E174,candidate_tariff_F19
+Базарбаева Ә,teacher,8а,math,D5:P3,F174,unique_tariff_G27
+Айман,teacher,8б,informatics,D5:P3,G174,candidate_tariff_H33
+Абилкакимова Э,teacher,8б,informatics,D5:P3,G174,candidate_tariff_H34
+informatics,room_type_demand,8б,informatics,D5:P3,G174,grid_subject_room_unknown
+Бисенгалиева Г,teacher,8в,math,D5:P3,H174,unique_tariff_I24
+Куандыкова Э,teacher,9а,kazakh,D5:P3,I174,unique_tariff_J7
+Разихова А,teacher,9б,russian,D5:P3,J174,unique_tariff_K20
+Тлектес,teacher,9в,pe,D5:P3,K174,unique_tariff_L43
+pe,room_type_demand,9в,pe,D5:P3,K174,grid_subject_room_unknown
+Куандыкова Э,teacher,7а,kazakh,D5:P4,C175,unique_tariff_D7
+Мадина,teacher,7б,math,D5:P4,D175,unique_tariff_E26
+Бисенгалиева Г,teacher,7в,math,D5:P4,E175,unique_tariff_F24
+Джукабаева Г,teacher,8а,physics,D5:P4,F175,unique_tariff_G28
+physics,room_type_demand,8а,physics,D5:P4,F175,grid_subject_room_unknown
+Құбайдуллина Р,teacher,8б,biology,D5:P4,G175,unique_tariff_H35
+biology,room_type_demand,8б,biology,D5:P4,G175,grid_subject_room_unknown
+Таженова А,teacher,8в,english,D5:P4,H175,candidate_tariff_I16
+Шөлдепбергенова Л,teacher,8в,english,D5:P4,H175,candidate_tariff_I19
+Ғазизов Р,teacher,9а,math,D5:P4,I175,unique_tariff_J25
+Мадина,teacher,9б,math,D5:P4,J175,unique_tariff_K26
+Нәдірғожа Г,teacher,9в,kazakh,D5:P4,K175,unique_tariff_L10
+Мадина,teacher,7а,math,D5:P5,C176,unique_tariff_D26
+Усенова Эльза,teacher,7б,technology,D5:P5,D176,unique_tariff_E45
+Разихова А,teacher,7в,russian,D5:P5,E176,unique_tariff_F20
+Дармуханова А,teacher,8а,history,D5:P5,F176,unique_tariff_G12
+Таженова А,teacher,8б,english,D5:P5,G176,candidate_tariff_H16
+Шөлдепбергенова Л,teacher,8б,english,D5:P5,G176,candidate_tariff_H19
+Ғалиматолла М,teacher,8в,chemistry,D5:P5,H176,unique_tariff_I37
+chemistry,room_type_demand,8в,chemistry,D5:P5,H176,grid_subject_room_unknown
+Айман,teacher,9а,informatics,D5:P5,I176,candidate_tariff_J33
+Абилкакимова Э,teacher,9а,informatics,D5:P5,I176,candidate_tariff_J34
+informatics,room_type_demand,9а,informatics,D5:P5,I176,grid_subject_room_unknown
+Сдихова Ж,teacher,9б,kazakh,D5:P5,J176,candidate_tariff_K8
+Нәдірғожа Г,teacher,9б,kazakh,D5:P5,J176,candidate_tariff_K10
+Жауынбаева А,teacher,9в,history,D5:P5,K176,unique_tariff_L13
+Разихова А,teacher,7а,russian,D5:P6,C177,unique_tariff_D20
+Жауынбаева А,teacher,7б,history,D5:P6,D177,unique_tariff_E13
+Сапиева А,teacher,7в,kazakh,D5:P6,E177,unique_tariff_F6
+Таженова А,teacher,8а,english,D5:P6,F177,candidate_tariff_G16
+Шөлдепбергенова Л,teacher,8а,english,D5:P6,F177,candidate_tariff_G19
+Қалыбек ағай,teacher,8б,history,D5:P6,G177,unique_tariff_H14
+Нәдірғожа Г,teacher,8в,kazakh,D5:P6,H177,unique_tariff_I10
+Тлектес,teacher,9а,pe,D5:P6,I177,unique_tariff_J43
+pe,room_type_demand,9а,pe,D5:P6,I177,grid_subject_room_unknown
+Айман,teacher,9б,informatics,D5:P6,J177,candidate_tariff_K33
+Абилкакимова Э,teacher,9б,informatics,D5:P6,J177,candidate_tariff_K34
+informatics,room_type_demand,9б,informatics,D5:P6,J177,grid_subject_room_unknown
+Усенова Эльза,teacher,9в,technology,D5:P6,K177,unique_tariff_L45
+Усенова Эльза,teacher,7а,technology,D5:P7,C178,unique_tariff_D45
+Разихова А,teacher,7б,russian,D5:P7,D178,unique_tariff_E20
+Нәдірғожа Г,teacher,8а,kazakh,D5:P7,F178,unique_tariff_G10
+Жұмабаева А,teacher,8б,safety,D5:P7,G178,precaution_tariff_X11
+Тлектес,teacher,9б,pe,D5:P7,J178,unique_tariff_K43
+pe,room_type_demand,9б,pe,D5:P7,J178,grid_subject_room_unknown
+Ундаганова Г,teacher,10а,english,D1:P2,L145,held_candidate_tariff_M17
+Шөлдепбергенова Л,teacher,10а,english,D1:P2,L145,held_candidate_tariff_M19
+Ундаганова Г,teacher,10а,english,D2:P5,L155,held_candidate_tariff_M17
+Шөлдепбергенова Л,teacher,10а,english,D2:P5,L155,held_candidate_tariff_M19
+Ундаганова Г,teacher,10а,english,D4:P2,L166,held_candidate_tariff_M17
+Шөлдепбергенова Л,teacher,10а,english,D4:P2,L166,held_candidate_tariff_M19
+Ибрагимова Г,teacher,10а,informatics,D5:P1,L172,held_candidate_tariff_M31
+Айман,teacher,10а,informatics,D5:P1,L172,held_candidate_tariff_M33
+Ибрагимова Г,teacher,10б,informatics,D2:P1,M151,held_candidate_tariff_N31
+Айман,teacher,10б,informatics,D2:P1,M151,held_candidate_tariff_N33
+Тулегенова К,teacher,10б,english,D2:P4,M154,held_candidate_tariff_N15
+Шөлдепбергенова Л,teacher,10б,english,D2:P4,M154,held_candidate_tariff_N19
+Жауынбаева А,teacher,10б,history,D2:P5,M155,held_unique_tariff_N13
+Жұмабаева А,teacher,10б,safety,D3:P7,M164,held_precaution_tariff_X11
+Жауынбаева А,teacher,10б,history,D4:P1,M165,held_unique_tariff_N13
+Ибрагимова Г,teacher,10б,informatics,D4:P2,M166,held_candidate_tariff_N31
+Айман,teacher,10б,informatics,D4:P2,M166,held_candidate_tariff_N33
+Тулегенова К,teacher,10б,english,D4:P4,M168,held_candidate_tariff_N15
+Шөлдепбергенова Л,teacher,10б,english,D4:P4,M168,held_candidate_tariff_N19
+Жауынбаева А,teacher,10б,law,D5:P2,M173,held_precaution_history_or_safety
+Жұмабаева А,teacher,10б,law,D5:P2,M173,held_precaution_history_or_safety
+Жауынбаева А,teacher,10б,history,D5:P3,M174,held_unique_tariff_N13
+Разихова А,teacher,10в,russian,D1:P4,N147,held_candidate_tariff_O20
+Нугманова А,teacher,10в,russian,D1:P4,N147,held_candidate_tariff_O22
+Қалыбек ағай,teacher,10в,law,D1:P6,N149,held_precaution_history_or_safety
+Жұмабаева А,teacher,10в,law,D1:P6,N149,held_precaution_history_or_safety
+Ундаганова Г,teacher,10в,english,D2:P3,N153,held_candidate_tariff_O17
+Шөлдепбергенова Л,teacher,10в,english,D2:P3,N153,held_candidate_tariff_O19
+Қалыбек ағай,teacher,10в,history,D2:P6,N156,held_unique_tariff_O14
+Ғазизов Р,teacher,10в,math,D2:P7,N157,held_special_unique_tariff_O25
+Қалыбек ағай,teacher,10в,history,D3:P6,N163,held_unique_tariff_O14
+Разихова А,teacher,10в,russian,D3:P7,N164,held_candidate_tariff_O20
+Нугманова А,teacher,10в,russian,D3:P7,N164,held_candidate_tariff_O22
+Ибрагимова Г,teacher,10в,informatics,D4:P1,N165,held_candidate_tariff_O31
+Айман,teacher,10в,informatics,D4:P1,N165,held_candidate_tariff_O33
+Ундаганова Г,teacher,10в,english,D4:P3,N167,held_candidate_tariff_O17
+Шөлдепбергенова Л,teacher,10в,english,D4:P3,N167,held_candidate_tariff_O19
+Ибрагимова Г,teacher,10в,informatics,D5:P4,N175,held_candidate_tariff_O31
+Айман,teacher,10в,informatics,D5:P4,N175,held_candidate_tariff_O33
+Қалыбек ағай,teacher,10в,history,D5:P5,N176,held_unique_tariff_O14
+Ғазизов Р,teacher,10в,math,D5:P7,N178,held_special_unique_tariff_O25
+Ундаганова Г,teacher,11а,english,D1:P5,O148,held_unique_tariff_P17
+Ундаганова Г,teacher,11а,english,D2:P6,O156,held_unique_tariff_P17
+Айман,teacher,11а,informatics,D3:P2,O159,held_unique_tariff_P33
+Ундаганова Г,teacher,11а,english,D4:P1,O165,held_unique_tariff_P17
+Ундаганова Г,teacher,11б,english,D2:P1,P151,held_unique_tariff_Q17
+Айман,teacher,11б,informatics,D2:P2,P152,held_unique_tariff_Q33
+Ундаганова Г,teacher,11б,english,D4:P4,P168,held_unique_tariff_Q17
+Айман,teacher,11б,informatics,D5:P2,P173,held_unique_tariff_Q33
+Ундаганова Г,teacher,11в,english,D2:P2,Q152,held_candidate_tariff_R17
+Шөлдепбергенова Л,teacher,11в,english,D2:P2,Q152,held_candidate_tariff_R19
+Ибрагимова Г,teacher,11в,informatics,D2:P5,Q155,held_candidate_tariff_R31
+Айман,teacher,11в,informatics,D2:P5,Q155,held_candidate_tariff_R33
+Ибрагимова Г,teacher,11в,informatics,D3:P1,Q158,held_candidate_tariff_R31
+Айман,teacher,11в,informatics,D3:P1,Q158,held_candidate_tariff_R33
+Ғазизов Р,teacher,11в,math,D3:P7,Q164,held_special_unique_tariff_R25
+Ундаганова Г,teacher,11в,english,D4:P6,Q170,held_candidate_tariff_R17
+Шөлдепбергенова Л,teacher,11в,english,D4:P6,Q170,held_candidate_tariff_R19
+Ғазизов Р,teacher,11в,math,D4:P7,Q171,held_special_unique_tariff_R25

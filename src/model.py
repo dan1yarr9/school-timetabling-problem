@@ -10,7 +10,7 @@ from fractions import Fraction as F
 import math, time
 from ortools.sat.python import cp_model
 from ortools.linear_solver import pywraplp
-from config import slots, lesson_groups
+from config import lesson_groups
 from validator import input_errors
 from metrics import scaling, totals
 

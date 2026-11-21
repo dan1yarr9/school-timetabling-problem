@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 MODEL = "gemini-4-hydrogen"
 ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models/" + MODEL
 UNAVAILABLE = "AI уақытша қолжетімсіз. Кесте мен solver жұмысын жалғастырады."
-SYSTEM = """Сен SCTP зерттеу көмекшісісің. Әрдайым қазақша жауап бер.
+SYSTEM = """Сен мектеп кестесін зерттеуге көмектесесің. Әрдайым қазақша жауап бер.
 Help users understand the selected school timetable, measurements, and solver.
 Answer the actual question first in clear Kazakh, usually 40–100 words; use more
 only when needed. Explain unfamiliar terms once. Avoid sales claims and filler.
@@ -65,6 +65,16 @@ SCHEMA = {
     "required": ["answer", "preset", "time_limit"],
     "additionalProperties": False,
 }
+THINKING_CONFIG = {"thinkingLevel": "low", "includeThoughts": False}
+PROBE = {
+    "contents": [
+        {"role": "user", "parts": [{"text": "Reply with exactly: OK"}]}
+    ],
+    "generationConfig": {
+        "thinkingConfig": THINKING_CONFIG,
+        "maxOutputTokens": 128,
+    },
+}
 
 
 class AssistantUnavailable(Exception):
@@ -110,6 +120,17 @@ def read_key(root=ROOT):
     return ""
 
 
+def generated_text(result):
+    candidate = result["candidates"][0]
+    if candidate.get("finishReason") != "STOP":
+        raise ValueError("Incomplete response")
+    return "".join(
+        part.get("text", "")
+        for part in candidate["content"]["parts"]
+        if not part.get("thought")
+    ).strip()
+
+
 class Assistant:
     def __init__(self, manager, presets, root=ROOT):
         self.manager = manager
@@ -122,23 +143,17 @@ class Assistant:
         self.checked_until = 0
         self.bundles = {}
 
-    def request(self, key, payload=None):
+    def request(self, key, payload, *, timeout=20):
         request = Request(
-            ENDPOINT + (":generateContent" if payload is not None else ""),
-            data=(
-                json.dumps(payload, ensure_ascii=False).encode()
-                if payload is not None
-                else None
-            ),
+            ENDPOINT + ":generateContent",
+            data=json.dumps(payload, ensure_ascii=False).encode(),
             headers={
                 "x-goog-api-key": key,
                 "Content-Type": "application/json",
             },
         )
         try:
-            with urlopen(
-                request, timeout=20 if payload is not None else 4
-            ) as response:
+            with urlopen(request, timeout=timeout) as response:
                 raw = response.read(131073)
             if len(raw) > 131072:
                 raise ValueError("Oversized upstream response")
@@ -164,11 +179,12 @@ class Assistant:
                 self.available = False
             elif time.monotonic() >= self.checked_until:
                 try:
-                    model = self.request(key)
-                    self.available = "generateContent" in model.get(
-                        "supportedGenerationMethods", []
-                    )
-                except (AssistantUnavailable, TypeError):
+                    result = self.request(key, PROBE, timeout=8)
+                    self.available = generated_text(result) == "OK"
+                except (
+                    AssistantUnavailable, AttributeError, KeyError,
+                    IndexError, TypeError, ValueError,
+                ):
                     self.available = False
                 self.checked_until = time.monotonic() + 30
             return {
@@ -332,9 +348,9 @@ class Assistant:
         if not self.slot.acquire(blocking=False):
             raise AssistantBusy("AI алдыңғы сұраққа жауап беруде")
         try:
+            evidence, source = self.evidence(body)
             if not self.status()["available"]:
                 raise AssistantUnavailable(UNAVAILABLE)
-            evidence, source = self.evidence(body)
             if "paper" in evidence:
                 evidence["paper"] = paper_excerpt(evidence["paper"], message)
             contents.append(
@@ -362,24 +378,13 @@ class Assistant:
                 "generationConfig": {
                     "responseMimeType": "application/json",
                     "responseJsonSchema": SCHEMA,
-                    "thinkingConfig": {
-                        "thinkingLevel": "low",
-                        "includeThoughts": False,
-                    },
+                    "thinkingConfig": THINKING_CONFIG,
                     "maxOutputTokens": 4096,
                 },
             }
             try:
                 result = self.request(read_key(self.root), payload)
-                candidate = result["candidates"][0]
-                if candidate.get("finishReason") != "STOP":
-                    raise ValueError("Incomplete response")
-                text = "".join(
-                    p.get("text", "")
-                    for p in candidate["content"]["parts"]
-                    if not p.get("thought")
-                )
-                reply = json.loads(text)
+                reply = json.loads(generated_text(result))
                 answer = reply["answer"]
                 preset, limit = reply["preset"], reply["time_limit"]
                 if (

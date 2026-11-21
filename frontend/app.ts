@@ -1,3 +1,5 @@
+import { renderToString } from 'katex';
+import 'katex/dist/katex.min.css';
 import {
   labels,
   days,
@@ -9,6 +11,7 @@ import {
   comparePair,
 } from './view.js';
 import { mountAssistant } from './assistant';
+import { mountSchoolPilot } from './school-pilot';
 import type {
   Bundle,
   Context,
@@ -24,8 +27,11 @@ const $ = <T extends HTMLElement = HTMLElement>(selector: string) =>
   document.querySelector<T>(selector)!;
 const main = $('#content');
 const dayLabels: Record<string, string> = days;
+const weekdayNames: Record<string, string> = {
+  D1: 'Дүйсенбі', D2: 'Сейсенбі', D3: 'Сәрсенбі', D4: 'Бейсенбі', D5: 'Жұма',
+};
 const subjectLabels: Record<string, string> = subjects;
-const routeLabels: Record<string, string> = labels;
+const routeLabels: Record<string, string> = { school: 'Мектеп пилоты', ...labels, overview: 'Синтетикалық тәжірибелер', timetable: 'Барлық кестелер', live: 'Есептеу', model: 'Модель', assistant: 'AI көмекші' };
 const terminal = new Set([
   'COMPLETED',
   'FAILED',
@@ -91,13 +97,12 @@ function chooseDataset(value: string) {
     ) || pairChoices()[0];
   state.pairInstance = pair.instance_id;
   state.pairBackend = pair.backend;
-  strip();
   render();
 }
 function datasetControl() {
-  $('#dataset-control').innerHTML = `<select
+  $('#dataset-control').innerHTML = `<label for="dataset-select" class="control-caption">Деректер көзі</label><select
     id="dataset-select"
-    aria-label="Нәтиже көзі"
+    aria-label="Деректер көзі"
   >
     <option value="published" ${dataset === 'published' ? 'selected' : ''}>
       Жарияланған benchmark
@@ -110,8 +115,12 @@ function datasetControl() {
       P1 жаңа саясаты
     </option>
   </select>`;
-  $('#dataset-select').onchange = () =>
-    chooseDataset($<HTMLSelectElement>('#dataset-select').value);
+  const select = $<HTMLSelectElement>('#dataset-select');
+  select.onchange = () => {
+    const focused = document.activeElement === select;
+    chooseDataset(select.value);
+    if (focused) $('#dataset-select').focus({ preventScroll: true });
+  };
   $('#dataset-provenance').textContent = `${datasetLabel()} · ${
     dataset === 'revised' ? 'results/start_p1_study' : 'results/benchmark_600s'
   }`;
@@ -135,6 +144,7 @@ const state = {
   input: 'S6_202',
   preset: 'A',
   limit: 60,
+  dossierTab: 'schedule',
 };
 let live: LiveRun | null = null;
 let liveResult: LiveResult | null = null;
@@ -146,7 +156,8 @@ let showRaw = false;
 let eventFilter = '';
 let runStarting = false;
 let lastClock = performance.now();
-let route = 'overview';
+let route = 'school';
+let assistantSourceRoute = 'school';
 let renderQueued = false;
 let assistant: ReturnType<typeof mountAssistant> | null = null;
 const badge = (value: string) =>
@@ -188,13 +199,20 @@ const field = (
     </select></label
   >`;
 const title = (eyebrow: string, name: string, tools = '') =>
-  `<div class="view-title">
-    <div>
+  `<header class="view-title page-heading">
+    <div class="page-heading-copy">
       <span class="small-label">${eyebrow}</span>
       <h1>${name}</h1>
+      <p class="view-description">${h(({
+        comparison: 'Бір деректер нұсқасындағы алғашқы жарамды және оңтайландырылған кестелер.',
+        experiments: 'Сүзгілеңіз, салыстырыңыз және әр нәтиженің бастапқы деректерін тексеріңіз.',
+        live: 'Параметрлерді таңдаңыз. Оқиғалар мен тәуелсіз тексеру нақты уақытта көрсетіледі.',
+        model: 'Кестенің математикалық негізі: мақсат, шектеулер және дәл көрсеткіштер.',
+        inputs: 'Модельге берілген нақты деректер, ресурстар және оқу жоспары.',
+      } as Record<string, string>)[route] || '')}</p>
     </div>
-    <div class="title-tools">${tools}</div>
-  </div>`;
+    <div class="title-tools page-actions">${tools}${assistantEntry()}</div>
+  </header>`;
 const equipmentLabels: Record<string, string> = {
   lab: 'Зертхана',
   computers: 'Компьютер',
@@ -260,12 +278,12 @@ function selected(): {
     published: true,
   };
 }
-function strip() {
+function researchMetrics() {
   const stats = data.stats;
-  $('#research-strip').innerHTML = [
+  return [
     [stats.total_runs, 'Benchmark іске қосу'],
     [`${stats.cp_sat_valid} / ${stats.cp_sat_total}`, 'CP-SAT VALID'],
-    [`${f(stats.median_improvement_percent, 2)}%`, 'Жақсару медианасы'],
+    [stats.comparable_pairs, 'Салыстырмалы жұп'],
     [f(stats.minimum_F_float, 6), 'Ең төмен F'],
   ]
     .map(
@@ -331,7 +349,8 @@ function runInspector(run: Run, published = true) {
     }`;
 }
 function emptyInspector() {
-  return `<p class="inspector-hint">
+  return `<div class="inspector-head"><h2>Сабақ деректері</h2></div>
+    <p class="inspector-hint">
       Сабақты таңдаңыз — мұғалім, кабинет және топ деректері осында ашылады.
     </p>
     <details>
@@ -355,6 +374,7 @@ function lessonInspector(
   if (!rows.length) return runInspector(run, state.source === 'published');
   const lesson = rows[0];
   const cur = instance.curriculum[state.classId][lesson.subject];
+  const [start, end] = instance.bells[`${day}:${period}`];
   return `<div class="inspector-head">
       <span class="small-label">ТАҢДАЛҒАН САБАҚ</span>
       <h2>${h(subjectName(instance, lesson.subject))}</h2>
@@ -362,6 +382,7 @@ function lessonInspector(
     </div>
     ${metricLine({
       Қиындық: `L = ${cur.L}`,
+      Уақыт: `${bellTime(start)}–${bellTime(end)}`,
       'Апталық сабақ': h(cur.h),
       Тексеру: badge(run.validation_status),
     })}${rows
@@ -370,7 +391,7 @@ function lessonInspector(
           `<section class="group-detail">
             <h3>
               ${row.group ? h(row.group) : 'Толық сынып'}
-              <small>${row.group ? 'split group' : ''}</small>
+              <small>${row.group ? 'Оқу тобы' : ''}</small>
             </h3>
             ${metricLine({
               Мұғалім: h(row.teacher),
@@ -382,7 +403,7 @@ function lessonInspector(
               ),
               Сыйымдылық: h(instance.rooms[row.room].capacity),
               Жабдық: h(equipmentName(instance.rooms[row.room].equipment)),
-              'teacher caps': `${instance.teachers[row.teacher].daily_cap[day]} / күн · ${instance.teachers[row.teacher].weekly_cap} / апта`,
+              'Мұғалім лимиті': `${instance.teachers[row.teacher].daily_cap[day]} / күн · ${instance.teachers[row.teacher].weekly_cap} / апта`,
             })}
           </section>`,
       )
@@ -406,6 +427,20 @@ function inspector() {
     );
   return emptyInspector();
 }
+function heatLevel(value: number, min: number, max: number) {
+  if (max === min) return 2;
+  return Math.round(4 * Math.min(1, Math.max(0, (value - min) / (max - min))));
+}
+function bellTime(minutes: number) {
+  const hours = String(Math.floor(minutes / 60)).padStart(2, '0');
+  return `${hours}:${String(minutes % 60).padStart(2, '0')}`;
+}
+function heatLegend(comparison = false) {
+  return `<div class="heat-legend">
+    <div class="heat-key"><span>Жеңіл</span><span class="heat-swatches" aria-hidden="true">${[0, 1, 2, 3, 4].map((level) => `<i class="heat-${level}"></i>`).join('')}</span><span>Ауыр</span></div>
+    <p>Пән · қиындық L, 5–11 <span aria-hidden="true">/</span> Күн · жүктеме баллы, ${comparison ? 'екі кестеге ортақ шкала' : 'апта ішіндегі шкала'}</p>
+  </div>`;
+}
 function grid(
   run: Run,
   timetable: Timetable | undefined,
@@ -421,7 +456,13 @@ function grid(
       >
     </div>`;
   const context = timetable.classes[classId];
+  const week = Object.keys(instance.days);
   const periods = [...new Set(Object.values(instance.days).flat())];
+  const loads = Object.values(context.daily_load).concat(
+    Object.values(counterpart?.classes[classId]?.daily_load ?? {}),
+  );
+  const minimumLoad = Math.min(...loads);
+  const maximumLoad = Math.max(...loads);
   return `<div class="table-scroll grid-scroll">
       <table class="timetable ${compact ? 'compact-grid' : ''}">
         <caption class="sr-only">
@@ -430,18 +471,29 @@ function grid(
         <thead>
           <tr>
             <th scope="col">Сабақ</th>
-            ${Object.keys(instance.days)
-              .map((day) => `<th scope="col">${dayLabels[day]}</th>`)
+            ${week
+              .map((day) => {
+                const load = context.daily_load[day];
+                return `<th scope="col" class="day-load heat-${heatLevel(load, minimumLoad, maximumLoad)}" data-day="${day}">
+                  <strong>${compact ? dayLabels[day] : weekdayNames[day] || dayLabels[day]}</strong>
+                  <small>${f(load, 0)} балл</small>
+                </th>`;
+              })
               .join('')}
           </tr>
         </thead>
         <tbody>
           ${periods
             .map(
-              (period) =>
-                `<tr>
-                  <th scope="row">${period}</th>
-                  ${Object.keys(instance.days)
+              (period) => {
+                const starts = new Set(week.flatMap((day) => {
+                  const bell = instance.bells[`${day}:${period}`];
+                  return bell ? [bell[0]] : [];
+                }));
+                const start = starts.size === 1 ? [...starts][0] : undefined;
+                return `<tr>
+                  <th scope="row"><strong>${period}</strong>${compact || start === undefined ? '' : `<small>${bellTime(start)}</small>`}</th>
+                  ${week
                     .map((day) => {
                       const rows: Lesson[] = lessonCells(
                         timetable.lessons,
@@ -465,7 +517,7 @@ function grid(
                         state.lesson?.runId === run.run_id;
                       return `<td class="${changed ? 'changed' : ''}">
                         <button
-                          class="lesson ${difficulty >= 9 ? 'difficult' : ''} ${active ? 'selected' : ''} ${rows.length > 1 ? 'split' : ''}"
+                          class="lesson heat-${heatLevel(difficulty, 5, 11)} ${active ? 'selected' : ''} ${rows.length > 1 ? 'split' : ''}"
                           data-day="${day}"
                           data-period="${period}"
                           data-run="${h(run.run_id)}"
@@ -473,17 +525,18 @@ function grid(
                           aria-label="${dayLabels[day]}, ${period}, ${h(subjectName(instance, row.subject))}, L ${difficulty}${rows.length > 1 ? ', split group' : ''}"
                         >
                           <span>${h(subjectName(instance, row.subject))}</span
-                          >${rows.length > 1 ? '<small><b>G1 / G2</b></small>' : ''}
+                          ><small><b>L ${difficulty}</b>${rows.length > 1 ? '<span>G1 / G2</span>' : ''}</small>
                         </button>
                       </td>`;
                     })
                     .join('')}
-                </tr>`,
+                </tr>`;
+              },
             )
             .join('')}
         </tbody>
       </table>
-    </div>
+    </div>${compact ? '' : heatLegend()}
     <details class="grid-details">
       <summary>Жүктеме және сынып көрсеткіштері</summary>
       <div class="table-scroll">
@@ -491,7 +544,7 @@ function grid(
           <tfoot>
             <tr>
               <th scope="row">Жүктеме<small>Нақты / мақсат</small></th>
-              ${Object.keys(instance.days)
+              ${week
                 .map(
                   (day) =>
                     `<td>
@@ -541,106 +594,137 @@ function pairedSummary(instance: string, backend: string) {
         ></div>`;
   return `<div class="pair-summary">
     <div class="pair-heading">
-      <span>${h(instance)} · ${h(backend)}</span
-      ><strong>${pair ? `↓ ${f(pair.improvement_percent, 2)}%` : '—'}</strong>
+      <div><span class="small-label">${h(instance)} · ${h(backend)}</span><p>Төмен F — тиімдірек кесте</p></div>
+      <strong>${pair ? `↓ ${f(pair.improvement_percent, 2)}%` : '—'}</strong>
     </div>
-    <p class="note">
-      F — оңтайландыру мақсаты. Мәні төмен болған сайын кесте жақсырақ.
-    </p>
     <div class="objective-comparison">
       <div>
-        <span>baseline · алғашқы шешім</span
-        ><strong>${f(base.values.F, 6)}</strong>${bar(base)}
+        <span>baseline · алғашқы шешім</span>
+        <strong>${f(base.values.F, 6)}</strong>
+        <div class="bar-track" aria-hidden="true">${bar(base)}</div>
       </div>
       <div>
-        <span>optimization · оңтайландыру</span
-        ><strong>${f(opt.values.F, 6)}</strong>${bar(opt)}
+        <span>optimization · оңтайландыру</span>
+        <strong>${f(opt.values.F, 6)}</strong>
+        <div class="bar-track" aria-hidden="true">${bar(opt)}</div>
       </div>
     </div>
+    <p class="note">F — оңтайландыру мақсаты. Мәні төмен болған сайын кесте жақсырақ.</p>
     <details>
       <summary>D, B, Z салыстыруы</summary>
-      <table class="pair-values">
-        <thead>
-          <tr>
-            <th></th>
-            <th>baseline</th>
-            <th></th>
-            <th>optimization</th>
-          </tr>
-        </thead>
+      <table class="pair-values">${`<thead><tr><th></th><th>baseline</th><th></th><th>optimization</th></tr></thead>`}
         <tbody>
-          ${['D', 'B', 'Z']
-            .map(
-              (k) =>
-                `<tr>
-                  <th scope="row">${k}</th>
-                  <td>${f(base.values[k], k === 'D' ? 2 : 0)}</td>
-                  <td class="arrow">→</td>
-                  <td>${f(opt.values[k], k === 'D' ? 2 : 0)}</td>
-                </tr>`,
-            )
-            .join('')}
+          ${['D', 'B', 'Z'].map((k) => `<tr><th scope="row">${k}</th><td>${f(base.values[k], k === 'D' ? 2 : 0)}</td><td class="arrow">→</td><td>${f(opt.values[k], k === 'D' ? 2 : 0)}</td></tr>`).join('')}
         </tbody>
       </table>
     </details>
     ${pair ? '' : `<p class="note">Салыстыру үшін екі VALID нәтиже қажет.</p>`}
   </div>`;
 }
+function calendarHeading(heading: string, run: Run, tools = '', showSolverStatus = false) {
+  return `<header class="view-title calendar-heading">
+    <div class="page-heading-copy">
+      <h1>${h(heading)}</h1>
+      <p class="calendar-source">${h(run.instance_id)} <span aria-hidden="true">·</span> ${h(run.backend)} ${badge(run.validation_status)}${showSolverStatus ? badge(run.native_status) : ''}</p>
+    </div>
+    <div id="calendar-title-tools" class="title-tools">${tools}</div>
+  </header>`;
+}
+function calendarView(run: Run, timetable: Timetable | undefined, instance: Instance, classId: string, toolbar: string) {
+  return `<section class="calendar-frame" aria-label="Апта кестесі">
+    <div class="calendar-toolbar">${toolbar}</div>
+    <div class="calendar-content">
+      <div class="calendar-grid">${grid(run, timetable, instance, classId)}</div>
+      <aside id="inspector" class="calendar-inspector" aria-label="Сабақ деректері" ${state.lesson ? '' : 'hidden'}>
+        <button id="close-lesson" class="text-button" type="button" aria-label="Сабақ деректерін жабу">×</button>
+        <div id="lesson-details">${state.lesson ? inspector() : ''}</div>
+      </aside>
+    </div>
+  </section>`;
+}
 function overviewPage() {
   const run = data.runs.find((r) => r.run_id === data.stats.minimum_run)!;
+  const timetable = data.timetables[run.run_id];
+  const instance = data.instances[run.instance_id];
+  if (!instance.classes[state.classId]) state.classId = Object.keys(instance.classes)[0];
+  const classId = state.classId;
+  const context = timetable.classes[classId];
+  const maximum = Math.max(...Object.values(context.daily_load), ...Object.values(context.daily_target), 1);
+  if (state.run !== run.run_id || state.source !== 'published') state.lesson = null;
   state.run = run.run_id;
   state.source = 'published';
-  state.classId = 'C05';
-  state.lesson = null;
-  main.innerHTML =
-    title(
-      'МЕКТЕП КЕСТЕСІН ОҢТАЙЛАНДЫРУ',
-      'Зерттеу нәтижелері',
-      `<a class="button" href="#experiments"
-        >${data.stats.total_runs} нәтижені қарау →</a
-      >`,
-    ) +
-    `<p class="overview-intro">
-        CP-SAT және SCIP арқылы сабақ жүктемесін теңгеру.
-        ${data.stats.total_runs} іске қосу · ${datasetLabel()}.
-      </p>
-      <section
-        class="overview-evidence"
-        aria-label="Негізгі зерттеу нәтижелері"
-      >
-        ${$('#research-strip').innerHTML}
-      </section>
-      <section class="overview-comparison">
+  main.innerHTML = `
+    ${calendarHeading('Апталық сабақ кестесі', run)}
+    <div class="dossier-navigation">
+      <div class="dossier-tabs" role="tablist" aria-label="Досье көрінісі">
+        ${[['schedule', 'Апта кестесі'], ['evidence', 'Нәтиже мен дәлел'], ['method', 'Модель логикасы']].map(([id, label]) => `<button role="tab" id="dossier-tab-${id}" aria-controls="dossier-panel-${id}" aria-selected="${state.dossierTab === id}" tabindex="${state.dossierTab === id ? 0 : -1}" data-dossier-tab="${id}">${label}</button>`).join('')}
+      </div>
+      ${assistantEntry()}
+    </div>
+    <section id="dossier-panel-schedule" role="tabpanel" aria-labelledby="dossier-tab-schedule" ${state.dossierTab === 'schedule' ? '' : 'hidden'}>
+      ${calendarView(run, timetable, instance, classId, `
+        <div class="calendar-controls">${field('overview-class', 'Сынып', Object.keys(instance.classes), classId)}</div>
+        <button type="button" id="download-overview" class="export-button"><span class="download-icon" aria-hidden="true"></span>Жүктеу</button>`)}
+    </section>
+    <section id="dossier-panel-evidence" role="tabpanel" aria-labelledby="dossier-tab-evidence" ${state.dossierTab === 'evidence' ? '' : 'hidden'}>
+      <div class="evidence-summary">
+        <p class="research-finding"><strong>−${f(data.stats.median_improvement_percent, 2)}%</strong> <span>Алғашқы жарамды кестеге қатысты F төмендеуінің медианасы</span></p>
+        <a class="button" href="#experiments">${data.stats.total_runs} нәтижені қарау →</a>
+      </div>
+      <section class="overview-evidence" aria-label="Зерттеу дәлелдері">${researchMetrics()}</section>
+      <div class="evidence-workspace">
+      <article class="overview-comparison evidence-panel">
+        <div class="section-head"><div><span class="small-label">Салыстырмалы жұп</span><h2>Оңтайландыруға дейін және кейін</h2></div><a class="quiet-link" href="#comparison">Талдау ↗</a></div>
         ${pairedSummary(state.pairInstance, state.pairBackend)}
-      </section>
-      <section class="representative">
-        <div class="section-head">
-          <h2>
-            Ең төмен F көрсеткіші бар кесте
-            <span>· ${h(run.instance_id)} / C05</span>
-          </h2>
-          <a class="button primary" href="#timetable">Кестені зерттеу →</a>
+      </article>
+      <article class="representative load-exhibit evidence-panel">
+        <div class="section-head"><div><span class="small-label">Ең төмен F</span><h2>${h(run.instance_id)} / ${h(classId)}</h2></div>${badge(run.validation_status)}</div>
+        <div class="load-legend"><span><i class="load-key actual"></i>Күндік жүктеме</span><span><i class="load-key target"></i>Мақсатты жүктеме</span><span>балл</span></div>
+        <div class="daily-load-chart" role="img" aria-label="${h(run.instance_id)} ${h(classId)}: күндік жүктеме және мақсат, балл">
+          ${Object.keys(instance.days).map((day) => `<div class="daily-load-row"><span>${dayLabels[day]}</span><div class="daily-load-track"><span class="daily-load-bar" style="width:${context.daily_load[day] / maximum * 100}%"></span><span class="daily-load-target" style="left:${context.daily_target[day] / maximum * 100}%" aria-hidden="true"></span></div><span class="load-value">${f(context.daily_load[day], 0)} <small>/ ${f(context.daily_target[day], 1)}</small></span></div>`).join('')}
         </div>
-        <p class="note">
-          CP-SAT · optimization · ${badge(run.validation_status)} ·
-          ${policyBadge()}
-        </p>
-        ${grid(
-          run,
-          data.timetables[run.run_id],
-          data.instances[run.instance_id],
-          'C05',
-        )}
-        <div id="inspector" class="inspector" aria-label="Таңдау деректері">
-          ${emptyInspector()}
-        </div>
-      </section>
-      <p class="note">
-        <a href="/paper.pdf" target="_blank" rel="noopener"
-          >Толық зерттеу жұмысы ↗</a
-        >
-        · Синтетикалық мектептер · benchmark / 600 s
-      </p>`;
+        <div class="exhibit-footer"><span>Мектеп бойынша F <strong>${f(run.values.F, 6)}</strong></span><button class="text-button" id="preview-schedule">Кестені қарау →</button></div>
+        <p class="note">Күндік жүктеме таңдалған сыныпқа, F бүкіл мектепке қатысты.</p>
+      </article>
+      </div>
+      <p class="research-caveat">Синтетикалық мектептер. F төмендеуі физиологиялық әсерді дәлелдемейді. FEASIBLE жаһандық оптимумды дәлелдемейді.</p>
+    </section>
+    <section id="dossier-panel-method" class="method-workspace" role="tabpanel" aria-labelledby="dossier-tab-method" ${state.dossierTab === 'method' ? '' : 'hidden'}>
+      <div class="method-intro"><h2>Екі шешкіш.<br>Бір тәуелсіз тексеру.</h2><p>Пәндер, мұғалімдер мен кабинеттердің рұқсат етілген тағайындаулары бір модельге біріктіріледі.</p><a class="button" href="#model">Математикалық модель ↗</a></div>
+      <ol class="method-steps"><li><span>01</span><div><h3>Кіріс деректері</h3><p>Пәндер мен сағаттар · мұғалімдер · кабинеттер</p><a href="#inputs">Деректерді тексеру ↗</a></div></li><li><span>02</span><div><h3>Қатаң шектеулер + min F</h3><p>Күндік теңгерім · уақыт айыбы · іргелес қиын пәндер</p><div class="solver-pills"><span>CP-SAT</span><span>SCIP / MILP</span></div></div></li><li><span>03</span><div><h3>Тәуелсіз тексеру</h3><p>Тек тексеруден өткен кесте VALID деп белгіленеді.</p></div></li></ol>
+    </section>`;
+  const selectTab = (id: string, focus = false) => {
+    state.dossierTab = id;
+    document.querySelectorAll<HTMLButtonElement>('[data-dossier-tab]').forEach((button) => {
+      const active = button.dataset.dossierTab === id;
+      button.setAttribute('aria-selected', String(active));
+      button.tabIndex = active ? 0 : -1;
+      if (active && focus) button.focus();
+    });
+    document.querySelectorAll<HTMLElement>('[id^="dossier-panel-"]').forEach((panel) => { panel.hidden = panel.id !== `dossier-panel-${id}`; });
+  };
+  const tabs = [...document.querySelectorAll<HTMLButtonElement>('[data-dossier-tab]')];
+  tabs.forEach((button, index) => {
+    button.onclick = () => selectTab(button.dataset.dossierTab!);
+    button.onkeydown = (event) => {
+      let next = index;
+      if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
+      else if (event.key === 'ArrowLeft') next = (index + tabs.length - 1) % tabs.length;
+      else if (event.key === 'Home') next = 0;
+      else if (event.key === 'End') next = tabs.length - 1;
+      else return;
+      event.preventDefault();
+      selectTab(tabs[next].dataset.dossierTab!, true);
+    };
+  });
+  $('#preview-schedule').onclick = () => selectTab('schedule', true);
+  $('#overview-class').onchange = () => {
+    state.classId = $<HTMLSelectElement>('#overview-class').value;
+    state.lesson = null;
+    render();
+    $('#overview-class').focus({ preventScroll: true });
+  };
+  $('#download-overview').onclick = () => downloadTimetable(run, timetable, classId);
   bindLessons();
 }
 function timetablePage() {
@@ -649,12 +733,8 @@ function timetablePage() {
     state.classId = Object.keys(instance.classes)[0];
   const validRuns = data.runs.filter((r) => r.hasOwnProperty('run_id'));
   main.innerHTML =
-    title(
-      published ? datasetLabel() + ' / 600 s' : 'ТЕКСЕРІЛГЕН НӘТИЖЕ / live run',
-      'Апталық кесте',
-      `<button id="download-timetable">Кестені жүктеу ↓</button>`,
-    ) +
-    `<div class="controls">
+    calendarHeading('Апталық кесте', run, assistantEntry(), true) +
+    calendarView(run, timetable, instance, state.classId, `<div class="controls specimen-toolbar calendar-controls">
       <label class="field run-field"
         ><span>benchmark нәтижесі</span
         ><select id="timetable-run">
@@ -678,26 +758,11 @@ function timetablePage() {
         class="source-label"
         >${
           published
-            ? datasetLabel() + ' · 600 s'
-            : `live run · ${live?.time_limit} s`
+            ? (dataset === 'published' ? '600 s · P1 бос болуы мүмкін' : `${datasetLabel()} · 600 s`)
+            : `live run · ${live?.time_limit} s · P1 policy: ${live?.start_at_first_period ? 'enabled' : 'disabled'}`
         }</span
-      >
-    </div>` +
-    `<div class="analytical-layout">
-        <section class="primary-region">
-          <div class="section-head">
-            <h2>${h(run.instance_id)} <span>/ ${h(state.classId)}</span></h2>
-            <span
-              >${h(run.backend)} · ${h(run.mode)} ·
-              ${badge(run.native_status)}</span
-            >
-          </div>
-          ${
-            published
-              ? policyBadge()
-              : `<span class="source-label">P1 policy: ${live?.start_at_first_period ? 'enabled' : 'disabled · historical'}</span>`
-          }${grid(run, timetable, instance, state.classId)}
-          <div class="below-grid">
+      ></div><button type="button" id="download-timetable" class="export-button"><span class="download-icon" aria-hidden="true"></span>Жүктеу</button>`) +
+    `<div class="below-grid schedule-reference">
             <div class="comparison-glance">
               <span class="small-label">МЕКТЕП КӨРСЕТКІШТЕРІ</span
               >${
@@ -725,34 +790,26 @@ function timetablePage() {
                 >Кесте мысалы · 16-бет ↗</a
               >
             </details>
-          </div>
-        </section>
-        <aside id="inspector" class="inspector" aria-label="Таңдау деректері">
-          ${inspector()}
-        </aside>
-      </div>
-      ${miniConsole()}`;
+    </div>${miniConsole()}`;
   $('#timetable-run').onchange = () => {
     state.run = $<HTMLSelectElement>('#timetable-run').value;
     state.source = 'published';
     state.lesson = null;
     render();
+    $('#timetable-run').focus({ preventScroll: true });
   };
   $('#timetable-class').onchange = () => {
     state.classId = $<HTMLSelectElement>('#timetable-class').value;
     state.lesson = null;
     render();
+    $('#timetable-class').focus({ preventScroll: true });
   };
   $('#open-pair').onclick = () => {
     state.pairInstance = run.instance_id;
     state.pairBackend = run.backend;
   };
   $('#download-timetable').onclick = () => {
-    if (timetable)
-      download(
-        `${run.instance_id}-${state.classId}-timetable.json`,
-        timetable.lessons.filter((r) => r.class === state.classId),
-      );
+    if (timetable) downloadTimetable(run, timetable, state.classId);
   };
   $<HTMLButtonElement>('#download-timetable').disabled = !timetable;
   const showLive = $('#show-live-result');
@@ -764,41 +821,68 @@ function timetablePage() {
     };
   bindLessons();
 }
+function downloadTimetable(run: Run, timetable: Timetable, classId: string) {
+  download(`${run.instance_id}-${classId}-timetable.json`, timetable.lessons.filter((lesson) => lesson.class === classId));
+}
 function bindLessons() {
-  document.querySelectorAll<HTMLButtonElement>('.lesson').forEach(
+  const panel = $('#inspector');
+  const details = $('#lesson-details') || panel;
+  const lessons = [...main.querySelectorAll<HTMLButtonElement>('.lesson')];
+  let trigger = lessons.find(button => button.classList.contains('selected'));
+  const clearSelection = () => {
+    state.lesson = null;
+    for (const lesson of lessons) {
+      lesson.classList.remove('selected');
+      lesson.setAttribute('aria-pressed', 'false');
+    }
+  };
+  const close = $('#close-lesson');
+  if (close) {
+    const dismiss = () => {
+      clearSelection();
+      panel.hidden = true;
+      trigger?.focus({ preventScroll: true });
+    };
+    close.onclick = dismiss;
+    close.closest('.calendar-frame')?.addEventListener('keydown', (event) => {
+      if (event instanceof KeyboardEvent && event.key === 'Escape' && !panel.hidden) {
+        event.preventDefault();
+        dismiss();
+      }
+    });
+  }
+  lessons.forEach(
     (button) =>
       (button.onclick = () => {
+        trigger = button;
         state.lesson = {
           day: button.dataset.day!,
           period: button.dataset.period!,
           runId: button.dataset.run!,
         };
         if (state.source !== 'live') state.run = button.dataset.run!;
-        document.querySelectorAll('.lesson').forEach((el) => {
+        lessons.forEach((el) => {
           const active = el === button;
           el.classList.toggle('selected', active);
           el.setAttribute('aria-pressed', String(active));
         });
-        $('#inspector').innerHTML = inspector();
-        bindInspector();
+        details.innerHTML = inspector();
+        panel.hidden = false;
+        bindInspector(details, clearSelection);
         announce('Сабақ деректері жаңарды');
       }),
   );
-  bindInspector();
+  bindInspector(details, clearSelection);
 }
-function bindInspector() {
+function bindInspector(details: HTMLElement, clearSelection: () => void) {
   const button = $('#inspect-run');
   if (button)
     button.onclick = () => {
-      state.lesson = null;
-      $('#inspector').innerHTML = runInspector(
+      clearSelection();
+      details.innerHTML = runInspector(
         selected().run,
         selected().published,
       );
-      document.querySelectorAll('.lesson').forEach((el) => {
-        el.classList.remove('selected');
-        el.setAttribute('aria-pressed', 'false');
-      });
     };
 }
 function experimentsPage() {
@@ -808,7 +892,8 @@ function experimentsPage() {
       'Есептеу нәтижелері',
       '<button id="export-runs">JSON жүктеу ↓</button>',
     ) +
-    `<div class="controls filters">
+    `<div class="controls query-ribbon filters">
+        <span class="toolbar-label">СҮЗГІЛЕР</span>
         ${[
           ['template', 'Көлем', ['S6', 'S12', 'S24']],
           ['seed', 'Кіріс seed', ['101', '202', '303']],
@@ -1016,10 +1101,11 @@ function comparisonPage() {
   if (!instance.classes[state.classId])
     state.classId = Object.keys(instance.classes)[0];
   state.source = 'published';
-  state.run = opt.run_id;
+  state.run = state.lesson?.runId === base.run_id ? base.run_id : opt.run_id;
   main.innerHTML =
     title('baseline → optimization / ' + datasetLabel(), 'Салыстыру') +
-    `<div class="controls">
+    `<div class="controls comparison-toolbar">
+        <span class="toolbar-label">САЛЫСТЫРУ ЖҰБЫ</span>
         ${field(
           'pair-instance',
           'Дана',
@@ -1060,7 +1146,7 @@ function comparisonPage() {
           </div>
           ${
             state.compareGrids
-              ? `<div class="synchronized-grids">
+              ? `${heatLegend(true)}<div class="synchronized-grids">
                     <section>
                       <div class="section-head">
                         <h2>baseline</h2>
@@ -1146,6 +1232,8 @@ function comparisonPage() {
   bindLessons();
 }
 function modelPage() {
+  const latex = String.raw;
+  const math = (source: string, displayMode = false) => renderToString(source, { displayMode });
   main.innerHTML =
     title(
       'МАТЕМАТИКАЛЫҚ ҮЛГІ',
@@ -1154,13 +1242,15 @@ function modelPage() {
     ) +
     `<div class="analytical-layout">
         <section class="primary-region">
-          <div class="formula-main">
-            min F = w<sub>D</sub>·E + w<sub>B</sub>·Bn + w<sub>Z</sub>·Zn
+          <div class="formula-main" tabindex="0">
+            ${math(latex`\min_{q\in\mathcal{X}} F(q) = w_D E_K(q) + w_B B_n(q) + w_Z Z_n(q)`, true)}
           </div>
+          <p class="formula-description">q — кесте, 𝒳 — жарамды кестелер жиыны, F — жиынтық баға.</p>
           <div class="formula-weights">
-            w<sub>D</sub> = 819/2425
-            <span>w<sub>B</sub> = w<sub>Z</sub> = 803/2425</span>
+            <span>${math(latex`w_D = \frac{819}{2425},\quad w_B = w_Z = \frac{803}{2425}`)}</span>
+            <span>${math(latex`I = U\cdot F,\quad U > 0`)} · Дәл бүтін мақсат</span>
           </div>
+          <div class="table-scroll" tabindex="0">
           <table class="model-table">
             <thead>
               <tr>
@@ -1171,34 +1261,57 @@ function modelPage() {
             </thead>
             <tbody>
               <tr>
-                <th>D</th>
+                <th scope="row">${math(latex`D_K`)}</th>
                 <td>
-                  Σ<sub>c,d</sub> |W<sub>cd</sub> −
-                  W<sub>c</sub>K<sub>d</sub>|<small
-                    >Күндік жүктеменің мақсаттан ауытқуы</small
-                  >
+                  ${math(latex`D_K(q) = \sum_{c,d}\lvert W_{c,d} - W_c K_d\rvert`)}
+                  <small>Күндік жүктеменің мақсаттан ауытқуы</small>
                 </td>
-                <td>E = D / 2W</td>
+                <td>${math(latex`E_K = \frac{D_K}{2 W}`)}</td>
               </tr>
               <tr>
-                <th>B</th>
+                <th scope="row">B</th>
                 <td>
-                  Σ<sub>c,s,d,p</sub> L<sub>cs</sub>M<sub>dp</sub>x<sub
-                    >csdp</sub
-                  ><small>Пән қиындығы × сабақ орнының айыбы</small>
+                  ${math(latex`B = \sum_{c,s,d,p} L_{c,s} M_{d,p} x_{c,s,d,p}`)}
+                  <small>Пән қиындығы × сабақ орнының айыбы</small>
                 </td>
-                <td>Bn = B / (W·max M)</td>
+                <td>${math(latex`B_n = \frac{B}{W M_{\max}}`)}</td>
               </tr>
               <tr>
-                <th>Z</th>
+                <th scope="row">Z</th>
                 <td>
-                  Σ<sub>c,d,p</sub> z<sub>cdp</sub>z<sub>cd,p+1</sub
-                  ><small>Қатар келген күрделі пән жұптары · L ≥ 9</small>
+                  ${math(latex`Z = \sum_{c,d,p:\;p+1\in P_d} z_{c,d,p} z_{c,d,p+1}`)}
+                  <small>Қатар келген күрделі пән жұптары · L ≥ 9</small>
                 </td>
-                <td>Zn = Z / J</td>
+                <td>${math(latex`Z_n = \frac{Z}{J}`)}</td>
               </tr>
             </tbody>
           </table>
+          </div>
+          <p class="formula-description">
+            ${math(latex`W = \sum_c W_c`)} — барлық сыныптың апталық жүктемесі.
+            J — іргелес сабақ орындарының жұптары, P<sub>d</sub> — күндегі сабақ орындары.
+          </p>
+          <div class="equation-row model-profiles">
+            <div class="model-equation" tabindex="0">${math(latex`K = (0{,}18;\,0{,}23;\,0{,}23;\,0{,}20;\,0{,}16),\quad \sum_d K_d = 1`)}</div>
+            <div class="model-equation" tabindex="0">${math(latex`M_{\mathrm{P1}\text{–}\mathrm{P7}} = (1;\,0;\,0;\,1;\,1;\,2;\,2)`)}</div>
+          </div>
+          <div class="section-head">
+            <h2>Кестенің айнымалылары</h2>
+          </div>
+          <div class="model-equations">
+            <div>
+              <p>Пән тағайындау және сабақ орнының толуы</p>
+              <div class="model-equation" tabindex="0">${math(latex`o_{c,d,p} = \sum_s x_{c,s,d,p},\qquad \sum_{p\in P_d} o_{c,d,p} \in \{6,7\}`)}</div>
+            </div>
+            <div>
+              <p>Әр топқа мұғалім мен кабинет тағайындау</p>
+              <div class="model-equation" tabindex="0">${math(latex`\sum_t y^T_{c,s,d,p,g,t} = x_{c,s,d,p} = \sum_r y^R_{c,s,d,p,g,r}\quad (\forall g \in G_{s,c})`)}</div>
+            </div>
+            <div>
+              <p>Бір уақытта мұғалім мен кабинетті бір ғана топ пайдаланады</p>
+              <div class="model-equation" tabindex="0">${math(latex`\sum_{c,s,g} y^T_{c,s,d,p,g,t} \le 1,\qquad \sum_{c,s,g} y^R_{c,s,d,p,g,r} \le 1`)}</div>
+            </div>
+          </div>
           <div class="section-head">
             <h2>Қатаң шектеулер</h2>
             <span>CP-SAT / SCIP</span>
@@ -1235,9 +1348,18 @@ function modelPage() {
               >11–12-бет ↗</a
             >
           </div>
-          <div class="equation-row">
-            D ≥ D<sub>LB</sub
-            ><span>Δ &gt; ρ ⇒ E<sub>K′</sub>(u) &gt; E<sub>K′</sub>(v)</span>
+          <div class="model-equations">
+            <div>
+              <p>Бүтін жүктеменің төменгі шекарасы</p>
+              <div class="model-equation" tabindex="0">${math(latex`D_K(q) \ge D^{\mathrm{LB}} = \sum_c 2\left(m_c - \sum_{i=1}^{m_c} f_{c,(i)}\right)`)}</div>
+              <div class="model-equation" tabindex="0">${math(latex`f_{c,d} = W_c K_d - \lfloor W_c K_d \rfloor,\qquad m_c = \sum_d f_{c,d}`)}</div>
+              <small>f<sub>c,(i)</sub> — кему ретімен сұрыпталған бөлшек бөліктер.</small>
+            </div>
+            <div>
+              <p>Жүктеме профилі өзгергендегі рет тұрақтылығы</p>
+              <div class="model-equation" tabindex="0">${math(latex`\lvert E_K(q) - E_{K^\prime}(q)\rvert \le \frac{\rho}{2},\qquad \Delta > \rho \Rightarrow E_{K^\prime}(u) > E_{K^\prime}(v)`)}</div>
+              <div class="model-equation" tabindex="0">${math(latex`\rho = \sum_d \lvert K_d - K_d^\prime\rvert,\qquad \Delta = E_K(u) - E_K(v)`)}</div>
+            </div>
           </div>
         </section>
         <aside class="inspector">
@@ -1273,7 +1395,8 @@ function inputsPage() {
       'Деректер',
       '<button id="download-input">JSON жүктеу ↓</button>',
     ) +
-    `<div class="controls">
+    `<div class="controls inventory-toolbar">
+        <span class="toolbar-label">ДЕРЕКТЕР НҰСҚАСЫ</span>
         ${field(
           'input-instance',
           'Дана',
@@ -1438,8 +1561,8 @@ function livePage() {
         >${active ? 'SSE · қосылған' : 'Жергілікті solver'}</span
       >`,
     ) +
-    `<div class="analytical-layout">
-      <section class="primary-region">
+    `<div class="analytical-layout live-console-layout">
+      <section class="primary-region live-console-region">
         <div class="run-controls">
           <label class="field"
             ><span>Дайын баптау</span
@@ -1837,13 +1960,18 @@ async function startRun() {
     lastClock = performance.now();
     connect(run.id);
     runStarting = false;
-    livePage();
+    if (route === 'live') livePage();
+    else if (route === 'assistant') render();
+    else updateLiveView();
     await refreshHistory();
     announce('Нақты solver іске қосылды');
   } catch (error) {
     runStarting = false;
-    $<HTMLButtonElement>('#start-run').disabled = false;
-    $('#run-error').textContent = String(error);
+    if (route === 'live') {
+      $<HTMLButtonElement>('#start-run').disabled = false;
+      $('#run-error').textContent = String(error);
+    }
+    announce(String(error));
   }
 }
 async function cancelRun() {
@@ -1966,25 +2094,148 @@ function download(filename: string, value: unknown, type = 'application/json') {
   anchor.click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
+function workspaceNavigation() {
+  const navigation = $('#section-navigation');
+  navigation.hidden = ['school', 'overview', 'assistant'].includes(route);
+  if (navigation.hidden) {
+    navigation.replaceChildren();
+    return;
+  }
+  const groups: Record<string, [string, string][]> = {
+    research: [['overview', 'Зерттеу досьесі'], ['experiments', 'Нәтижелер тізілімі']],
+    schedule: [['timetable', 'Кестені зерттеу'], ['comparison', 'Алдында / кейін']],
+    model: [['model', 'Математикалық модель'], ['inputs', 'Кіріс деректері']],
+    live: [['live', 'Есептеу кеңістігі'], ['experiments', 'Сақталған benchmark']],
+  };
+  const group = ['overview', 'experiments'].includes(route) ? 'research' : ['timetable', 'comparison'].includes(route) ? 'schedule' : ['model', 'inputs'].includes(route) ? 'model' : 'live';
+  navigation.innerHTML = `<div class="workspace-sections">${groups[group].map(([id, label]) => `<a href="#${id}" ${id === route ? 'aria-current="page"' : ''}>${label}</a>`).join('')}</div><span class="workspace-source">${data.stats.total_runs} нәтиже <span>·</span> ${dataset === 'revised' ? 'P1 policy enabled' : 'Тарихи benchmark'}</span>`;
+}
+
+const assistantLink = '<a class="button ask-assistant" href="#assistant"><span aria-hidden="true">✦</span> AI-дан сұрау</a>';
+function assistantEntry() {
+  return `<span class="assistant-entry" data-assistant-entry>${assistant?.availability ? assistantLink : ''}</span>`;
+}
+function updateAssistantNavigation(available: boolean) {
+  const link = $('#assistant-nav');
+  if (available && !link) {
+    $('#primary-nav [data-route="live"]').insertAdjacentHTML('beforebegin', '<a id="assistant-nav" href="#assistant" data-route="assistant"><span aria-hidden="true">✦</span> AI көмекші</a>');
+  } else if (!available) {
+    link?.remove();
+    const result = $('[data-command-route="assistant"]');
+    result?.remove();
+  }
+  document.querySelectorAll('[data-assistant-entry]').forEach((entry) => {
+    entry.innerHTML = available ? assistantLink : '';
+  });
+  if (location.hash === '#assistant') {
+    render();
+    main.focus();
+    if (!available) announce('AI байланысы үзілді.');
+  }
+}
+
+function mountCommandPalette() {
+  const dialog = $<HTMLDialogElement>('#command-dialog');
+  const input = $<HTMLInputElement>('#command-search');
+  const results = $('#command-results');
+  const descriptions: Record<string, string> = {
+    school: '28.09.2026 күнгі мектеп кестесі және пилот нәтижелері',
+    overview: 'Синтетикалық сыныптардың апта жүктемесі және зерттеу нәтижелері',
+    timetable: 'Сынып, сабақ, мұғалім және кабинет',
+    comparison: 'baseline → optimization',
+    experiments: 'Сақталған нәтижелер мен сүзгілер',
+    live: 'CP-SAT / SCIP іске қосу',
+    model: 'min F, шектеулер және формулалар',
+    inputs: 'Оқу жоспары мен ресурстар',
+    assistant: 'Таңдалған деректерді қазақша түсіндіру',
+  };
+  const close = () => dialog.close();
+  function populate() {
+    const query = input.value.trim().toLocaleLowerCase();
+    const pages = Object.entries(routeLabels).filter(([id, label]) =>
+      (id !== 'assistant' || assistant?.availability) &&
+      `${id} ${label} ${descriptions[id]}`.toLocaleLowerCase().includes(query),
+    );
+    const runs = query ? data.runs.filter((run) => `${run.run_id} ${run.validation_status}`.toLocaleLowerCase().includes(query)).slice(0, 8) : [];
+    results.innerHTML = `${pages.length ? '<div class="command-group-label">БӨЛІМДЕР</div>' : ''}${pages.map(([id, label]) => `<button class="command-result" data-command-route="${id}"><span class="command-icon" aria-hidden="true">↗</span><span><strong>${h(label)}</strong><small>${h(descriptions[id])}</small></span><span class="command-enter" aria-hidden="true">↵</span></button>`).join('')}${runs.length ? '<div class="command-group-label">САҚТАЛҒАН НӘТИЖЕЛЕР</div>' : ''}${runs.map((run) => `<button class="command-result" data-command-run="${h(run.run_id)}"><span class="command-icon" aria-hidden="true">▦</span><span><strong>${h(run.instance_id)} · ${h(run.backend)}</strong><small>${h(run.mode)} · ${h(run.validation_status)} · F ${f(run.values.F, 6)}</small></span><span class="command-enter" aria-hidden="true">↵</span></button>`).join('')}${!pages.length && !runs.length ? '<p class="command-empty">Нәтиже табылмады. Басқа бөлім не дана атауын енгізіңіз.</p>' : ''}`;
+    results.querySelectorAll<HTMLButtonElement>('.command-result').forEach((button) => {
+      button.onclick = () => {
+        let destination = button.dataset.commandRoute;
+        if (button.dataset.commandRun) {
+          const run = data.runs.find((item) => item.run_id === button.dataset.commandRun)!;
+          state.run = run.run_id;
+          state.source = 'published';
+          state.lesson = null;
+          state.inspectedRun = run.run_id;
+          state.filters = {};
+          destination = 'experiments';
+        }
+        close();
+        if (location.hash === `#${destination}`) render();
+        else location.hash = destination!;
+        main.focus({ preventScroll: true });
+      };
+    });
+  }
+  const open = () => {
+    if (!data) return;
+    input.value = '';
+    populate();
+    if (!dialog.open) dialog.showModal();
+    input.focus();
+  };
+  $('#open-command').onclick = open;
+  $('#close-command').onclick = close;
+  input.oninput = populate;
+  dialog.addEventListener('click', (event) => { if (event.target === dialog) close(); });
+  dialog.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      close();
+      return;
+    }
+    const buttons = [...results.querySelectorAll<HTMLButtonElement>('.command-result')];
+    const index = buttons.indexOf(document.activeElement as HTMLButtonElement);
+    if (event.key === 'ArrowDown') { event.preventDefault(); buttons[(index + 1) % buttons.length]?.focus(); }
+    else if (event.key === 'ArrowUp') { event.preventDefault(); if (index <= 0) input.focus(); else buttons[index - 1].focus(); }
+    else if (event.key === 'Enter' && document.activeElement === input) { event.preventDefault(); buttons[0]?.click(); }
+  });
+  document.addEventListener('keydown', (event) => {
+    if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
+      event.preventDefault();
+      if (dialog.open) close(); else open();
+    }
+  });
+}
+
 function render() {
-  route = location.hash.slice(1) || 'overview';
-  if (!(route in routeLabels)) route = 'overview';
+  const requested = location.hash.slice(1) || 'school';
+  route = Object.hasOwn(routeLabels, requested) ? requested : 'school';
+  if (route === 'assistant' && !assistant?.availability) {
+    route = assistantSourceRoute;
+    if (assistant?.availability === false) window.history.replaceState(null, '', `#${route}`);
+  }
+  if (route !== 'assistant') assistantSourceRoute = route;
+  const calendarRoute = route === 'overview' || route === 'timetable';
+  const contextBar = $('#context-bar');
+  const contextTools = $('#context-tools');
+  contextBar.append(contextTools);
+  contextBar.hidden = calendarRoute || route === 'school';
   datasetControl();
-  $('#research-strip').hidden = true;
+  if (route === 'school') $('#dataset-provenance').textContent = 'Мектеп пилоты · 28.09.2026';
   main.dataset.view = route;
-  document.querySelectorAll<HTMLAnchorElement>('nav a').forEach((el) => {
-    const active =
-      el.dataset.route === route ||
-      (route === 'experiments' && el.dataset.route === 'overview') ||
-      (route === 'inputs' && el.dataset.route === 'model');
+  workspaceNavigation();
+  document.querySelectorAll<HTMLAnchorElement>('#primary-nav a').forEach((el) => {
+    const active = el.dataset.route === route;
     el.classList.toggle('active', active);
     if (active) el.setAttribute('aria-current', 'page');
     else el.removeAttribute('aria-current');
   });
   $('#breadcrumb').textContent = routeLabels[route];
-  document.title = `${routeLabels[route]} · SCTP`;
+  document.title = route === 'overview' ? 'Мектеп кестесі' : `${routeLabels[route]} · Мектеп кестесі`;
   (
     ({
+      school: () => mountSchoolPilot(main),
       overview: overviewPage,
       timetable: timetablePage,
       experiments: experimentsPage,
@@ -1992,12 +2243,16 @@ function render() {
       live: livePage,
       model: modelPage,
       inputs: inputsPage,
+      assistant: () => assistant!.show(main, assistantSourceRoute, routeLabels[assistantSourceRoute]),
     }) as Record<string, () => void>
   )[route]();
-  assistant?.contextChanged();
+  if (calendarRoute) $('#calendar-title-tools').prepend(contextTools);
 }
 window.addEventListener('hashchange', () => {
+  if (!data) return;
   render();
+  window.scrollTo({ top: 0 });
+  main.focus({ preventScroll: true });
 });
 window.addEventListener('pagehide', () => {
   if (live && !terminal.has(live.state)) {
@@ -2029,30 +2284,29 @@ async function init() {
       if (revised.ok) revisedData = await revised.json();
     } catch {}
     chooseDataset(revisedData?.ready ? 'revised' : 'published');
+    main.setAttribute('aria-busy', 'false');
+    mountCommandPalette();
     assistant = mountAssistant({
+      onAvailability: updateAssistantNavigation,
       context: () => {
+        const sourceRoute = route === 'assistant' ? assistantSourceRoute : route;
         const currentLive =
-          (route === 'live' ||
-            (route === 'timetable' && state.source === 'live')) &&
+          (sourceRoute === 'live' ||
+            (sourceRoute === 'timetable' && state.source === 'live')) &&
           live;
         const currentData = currentLive
           ? currentLive.start_at_first_period
             ? revisedData!
             : publishedData
           : data;
-        const pair =
-          route === 'comparison'
-            ? data.runs.find(
-                (r) =>
-                  r.instance_id === state.pairInstance &&
-                  r.backend === state.pairBackend &&
-                  r.mode === 'optimization',
-              )
-            : null;
+        const pair: (Run | undefined)[] = sourceRoute === 'comparison'
+          ? comparePair(data.runs, state.pairInstance, state.pairBackend)
+          : [];
+        const compared = pair.find((r) => r && r.run_id === state.lesson?.runId) ?? pair[1];
         const identity = currentLive
           ? currentLive.published
-          : pair?.run_id ||
-            (route === 'experiments' ? state.inspectedRun : null) ||
+          : compared?.run_id ||
+            (sourceRoute === 'experiments' ? state.inspectedRun : null) ||
             state.run;
         const selectedRun =
           currentData.runs.find((r) => r.run_id === identity) ||
@@ -2085,6 +2339,7 @@ async function init() {
         await startRun();
       },
     });
+    void assistant.check();
     try {
       history = await api<LiveRun[]>('/api/runs');
       const active = history.find((r) => !terminal.has(r.state));
@@ -2093,7 +2348,8 @@ async function init() {
       } else if (route === 'live') livePage();
     } catch {}
   } catch (error) {
-    main.innerHTML = `<div role="alert" class="empty">${h(error)}</div>`;
+    main.setAttribute('aria-busy', 'false');
+    main.innerHTML = `<div role="alert" class="empty"><strong>Деректер жүктелмеді</strong><p>${h(error)}</p></div>`;
   }
 }
 void init();

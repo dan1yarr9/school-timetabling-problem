@@ -25,7 +25,8 @@ test('published C05 slots, split inspector, measurements and paper',async({page,
 });
 
 test('navigation, benchmark filters, missing outcomes and aligned comparison',async({page})=>{
- await page.locator('nav a[data-route="overview"]').click();await page.getByRole('link',{name:'36 нәтижені қарау →'}).click();
+ await page.locator('nav a[data-route="overview"]').click();await page.getByRole('tab',{name:'Нәтиже мен дәлел'}).click();
+ await page.getByRole('link',{name:'36 нәтижені қарау →'}).click();
  await expect(page.locator('#run-count')).toHaveText('36 / 36');
  await page.selectOption('#filter-template','S24');await page.selectOption('#filter-backend','SCIP');
  await expect(page.locator('#run-count')).toHaveText('6 / 36');
@@ -107,7 +108,8 @@ test('duplicate prevention, navigation during run, cancellation and artifacts',a
 
 // Explicit full-budget verification; excluded from routine browser QA.
 test('full 600-second SCIP reproduction validates through browser SSE',async({page,request})=>{
- test.skip(process.env.SCTP_FULL_REPRO!=='1','Set SCTP_FULL_REPRO=1 for the full solver budget');
+ const fullRepro = process.env.TIMETABLE_FULL_REPRO ?? process.env.SCTP_FULL_REPRO;
+ test.skip(fullRepro!=='1','Set TIMETABLE_FULL_REPRO=1 for the full solver budget');
  test.setTimeout(710000);
  await page.locator('nav a[data-route="live"]').click();
  await page.selectOption('#live-preset','B');

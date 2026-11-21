@@ -37,3 +37,8 @@ node_modules/
 *:Zone.Identifier
 .DS_Store
 Thumbs.db
+
+# Local agent tools and working notes
+.claude/
+.impeccable/
+/_scratch/

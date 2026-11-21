@@ -1,0 +1,204 @@
+﻿class_id,subject,sessions,ordinary,marked_special,grid_cells,tariff_candidates,status
+7а,biology,2,2,0,C151 C166,Имашова Ш.Б: 2 (D4),unique_class_tariff_match
+7а,chemistry,2,2,0,C149 C161,Ғалиматолла М: 2 (D37),unique_class_tariff_match
+7а,english,3,3,0,C146 C162 C173,Тулегенова К: 3 (D15) | Шөлдепбергенова Л: 3 (D19),parallel_groups_or_alternative_teachers
+7а,geography,1,1,0,C167,Есенгазы Аяжан: 1 (D40),unique_class_tariff_match
+7а,history,4,4,0,C145 C156 C163 C172,Жауынбаева А: 4 (D13),unique_class_tariff_match
+7а,informatics,1,1,0,C169,Айман: 1 (D33) | Абилкакимова Э: 1 (D34),parallel_groups_or_alternative_teachers
+7а,kazakh,4,4,0,C148 C152 C159 C175,Куандыкова Э: 4 (D7),unique_class_tariff_match
+7а,math,5,5,0,C144 C154 C158 C165 C176,Мадина: 5 (D26),unique_class_tariff_match
+7а,pe,3,3,0,C147 C160 C168,Жалелов Ермек: 3 (D41),unique_class_tariff_match
+7а,physics,2,2,0,C155 C174,Джукабаева Г: 2 (D28),unique_class_tariff_match
+7а,russian,3,3,0,C153 C170 C177,Разихова А: 3 (D20),unique_class_tariff_match
+7а,safety,1,1,0,C150,,tariff_assignment_missing
+7а,technology,1,1,0,C178,Усенова Эльза: 1 (D45),unique_class_tariff_match
+7а,unlabelled,0,0,0,,Гульжан: 3 (D23),tariff_subject_missing
+7б,biology,4,3,1,D156 D159 D164 D173,Құбайдуллина Р: 3 (E35),special_hours_outside_class_tariff
+7б,chemistry,2,2,0,D149 D161,Тажигалиева Б: 2 (E38),unique_class_tariff_match
+7б,english,3,3,0,D151 D163 D172,Тулегенова К: 3 (E15) | Уразгалиева Г: 3 (E18),parallel_groups_or_alternative_teachers
+7б,geography,1,1,0,D154,Есенгазы Аяжан: 1 (E40),unique_class_tariff_match
+7б,history,3,3,0,D146 D162 D177,Жауынбаева А: 3 (E13),unique_class_tariff_match
+7б,informatics,1,1,0,D168,Айман: 1 (E33) | Абилкакимова Э: 1 (E34),parallel_groups_or_alternative_teachers
+7б,kazakh,4,4,0,D148 D155 D169 D174,Сапиева А: 4 (E6),unique_class_tariff_match
+7б,math,5,5,0,D147 D153 D160 D166 D175,Мадина: 5 (E26),unique_class_tariff_match
+7б,pe,3,3,0,D144 D158 D167,Жалелов Ермек: 3 (E41),unique_class_tariff_match
+7б,physics,2,2,0,D152 D170,Ибрагимова Г: 2 (E29),unique_class_tariff_match
+7б,russian,3,3,0,D145 D165 D178,Разихова А: 3 (E20),unique_class_tariff_match
+7б,safety,1,1,0,D157,,tariff_assignment_missing
+7б,technology,1,1,0,D176,Усенова Эльза: 1 (E45),unique_class_tariff_match
+7б,unlabelled,0,0,0,,Гульжан: 3 (E23),tariff_subject_missing
+7в,biology,2,2,0,E152 E165,Имашова Ш.Б: 2 (F4),unique_class_tariff_match
+7в,chemistry,2,2,0,E146 E163,Тажигалиева Б: 2 (F38),unique_class_tariff_match
+7в,english,3,3,0,E147 E164 E174,Тулегенова К: 3 (F15) | Шөлдепбергенова Л: 3 (F19),parallel_groups_or_alternative_teachers
+7в,geography,1,1,0,E159,Есенгазы Аяжан: 1 (F40),unique_class_tariff_match
+7в,history,3,3,0,E148 E155 E161,Жұмабаева А: 3 (F11),unique_class_tariff_match
+7в,informatics,1,1,0,E162,Айман: 1 (F33) | Абилкакимова Э: 1 (F34),parallel_groups_or_alternative_teachers
+7в,kazakh,4,4,0,E149 E154 E170 E177,Сапиева А: 4 (F6),unique_class_tariff_match
+7в,math,5,5,0,E144 E153 E160 E168 E175,Бисенгалиева Г: 5 (F24),unique_class_tariff_match
+7в,pe,3,3,0,E145 E166 E173,Жалелов Ермек: 3 (F41),unique_class_tariff_match
+7в,physics,3,3,0,E156 E158 E167,Ибрагимова Г: 3 (F29),unique_class_tariff_match
+7в,russian,3,3,0,E151 E169 E176,Разихова А: 3 (F20),unique_class_tariff_match
+7в,safety,1,1,0,E157,,tariff_assignment_missing
+7в,technology,1,1,0,E172,Усенова Эльза: 1 (F45),unique_class_tariff_match
+7в,unlabelled,0,0,0,,Гульжан: 3 (F23),tariff_subject_missing
+8а,biology,2,2,0,F158 F173,Имашова Ш.Б: 2 (G4),unique_class_tariff_match
+8а,chemistry,2,2,0,F144 F172,Ғалиматолла М: 2 (G37),unique_class_tariff_match
+8а,english,3,3,0,F148 F160 F177,Таженова А: 3 (G16) | Шөлдепбергенова Л: 3 (G19),parallel_groups_or_alternative_teachers
+8а,geography,1,1,0,F149,Есенгазы Аяжан: 1 (G40),unique_class_tariff_match
+8а,history,4,4,0,F153 F159 F165 F176,Дармуханова А: 4 (G12),unique_class_tariff_match
+8а,informatics,1,1,0,F163,Айман: 1 (G33) | Абилкакимова Э: 1 (G34),parallel_groups_or_alternative_teachers
+8а,kazakh,4,4,0,F146 F152 F166 F178,Нәдірғожа Г: 4 (G10),unique_class_tariff_match
+8а,math,5,5,0,F145 F151 F161 F169 F174,Базарбаева Ә: 5 (G27),unique_class_tariff_match
+8а,pe,3,3,0,F147 F154 F167,Муратов Сабыржан: 3 (G42),unique_class_tariff_match
+8а,physics,2,2,0,F156 F175,Джукабаева Г: 2 (G28),unique_class_tariff_match
+8а,russian,3,3,0,F155 F162 F168,Разихова А: 3 (G20),unique_class_tariff_match
+8а,safety,1,1,0,F171,,tariff_assignment_missing
+8а,technology,1,1,0,F170,Усенова Эльза: 1 (G45),unique_class_tariff_match
+8а,unlabelled,0,0,0,,Гульжан: 3 (G23),tariff_subject_missing
+8б,biology,4,3,1,G157 G163 G165 G175,Құбайдуллина Р: 3 (H35),special_hours_outside_class_tariff
+8б,chemistry,3,2,1,G148 G162 G171,Тажигалиева Б: 2 (H38),special_hours_outside_class_tariff
+8б,english,3,3,0,G149 G159 G176,Таженова А: 3 (H16) | Шөлдепбергенова Л: 3 (H19),parallel_groups_or_alternative_teachers
+8б,geography,1,1,0,G161,Есенгазы Аяжан: 1 (H40),unique_class_tariff_match
+8б,history,3,3,0,G155 G164 G177,Қалыбек ағай: 3 (H14),unique_class_tariff_match
+8б,informatics,1,1,0,G174,Айман: 1 (H33) | Абилкакимова Э: 1 (H34),parallel_groups_or_alternative_teachers
+8б,kazakh,4,4,0,G145 G156 G168 G173,Нәдірғожа Г: 4 (H10),unique_class_tariff_match
+8б,math,5,5,0,G147 G151 G158 G167 G172,Базарбаева Ә: 5 (H27),unique_class_tariff_match
+8б,pe,3,3,0,G146 G153 G170,Муратов Сабыржан: 3 (H42),unique_class_tariff_match
+8б,physics,2,2,0,G154 G160,Ибрагимова Г: 2 (H29),unique_class_tariff_match
+8б,russian,3,3,0,G144 G152 G166,Разихова А: 3 (H20),unique_class_tariff_match
+8б,safety,1,1,0,G178,,tariff_assignment_missing
+8б,technology,1,1,0,G169,Усенова Эльза: 1 (H45),unique_class_tariff_match
+8б,unlabelled,0,0,0,,Гульжан: 3 (H23),tariff_subject_missing
+8в,biology,2,2,0,H159 H172,Имашова Ш.Б: 2 (I4),unique_class_tariff_match
+8в,chemistry,2,2,0,H156 H176,Ғалиматолла М: 2 (I37),unique_class_tariff_match
+8в,english,3,3,0,H144 H169 H175,Таженова А: 3 (I16) | Шөлдепбергенова Л: 3 (I19),parallel_groups_or_alternative_teachers
+8в,geography,1,1,0,H146,Аккайнанова Н: 1 (I39),unique_class_tariff_match
+8в,history,3,3,0,H155 H160 H171,Дармуханова А: 3 (I12),unique_class_tariff_match
+8в,informatics,1,1,0,H170,Айман: 1 (I33) | Абилкакимова Э: 1 (I34),parallel_groups_or_alternative_teachers
+8в,kazakh,4,4,0,H148 H153 H162 H177,Нәдірғожа Г: 4 (I10),unique_class_tariff_match
+8в,math,5,5,0,H149 H151 H161 H165 H174,Бисенгалиева Г: 5 (I24),unique_class_tariff_match
+8в,pe,3,3,0,H145 H152 H166,Муратов Сабыржан: 3 (I42),unique_class_tariff_match
+8в,physics,3,3,0,H147 H158 H173,Джукабаева Г: 3 (I28),unique_class_tariff_match
+8в,russian,3,3,0,H154 H163 H167,Разихова А: 3 (I20),unique_class_tariff_match
+8в,safety,1,1,0,H150,,tariff_assignment_missing
+8в,technology,1,1,0,H168,Усенова Эльза: 1 (I45),unique_class_tariff_match
+8в,unlabelled,0,0,0,,Гульжан: 3 (I23),tariff_subject_missing
+9а,biology,2,2,0,I152 I172,Базарова Ш: 2 (J36),unique_class_tariff_match
+9а,chemistry,2,2,0,I147 I169,Тажигалиева Б: 2 (J38),unique_class_tariff_match
+9а,english,3,3,0,I156 I161 I167,Тулегенова К: 3 (J15) | Таженова А: 3 (J16),parallel_groups_or_alternative_teachers
+9а,geography,1,1,0,I170,Аккайнанова Н: 1 (J39),unique_class_tariff_match
+9а,history,5,5,0,I151 I157 I158 I166 I173,Дармуханова А: 5 (J12),unique_class_tariff_match
+9а,informatics,1,1,0,I176,Айман: 1 (J33) | Абилкакимова Э: 1 (J34),parallel_groups_or_alternative_teachers
+9а,kazakh,4,4,0,I149 I153 I160 I174,Куандыкова Э: 4 (J7),unique_class_tariff_match
+9а,math,5,5,0,I144 I155 I162 I165 I175,Ғазизов Р: 5 (J25),unique_class_tariff_match
+9а,pe,3,3,0,I148 I154 I177,Тлектес: 3 (J43),unique_class_tariff_match
+9а,physics,2,2,0,I145 I168,Жулдаева С: 2 (J32),unique_class_tariff_match
+9а,russian,3,3,0,I146 I159 I171,Нугманова А: 3 (J22),unique_class_tariff_match
+9а,safety,1,1,0,I164,,tariff_assignment_missing
+9а,technology,1,1,0,I163,Усенова Эльза: 1 (J45),unique_class_tariff_match
+9а,unlabelled,0,0,0,,Гульжан: 3 (J23),tariff_subject_missing
+9б,biology,3,3,0,J151 J158 J165,Умбеткалиева Ж.Ш: 3 (K5),unique_class_tariff_match
+9б,chemistry,2,2,0,J152 J173,Ғалиматолла М: 2 (K37),unique_class_tariff_match
+9б,english,3,3,0,J145 J155 J166,Тулегенова К: 3 (K15) | Таженова А: 3 (K16),parallel_groups_or_alternative_teachers
+9б,geography,1,1,0,J144,Аккайнанова Н: 1 (K39),unique_class_tariff_match
+9б,history,4,4,0,J146 J156 J167 J172,Дармуханова А: 4 (K12),unique_class_tariff_match
+9б,informatics,1,1,0,J177,Айман: 1 (K33) | Абилкакимова Э: 1 (K34),parallel_groups_or_alternative_teachers
+9б,kazakh,4,4,0,J154 J161 J170 J176,Сдихова Ж: 4 (K8) | Нәдірғожа Г: 4 (K10),parallel_groups_or_alternative_teachers
+9б,math,5,5,0,J148 J153 J159 J168 J175,Мадина: 5 (K26),unique_class_tariff_match
+9б,pe,3,3,0,J149 J163 J178,Тлектес: 3 (K43),unique_class_tariff_match
+9б,physics,2,2,0,J147 J169,Ибрагимова Г: 2 (K29),unique_class_tariff_match
+9б,russian,3,3,0,J157 J160 J174,Разихова А: 3 (K20),unique_class_tariff_match
+9б,technology,1,1,0,J162,Усенова Эльза: 1 (K45),unique_class_tariff_match
+9б,unlabelled,0,0,0,,Гульжан: 3 (K23),tariff_subject_missing
+9в,biology,2,2,0,K145 K156,Базарова Ш: 2 (L36),unique_class_tariff_match
+9в,chemistry,2,2,0,K153 K159,Тажигалиева Б: 2 (L38),unique_class_tariff_match
+9в,english,3,3,0,K157 K158 K165,Тулегенова К: 3 (L15) | Таженова А: 3 (L16),parallel_groups_or_alternative_teachers
+9в,geography,1,1,0,K148,Аккайнанова Н: 1 (L39),unique_class_tariff_match
+9в,history,4,4,0,K151 K160 K168 K176,Жауынбаева А: 4 (L13),unique_class_tariff_match
+9в,informatics,1,1,0,K167,Айман: 1 (L33) | Абилкакимова Э: 1 (L34),parallel_groups_or_alternative_teachers
+9в,kazakh,4,4,0,K147 K155 K169 K175,Нәдірғожа Г: 4 (L10),unique_class_tariff_match
+9в,math,5,5,0,K144 K152 K162 K166 K173,Базарбаева Ә: 5 (L27),unique_class_tariff_match
+9в,pe,3,3,0,K146 K161 K174,Тлектес: 3 (L43),unique_class_tariff_match
+9в,physics,3,3,0,K154 K163 K170,Джукабаева Г: 3 (L28),unique_class_tariff_match
+9в,russian,3,3,0,K149 K164 K172,Разихова А: 3 (L20),unique_class_tariff_match
+9в,safety,1,1,0,K171,,tariff_assignment_missing
+9в,technology,1,1,0,K177,Усенова Эльза: 1 (L45),unique_class_tariff_match
+9в,unlabelled,0,0,0,,Гульжан: 3 (L23),tariff_subject_missing
+10а,biology,2,2,0,L159 L169,Базарова Ш: 2 (M36),unique_class_tariff_match
+10а,chemistry,2,2,0,L151 L171,Ғалиматолла М: 2 (M37),unique_class_tariff_match
+10а,english,3,3,0,L145 L155 L166,Ундаганова Г: 3 (M17) | Шөлдепбергенова Л: 3 (M19),parallel_groups_or_alternative_teachers
+10а,geography,2,2,0,L153 L173,Аккайнанова Н: 2 (M39),unique_class_tariff_match
+10а,history,7,7,0,L144 L149 L152 L158 L164 L170 L178,Жауынбаева А: 7 (M13),unique_class_tariff_match
+10а,informatics,1,1,0,L172,Ибрагимова Г: 1 (M31) | Айман: 1 (M33),parallel_groups_or_alternative_teachers
+10а,kazakh,5,5,0,L147 L156 L163 L167 L176,Сапиева А: 5 (M6),unique_class_tariff_match
+10а,math,3,3,0,L154 L160 L165,Базарбаева Ә: 3 (M27),unique_class_tariff_match
+10а,military,1,1,0,L174,Каллепесов Т: 1 (M44),unique_class_tariff_match
+10а,pe,3,3,0,L157 L162 L177,Жалелов Ермек: 3 (M41),unique_class_tariff_match
+10а,physics,2,2,0,L146 L168,Джукабаева Г: 2 (M28),unique_class_tariff_match
+10а,russian,3,3,0,L148 L161 L175,Разихова А: 3 (M20),unique_class_tariff_match
+10а,unlabelled,0,0,0,,Гульжан: 3 (M23),tariff_subject_missing
+10б,biology,2,2,0,M149 M162,Базарова Ш: 2 (N36),unique_class_tariff_match
+10б,chemistry,2,2,0,M144 M157,Тажигалиева Б: 2 (N38),unique_class_tariff_match
+10б,english,2,2,0,M154 M168,Тулегенова К: 2 (N15) | Шөлдепбергенова Л: 2 (N19),parallel_groups_or_alternative_teachers
+10б,geography,2,2,0,M160 M176,Аккайнанова Н: 2 (N39),unique_class_tariff_match
+10б,history,3,3,0,M155 M165 M174,Жауынбаева А: 4 (N13),hour_mismatch
+10б,informatics,2,2,0,M151 M166,Ибрагимова Г: 2 (N31) | Айман: 2 (N33),parallel_groups_or_alternative_teachers
+10б,kazakh,3,3,0,M145 M161 M167,Куандыкова Э: 3 (N7),unique_class_tariff_match
+10б,law,1,1,0,M173,,tariff_assignment_missing
+10б,math,5,5,0,M148 M152 M159 M170 M177,Бисенгалиева Г: 5 (N24),unique_class_tariff_match
+10б,military,1,1,0,M172,Каллепесов Т: 1 (N44),unique_class_tariff_match
+10б,pe,3,3,0,M156 M169 M175,Жалелов Ермек: 3 (N41),unique_class_tariff_match
+10б,physics,3,3,0,M146 M153 M163,Ибрагимова Г: 3 (N29),unique_class_tariff_match
+10б,russian,2,2,0,M147 M158,Нугманова А: 2 (N22),unique_class_tariff_match
+10б,safety,1,1,0,M164,,tariff_assignment_missing
+10б,unlabelled,0,0,0,,Гульжан: 2 (N23),tariff_subject_missing
+10в,biology,2,2,0,N155 N170,Базарова Ш: 2 (O36),unique_class_tariff_match
+10в,chemistry,2,2,0,N154 N166,Ғалиматолла М: 2 (O37),unique_class_tariff_match
+10в,english,2,2,0,N153 N167,Ундаганова Г: 2 (O17) | Шөлдепбергенова Л: 2 (O19),parallel_groups_or_alternative_teachers
+10в,geography,2,2,0,N151 N174,Аккайнанова Н: 2 (O39),unique_class_tariff_match
+10в,history,3,3,0,N156 N163 N176,Қалыбек ағай: 4 (O14),hour_mismatch
+10в,informatics,2,2,0,N165 N175,Ибрагимова Г: 2 (O31) | Айман: 2 (O33),parallel_groups_or_alternative_teachers
+10в,kazakh,3,3,0,N146 N158 N168,Сдихова Ж: 3 (O8),unique_class_tariff_match
+10в,law,1,1,0,N149,,tariff_assignment_missing
+10в,math,7,5,2,N145 N152 N157 N160 N169 N173 N178,Ғазизов Р: 5 (O25),special_hours_outside_class_tariff
+10в,military,1,1,0,N159,Каллепесов Т: 1 (O44),unique_class_tariff_match
+10в,pe,3,3,0,N148 N161 N172,Жалелов Ермек: 3 (O41),unique_class_tariff_match
+10в,physics,3,3,0,N144 N162 N177,Ибрагимова Г: 3 (O29),unique_class_tariff_match
+10в,russian,2,2,0,N147 N164,Разихова А: 2 (O20) | Нугманова А: 2 (O22),parallel_groups_or_alternative_teachers
+11а,biology,2,2,0,O158 O178,Құбайдуллина Р: 2 (P35),unique_class_tariff_match
+11а,chemistry,2,2,0,O146 O170,Тажигалиева Б: 2 (P38),unique_class_tariff_match
+11а,english,3,3,0,O148 O156 O165,Ундаганова Г: 3 (P17),unique_class_tariff_match
+11а,geography,2,2,0,O145 O175,Аккайнанова Н: 2 (P39),unique_class_tariff_match
+11а,history,7,7,0,O147 O152 O160 O167 O169 O174 O177,Жұмабаева А: 7 (P11),unique_class_tariff_match
+11а,informatics,1,1,0,O159,Айман: 1 (P33),unique_class_tariff_match
+11а,kazakh,5,5,0,O144 O157 O164 O168 O173,Сапиева А: 5 (P6),unique_class_tariff_match
+11а,math,3,3,0,O154 O163 O166,Ғазизов Р: 3 (P25),unique_class_tariff_match
+11а,military,1,1,0,O162,Каллепесов Т: 1 (P44),unique_class_tariff_match
+11а,pe,3,3,0,O151 O171 O176,Муратов Сабыржан: 3 (P42),unique_class_tariff_match
+11а,physics,2,2,0,O155 O161,Жулдаева С: 2 (P32),unique_class_tariff_match
+11а,russian,3,3,0,O149 O153 O172,Нугманова А: 3 (P22),unique_class_tariff_match
+11б,biology,2,2,0,P161 P177,Құбайдуллина Р: 2 (Q35),unique_class_tariff_match
+11б,chemistry,2,2,0,P153 P174,Ғалиматолла М: 2 (Q37),unique_class_tariff_match
+11б,english,2,2,0,P151 P168,Ундаганова Г: 2 (Q17),unique_class_tariff_match
+11б,geography,2,2,0,P147 P155,Аккайнанова Н: 2 (Q39),unique_class_tariff_match
+11б,history,4,4,0,P144 P163 P170 P175,Дармуханова А: 4 (Q12),unique_class_tariff_match
+11б,informatics,2,2,0,P152 P173,Айман: 2 (Q33),unique_class_tariff_match
+11б,kazakh,3,3,0,P149 P157 P167,Нәдірғожа Г: 3 (Q10),unique_class_tariff_match
+11б,math,5,5,0,P146 P154 P162 P166 P176,Бисенгалиева Г: 5 (Q24),unique_class_tariff_match
+11б,military,1,1,0,P158,Каллепесов Т: 1 (Q44),unique_class_tariff_match
+11б,pe,3,3,0,P156 P169 P172,Муратов Сабыржан: 3 (Q42),unique_class_tariff_match
+11б,physics,3,3,0,P145 P160 P165,Джукабаева Г: 3 (Q28),unique_class_tariff_match
+11б,russian,2,2,0,P148 P159,Разихова А: 2 (Q20),unique_class_tariff_match
+11в,biology,2,2,0,Q149 Q176,Базарова Ш: 2 (R36),unique_class_tariff_match
+11в,chemistry,2,2,0,Q160 Q177,Ғалиматолла М: 2 (R37),unique_class_tariff_match
+11в,english,2,2,0,Q152 Q170,Ундаганова Г: 2 (R17) | Шөлдепбергенова Л: 2 (R19),parallel_groups_or_alternative_teachers
+11в,geography,2,2,0,Q163 Q166,Аккайнанова Н: 2 (R39),unique_class_tariff_match
+11в,history,4,4,0,Q145 Q154 Q168 Q175,Жұмабаева А: 4 (R11),unique_class_tariff_match
+11в,informatics,2,2,0,Q155 Q158,Ибрагимова Г: 2 (R31) | Айман: 2 (R33),parallel_groups_or_alternative_teachers
+11в,kazakh,3,3,0,Q147 Q151 Q169,Куандыкова Э: 3 (R7),unique_class_tariff_match
+11в,math,7,5,2,Q146 Q153 Q161 Q164 Q167 Q171 Q174,Ғазизов Р: 5 (R25),special_hours_outside_class_tariff
+11в,military,1,1,0,Q144,Каллепесов Т: 1 (R44),unique_class_tariff_match
+11в,pe,3,3,0,Q157 Q159 Q165,Муратов Сабыржан: 3 (R42),unique_class_tariff_match
+11в,physics,3,3,0,Q148 Q162 Q172,Жулдаева С: 3 (R32),unique_class_tariff_match
+11в,russian,2,2,0,Q156 Q173,Разихова А: 2 (R20),unique_class_tariff_match
+11в,unlabelled,0,0,0,,Гульжан: 2 (R23),tariff_subject_missing

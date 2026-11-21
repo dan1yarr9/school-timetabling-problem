@@ -4,9 +4,11 @@ import subprocess
 import sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT/'src'))
 from benchmark import synchronize
 from datasets import revised_bundle
+from scripts.school_pilot import prepare_school_pilot
 import json
 
 
@@ -18,6 +20,7 @@ def prepare():
     revised = revised_bundle()
     (public/'revised.json').write_text(json.dumps(revised, ensure_ascii=False, separators=(',', ':'))+'\n')
     shutil.copyfile(ROOT/'docs/final paper.pdf', public/'paper.pdf')
+    prepare_school_pilot(ROOT, public)
 
 
 def build():
