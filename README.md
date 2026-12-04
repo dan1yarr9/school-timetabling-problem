@@ -1,61 +1,55 @@
-# Мектептің сабақ кестесін оңтайландыру
+# School Timetabling Problem
 
-**Қазақша** · [Русский](README.ru.md)
+**English** · [Қазақша](README.kk.md) · [Русский](README.ru.md)
 
-CP-SAT және SCIP арқылы кесте құру, тәуелсіз тексеру, дәл метрикалар,
-сақталған зерттеулер, қазақша веб-интерфейс және Gemini көмекшісі.
+Generate school timetables with CP-SAT or SCIP, verify constraints independently,
+and compare schedules using exact workload metrics. The web interface and the
+optional Gemini assistant use Kazakh.
 
-## Іске қосу
+## Quick start
 
-Python 3.12+, Node.js 22.12+ немесе 24+, npm және Linux/macOS/WSL қажет.
+Use Python 3.12 or later, Node.js 24, and npm on Linux, macOS, or WSL.
 
 ```bash
+git clone https://github.com/dan1yarr9/school-timetabling-problem.git
+cd school-timetabling-problem
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements-dev.txt
 npm ci --prefix frontend
 .venv/bin/python run.py serve
 ```
 
-http://127.0.0.1:8000 мекенжайын ашыңыз. Сервер деректерді тексеріп, интерфейсті жинайды.
-Codespaces үшін `run.py serve --host 0.0.0.0` қолданып, 8000 портын ашыңыз.
+Open http://127.0.0.1:8000. The server checks the data and builds the interface.
+In Codespaces, pass `--host 0.0.0.0` and forward port 8000.
 
-Чат үшін `.env.example` файлын `.env` деп көшіріп, `GEMINI_API_KEY` енгізіңіз.
-Модель — `gemini-4-hydrogen`, жылдамдық параметрі — `thinkingLevel: low`.
-Кілт тек серверде сақталады. Gemini қолжетімсіз болса, solver жұмыс істей береді.
-Google API сұрақты, сөйлесу тарихын, таңдалған ғылыми деректерді және мақаланың
-үш бетке дейінгі үзінділерін алады. Ұсынылған есептеу пайдаланушы батырманы басқанда басталады.
+To enable chat, copy `.env.example` to `.env` and set `GEMINI_API_KEY`. The
+solver and saved evidence work without Gemini. Chat requests can send the
+question, conversation history, selected research data, and excerpts from up to
+three pages of the paper to the Google API.
 
-## Мектеп пилоты
+## School pilot
 
-Басты бет 2026 жылғы 28 қыркүйектегі мектеп кестесінің алты 10–11-сынып
-бойынша салыстыруын ашады. Синтетикалық тәжірибелер `/#overview` мекенжайындағы
-«Тәжірибелер» бөлімінде сақталған. Пилот бекітілген сабақ орындары мен
-дерекпен расталған ресурс шектеулерінің бөлігін қамтиды.
+The home page compares the original and optimized timetables for six grade
+10–11 classes from the September 28, 2026 pilot. The comparison preserves the
+observed class slots and weekly subject hours. The model covers the resource
+constraints documented in the review kit. Open `/#overview` for the synthetic
+benchmarks.
 
-Тексеру жинағы `results/school_pilot_2026-09-28/` каталогында орналасқан.
-Ондағы `sha256sum -c SHA256SUMS` файлдарды тексереді, ал
-`python3 verify_metrics.py` көрсеткіштерді кестелерден қайта есептейді.
-Бастапқы кесте мен тарификация кітаптары `docs/` каталогында қолжетімді болса,
-`python3 scripts/run_school_pilot.py --output outputs/pilot-new` жаңа нәтижені `outputs/` каталогына жазады.
+[Anonymized input extracts](docs/pilot/) use consistent teacher codes to preserve
+assignment and overlap checks. The review kit includes both grids, model
+inputs, validation results, and exact metrics.
 
-## Құрамы
+```bash
+(cd results/school_pilot_2026-09-28 && sha256sum -c SHA256SUMS && python3 verify_metrics.py)
+.venv/bin/python scripts/run_school_pilot.py --output outputs/pilot-new
+```
 
-| Жол | Мазмұны |
-| --- | --- |
-| `docs/final paper.pdf` | `docs` ішіндегі жалғыз құжат, интерфейсте ашылады |
-| `src/`, `run.py` | Модель, валидатор, метрикалар, API және Gemini |
-| `frontend/` | Интерфейстің бастапқы коды мен тесттері |
-| `data/` | Синтетикалық кіріс деректері мен сауалнама |
-| `results/` | 36 тарихи және алты P1 нәтижесі, бастапқы журналдар |
-| `results/provenance/` | Тарихи хештерді тексеруге қажетті бастапқы PDF файлдары |
-| `src/benchmark_core/` | Модель мен валидатордың тарихи нұсқалары |
-| `src/paper_context.json` | Gemini үшін final paper мәтіні мен беттері |
-| `scripts/`, `tests/`, `.github/` | Құрастыру, тексеру және CI |
+The archived pilot and a fresh run can have different timetables with the same
+objective value. The anonymized PDFs preserve the research text and page
+numbering. The historical checksum manifests retain the original hashes and
+the distributed PDFs have [their own checksums](results/provenance/anonymized-papers.json).
 
-Тарихи ғылыми файлдардың байттары сақталған; бастапқы жолдары `src/evidence.py`
-арқылы анықталады. Мақала жаңарса, `.venv/bin/python scripts/prepare_paper.py` орындаңыз.
-
-## Нәтижелер
+## Benchmark results
 
 <!-- benchmark:start -->
 36 runs; 22 independently VALID timetables. CP-SAT: 17/18 VALID (baseline 9/9, optimization 8/9).
@@ -63,11 +57,12 @@ Google API сұрақты, сөйлесу тарихын, таңдалған ғ�
 Optimization improves F in all 10/10 comparable pairs; median improvement **30.41%**. Minimum observed F: **0.192574** (`S6_202_CP-SAT_optimization`). No optimization run proves global optimality.
 <!-- benchmark:end -->
 
-P1 зерттеуінде алты нәтиженің бесеуі VALID. Ең жақсы сақталған нәтиже —
-S6_303 / CP-SAT / optimization: F = 12120981/62807500 (0.192986).
-FEASIBLE жаһандық оптимумды дәлелдемейді; NO_SOLUTION уақыт ішінде шешім табылмағанын білдіреді.
+The separate P1 study has five valid timetables from six runs. Its best
+archived result is S6_303 / CP-SAT / optimization with F = 0.192986.
+A feasible result satisfies the validated constraints. A no-solution result
+means the run produced no timetable within its budget.
 
-## Тексеру
+## Checks
 
 ```bash
 .venv/bin/python -m pytest -q
@@ -78,12 +73,7 @@ npm test --prefix frontend
 npm run build --prefix frontend
 ```
 
-Браузер тесттері үшін серверді бөлек терминалда іске қосып,
-`npx --prefix frontend playwright install chromium` және
-`npm run test:browser --prefix frontend` орындаңыз. Тесттер нақты 60 секундтық
-есептеулерді іске қосады; 600 секундтық тест `TIMETABLE_FULL_REPRO=1` арқылы қосылады.
-
-Архивке бастапқы код кіреді. Тәуелділіктер, кэштер, жинақтар, уақытша есептеулер,
-Git тарихы мен жеке `.env` қосылмаған. Статикалық нұсқа сақталған нәтижелерді
-көрсетеді; жаңа есептеулер мен Gemini үшін Python сервері қажет.
-Жобаның толық нұсқасына лицензия әлі таңдалмаған.
+For browser tests, start the server in another terminal and run
+`npx --prefix frontend playwright install chromium` followed by
+`npm run test:browser --prefix frontend`. Set `TIMETABLE_FULL_REPRO=1` to
+include the 600-second solver test.

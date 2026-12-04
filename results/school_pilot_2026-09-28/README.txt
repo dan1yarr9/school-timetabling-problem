@@ -52,12 +52,13 @@ The solver's log field "conflicts" describes SAT search, not school conflicts.
 
 Sources and scope
 
-The source is the 28.09 block on sheet "2026-2027 1-тоқсан" in
-"расписание 2025-2026.xlsx", header G141 and class grid C144:Q178.
-B154 has no period number. Its row position identifies Tuesday lesson 4.
-Tariff mappings use "Тариф жоба.2026-2027ж.xlsx", sheet "Лист1".
-The workbook hashes and the model profile hash are recorded in result.json.
-The kit includes the extracted grids and mapped tariff evidence from the run.
+The anonymized source extracts are docs/pilot/schedule.csv and
+docs/pilot/teaching_assignments.csv. Cell references trace entries back to
+their positions in the local source workbooks. The hashes in result.json
+identify these extracts, the anonymized instance and the model profile.
+Teacher codes preserve resource equality across files. The archived result
+and solver excerpt describe the original run with the same constraints and
+objective. The instance hash refers to the anonymized export.
 
 Assumptions and limitations
 
@@ -77,10 +78,9 @@ Assumptions and limitations
   may affect actual availability.
 - All English and informatics lessons are fixed, as are PE, initial military
   training and other disputed assignments. For 11в, English is fixed at
-  Tue 2 and Thu 6, and informatics at Tue 5 and Wed 1. The tariff mentions
-  Undaganova and Sholdepbergenova for English and Ibragimova and Aiman for
-  informatics. Their simultaneous group assignments are conditional. Under
-  that interpretation, Ibragimova overlaps with physics in 7в on Wed 1.
+  Tue 2 and Thu 6, and informatics at Tue 5 and Wed 1. The draft tariff
+  has two candidates for each subject. If both informatics assignments are
+  concurrent, one candidate overlaps with physics in 7в on Wed 1.
 - The pilot reserves grade 7–9 teacher slots from the timetable and draft
   tariff. It also reserves candidates from held ambiguous lessons. The ordinary
   history assignments for 10б and 10в, the allied law/safety entries, and the

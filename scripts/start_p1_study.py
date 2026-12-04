@@ -21,7 +21,7 @@ sys.path.insert(0, str(ROOT/'src'))
 from config import read, save, digest
 from validator import validate, input_errors
 from metrics import evaluate
-from evidence import evidence_path
+from evidence import distributed_checksum, evidence_path
 
 STUDY = ROOT/'results/start_p1_study'
 INPUTS = ROOT/'data/start_p1_study/instances'
@@ -64,13 +64,15 @@ def protected_check(check_ui=True):
     manifest=read(STUDY/'provenance/protected-files.json')
     checked={name:expected for name,expected in manifest.items() if check_ui or not name.startswith('frontend/')}
     failures=[name for name,expected in checked.items()
-              if not evidence_path(name).is_file() or hash_file(evidence_path(name))!=expected]
+              if not evidence_path(name).is_file() or hash_file(evidence_path(name))!=distributed_checksum(name, expected)]
     benchmark_files={str(p.relative_to(ROOT)) for p in (ROOT/'results/benchmark_600s').rglob('*') if p.is_file()}
     expected_files={name for name in manifest if name.startswith('results/benchmark_600s/')}
     require(not failures and benchmark_files==expected_files,
             f'Protected evidence changed: {failures}; added/removed benchmark files: {benchmark_files^expected_files}')
     return dict(files_verified=len(checked), historical_benchmark_byte_identical=True,
-                canonical_inputs_byte_identical=True, paper_byte_identical=True, ui_sources_byte_identical=not any(not (ROOT/name).is_file() or hash_file(ROOT/name)!=expected for name,expected in manifest.items() if name.startswith('frontend/')))
+                canonical_inputs_byte_identical=True,
+                paper_byte_identical=hash_file(evidence_path("sctp.pdf")) == manifest["sctp.pdf"],
+                ui_sources_byte_identical=not any(not (ROOT/name).is_file() or hash_file(ROOT/name)!=expected for name,expected in manifest.items() if name.startswith('frontend/')))
 
 
 def prepare():

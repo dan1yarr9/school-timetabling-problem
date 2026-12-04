@@ -1,0 +1,172 @@
+"""Prepare a human review template or an explicitly synthetic historical scenario."""
+
+from collections import Counter, defaultdict
+from pathlib import Path
+import re
+
+from config import read, score
+
+from .schema import School
+from .workbooks import read_historical, reference_timetable
+
+ROOT = Path(__file__).resolve().parents[2]
+PROFILE = ROOT / "config/school/atyrau-v2.json"
+HISTORICAL = ROOT / "docs/pilot/schedule.csv"
+SUBJECTS = {
+    "math": ("ordinary", "Математика", "Математика", "math", "kk"),
+    "kazakh": ("ordinary", "Казахский язык", "Қазақ тілі", "kazakh_language", "kk"),
+    "russian": ("russian", "Русский язык", "Орыс тілі", "russian_language", "ru"),
+    "english": ("english", "Английский язык", "Ағылшын тілі", "foreign_language", "foreign"),
+    "informatics": ("informatics", "Информатика", "Информатика", "informatics", "kk"),
+    "physics": ("ordinary", "Физика", "Физика", "physics", "kk"),
+    "chemistry": ("ordinary", "Химия", "Химия", "chemistry", "kk"),
+    "biology": ("ordinary", "Биология", "Биология", "biology", "kk"),
+    "history": ("ordinary", "История", "Тарих", "history", "kk"),
+    "geography": ("ordinary", "География", "География", "geography", "kk"),
+    "pe": ("pe", "Физкультура", "Дене шынықтыру", "physical_education", "kk"),
+    "military": ("special", "Начальная военная подготовка", "Алғашқы әскери дайындық", "initial_military", "kk"),
+    "law": ("ordinary", "Основы права", "Құқық негіздері", "human_society_law", "kk"),
+    "technology": ("labor", "Художественный труд", "Көркем еңбек", "technology", "kk"),
+    "safety": ("special", "ЗжТ/ЖК", "ЗжТ/ЖК", "human_society_law", "kk"),
+    "homeroom": ("special", "Классный час", "Сынып сағаты", None, None),
+    "global": ("special", "Глобальные компетенции", "Жаһандық құзыреттер", None, None),
+    "abai": ("special", "Абаеведение", "Абайтану", None, None),
+}
+
+
+def dimensions(lessons, profile, slots=None):
+    slots = slots or {row["slot"] for row in lessons}
+    order = sorted((int(match[1]), int(match[2]), slot) for slot in slots
+                   if (match := re.fullmatch(r"D(\d+)P(\d+)", slot)))
+    timetable = {slot: dict(day=f"D{day}", period=period, start=None, end=None) for day, period, slot in order}
+    objective = profile["objective"]
+    weights = objective["period_penalties"]
+    objective = dict(objective, period_penalties={slot: weights[period-1] if period <= len(weights) else 0
+                                                 for _, period, slot in order})
+    return timetable, objective
+
+
+def subject_definition(subject, synthetic=False):
+    base = subject.removesuffix("_special")
+    kind, ru, kk, category, language = SUBJECTS.get(base, ("special", subject, subject, None, None))
+    if base != subject:
+        kind, ru, kk = "special", f"{ru} (профиль)", f"{kk} (бейіндік)"
+    return dict(kind=kind, ru=ru, kk=kk,
+                difficulty=score(category, "kk", language) if category and (synthetic or base != "safety") else None)
+
+
+def review_template(report, legacy=False):
+    selected = report["selected"]
+    if selected is None:
+        raise ValueError("Select an edition before creating a review template")
+    profile = read(PROFILE)
+    lessons = selected["lessons"]
+    counts = Counter((row["class_id"], row["subject"]) for row in lessons)
+    slots, objective = dimensions(lessons, profile, selected["slots"])
+    classes = {cls: dict(grade=int(cls[:-1]), size=None, home=f"home-{cls}", available=None)
+               for cls in profile["class_ids"]}
+    rooms = {item["home"]: dict(kind="home", available=None, pupil_capacity=None) for item in classes.values()}
+    rooms.update({room: dict(kind=kind, available=None, pupil_capacity=None,
+                             simultaneous_classes=profile["classes_per_gym_slot"] if kind == "gym" else 1)
+                  for room, kind in profile["specialized_rooms"].items()})
+    matrix = None if legacy else profile["split_matrix"]
+    subjects = {s: subject_definition(s) for s in sorted({s for _, s in counts})}
+    curriculum = {}
+    for (cls, subject), hours in sorted(counts.items()):
+        kind = subjects[subject]["kind"]
+        split = kind == "labor" or (matrix or {}).get(kind, {}).get(cls, False)
+        groups = ["boys", "girls"] if kind == "labor" else ["g1", "g2"]
+        curriculum[f"{cls}-{subject}"] = dict(class_id=cls, subject=subject, hours=hours,
+                                            delivery=None if split else "whole", allowed_slots=None,
+                                            groups=dict.fromkeys(groups, []) if split else {})
+    draft = dict(schema_version="school-v2", mode="production", assumptions=[],
+                 confirmations={"source_revision": "School confirmed second-quarter use of S6-R144"}
+                 if report.get("confirmed_context") else {},
+                 evidence=dict(kind="workbooks", tariff_hash=report["tariff_hash"], timetable_hash=report["timetable_hash"],
+                               edition=selected["id"], approval_record=None, resolved_issue_ids=[]),
+                 classes=classes, rooms=rooms, slots=slots, subjects=subjects, curriculum=curriculum,
+                 teachers={teacher: dict(available=None) for teacher in sorted({row["teacher"] for row in report["rows"]
+                                                                                if row["teacher"] is not None})},
+                 tariff=[], series={}, fixed={}, preferences=[], objective=objective,
+                 rules={key: profile[key] for key in ("profile", "unsplit_informatics", "pupil_gaps",
+                                                      "doubles", "start_at_first", "norms")} |
+                 {"split_threshold": 24 if legacy else None, "split_matrix": matrix,
+                  "dynamic_language_rooms": not legacy})
+    candidates = defaultdict(list)
+    for source in report["rows"]:
+        candidates[source["class_id"], source["subject"]].append(source)
+    for key, course in draft["curriculum"].items():
+        if course["delivery"] != "whole":
+            continue
+        rows = candidates[course["class_id"], course["subject"]]
+        if len(rows) != 1 or rows[0]["teacher"] is None or rows[0]["hours"] != course["hours"]:
+            continue
+        teacher = rows[0]["teacher"]
+        kind = draft["subjects"][course["subject"]]["kind"]
+        draft["tariff"].append(dict(course=key, group=None, teacher=teacher, hours=course["hours"]))
+        if kind == "informatics" and draft["rules"]["unsplit_informatics"] is None:
+            continue
+        room = "gym" if kind == "pe" else classes[course["class_id"]]["home"]
+        draft["series"][key] = dict(count=course["hours"], assignments=[
+            dict(course=key, group=None, teacher=teacher, room=room)])
+    return draft
+
+
+def synthetic(historical=HISTORICAL, *, legacy=False, source=None):
+    profile = read(PROFILE)
+    lessons = source["selected"]["lessons"] if source is not None else read_historical(historical)
+    counts = Counter((row["class_id"], row["subject"]) for row in lessons)
+    slots, objective = dimensions(lessons, profile)
+    report = dict(selected=dict(lessons=lessons, slots=list(slots), id=None),
+                  tariff_hash=None, timetable_hash=None, rows=[])
+    raw = review_template(report, legacy=legacy)
+    for item in slots.values():
+        item.update(start=480+50*(item["period"]-1), end=525+50*(item["period"]-1))
+    raw.update(mode="draft", slots=slots, objective=objective,
+               evidence=dict(kind="synthetic" if source else "historical_csv"),
+               assumptions=["Historical class/week counts only. All teachers, capacities, enrollment and constraints are synthetic.",
+                            "Synthetic group membership, availability, lesson times and room use have no approval.",
+                            "Difficulty mapping includes the pilot assumption for ЗжТ/ЖК."])
+    if not legacy:
+        raw["assumptions"] = [
+            "Actual baseline class periods and confirmed split/room rules. All teacher identities and assignments in this run are synthetic.",
+            "Assumed synchronous groups, all resources available, physical pupil capacity unchecked, no fixed or profile slots.",
+            "Assumed no student gaps, start in period 1, at least 6 lessons per day, doubles allowed, and grade 11 unsplit IT in the computer room.",
+            "Bell times and difficulty scale are experimental. Regulatory limits are pending.",
+        ]
+    raw["rules"].update(unsplit_informatics="computer", pupil_gaps=False, doubles=True, start_at_first=True)
+    for index, cls in enumerate(profile["class_ids"]):
+        raw["classes"][cls].update(size=(24 if index % 3 == 2 else 23) if legacy else None, available=list(slots))
+        raw["classes"][cls]["limits"] = dict(daily_min={day: 6 for day in profile["days"]})
+    for name, item in raw["rooms"].items():
+        item.update(pupil_capacity=(60 if name == "gym" else 30) if legacy else None, available=list(slots))
+    for subject in raw["subjects"]:
+        raw["subjects"][subject] = subject_definition(subject, synthetic=True)
+        if raw["subjects"][subject]["difficulty"] is None:
+            raise ValueError(f"No synthetic score for historical subject {subject}")
+    for (cls, subject), hours in sorted(counts.items()):
+        key = f"{cls}-{subject}"
+        size = raw["classes"][cls]["size"]
+        kind = raw["subjects"][subject]["kind"]
+        home = raw["classes"][cls]["home"]
+        index = profile["class_ids"].index(cls)
+        groups = {}
+        split = (kind in ("english", "informatics") and size >= 24) if legacy else profile["split_matrix"].get(kind, {}).get(cls, False)
+        if kind == "labor" or split:
+            first, second = ("boys", "girls") if kind == "labor" else ("g1", "g2")
+            groups = ({first: list(range(1, size//2+1)), second: list(range(size//2+1, size+1))}
+                      if legacy else {first: [], second: []})
+            rooms = {"boys": "labor_boys", "girls": "labor_girls",
+                     "g1": "computer" if kind == "informatics" else "free" if legacy else None, "g2": home}
+        else:
+            rooms = {None: {"pe": "gym", "informatics": "computer"}.get(kind, home)}
+        raw["curriculum"][key].update(delivery="sync" if groups else "whole", groups=groups)
+        assignments = []
+        for group in groups or [None]:
+            teacher = f"{subject}-{index%5}-{group or 'all'}"
+            raw["teachers"][teacher] = dict(available=list(slots))
+            raw["tariff"].append(dict(course=key, group=group, teacher=teacher, hours=hours))
+            assignments.append(dict(course=key, group=group, teacher=teacher, room=rooms[group]))
+        raw["series"][key] = dict(count=hours, assignments=assignments)
+    data = School.model_validate(raw)
+    return data, reference_timetable(data, lessons)

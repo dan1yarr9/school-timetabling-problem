@@ -33,6 +33,9 @@ node_modules/
 .idea/
 .vscode/
 
+# Private source workbooks
+/docs/*.xlsx
+
 # Operating-system metadata
 *:Zone.Identifier
 .DS_Store
@@ -42,3 +45,4 @@ Thumbs.db
 .claude/
 .impeccable/
 /_scratch/
+/data/private/

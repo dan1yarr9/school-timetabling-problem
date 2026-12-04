@@ -1,9 +1,9 @@
 {
-  "input_hash": "d25234bbea1573609aa2c338f3b4058eca4317c49ae71e77fb00ed39038491ed",
+  "input_hash": "0abfd7ad248950ee918470fdc0b626aa5a62995775a1221b5bb005f5240340a9",
   "source_hashes": {
-    "расписание 2025-2026.xlsx": "58571038da4a5566ee1334af2517313e8456ddde47cf1b75616c4a6c30177d46",
-    "Тариф жоба.2026-2027ж.xlsx": "572b2e1769635dbb7c0a39b6b783674777d4b0313f31478ecbb9b2ceb20c44d7",
-    "S6_101.json": "da29f12f7d7fb3372de17620f3b86a61d6cefa245089caa99395a6ad29b23523"
+    "docs/pilot/schedule.csv": "d678efa40b04320bc503d085e2aaf43505cb0b4cd1c54e383d43eace5e4e09a0",
+    "docs/pilot/teaching_assignments.csv": "7a42c806238274c1a74b0a7123c65435e5d7289b58a4eb1b1239dbee977c9fe4",
+    "data/groups_study_v2/instances/S6_101.json": "da29f12f7d7fb3372de17620f3b86a61d6cefa245089caa99395a6ad29b23523"
   },
   "result": {
     "implicit_admissible_q_count": 10001,

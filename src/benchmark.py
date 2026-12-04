@@ -15,7 +15,7 @@ from pathlib import Path
 from config import read, digest
 from metrics import evaluate
 from validator import input_errors, validate
-from evidence import evidence_path
+from evidence import distributed_checksum, evidence_path
 
 ROOT = Path(__file__).resolve().parents[1]
 BENCHMARK = ROOT / 'results/benchmark_600s'
@@ -190,7 +190,8 @@ def verify_evidence():
             # The historical manifest remains immutable. Optional policy revisions
             # retain the original source bytes as non-executable provenance.
             source = ROOT/'src/benchmark_core'/(Path(name).name+'.txt')
-        require(source.is_file() and hashlib.sha256(source.read_bytes()).hexdigest() == expected, f'Checksum mismatch: {name}')
+        require(source.is_file() and hashlib.sha256(source.read_bytes()).hexdigest() == distributed_checksum(name, expected),
+                f'Checksum mismatch: {name}')
     stats = synchronize(check=True)
     print(f"{stats['total_runs']} outcomes; {stats['valid_runs']} valid timetables; "
           f"{stats['comparable_pairs']} improving pairs; checksums, exact metrics and derived data OK")

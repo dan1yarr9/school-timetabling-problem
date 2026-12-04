@@ -1,0 +1,30 @@
+:root { font: 16px/1.5 system-ui, sans-serif; color: #1c2b33; background: #f1f4f5; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; }
+header { background: #17384b; color: white; padding: 1.25rem max(1rem, calc((100vw - 1260px)/2)); }
+header p { margin: 0; color: #cde3eb; }
+header a { color: white; }
+h1 { margin: .1em 0 .35em; }
+h2 { font-size: 1.24rem; margin: 0 0 .85rem; }
+nav, .controls, fieldset { display: flex; flex-wrap: wrap; align-items: end; gap: .8rem; }
+main { max-width: 1300px; margin: auto; padding: 1rem; }
+section { background: white; border: 1px solid #d3dfe5; border-radius: 7px; margin-bottom: 1rem; padding: 1rem; }
+section > .controls, fieldset { margin: .65rem 0; }
+fieldset { border: 1px solid #c3d1da; }
+label { display: grid; gap: .25rem; font-size: .9rem; }
+input, select, button { font: inherit; border: 1px solid #879ba8; border-radius: 4px; padding: .37rem .55rem; max-width: 100%; color: inherit; background: white; }
+input[type=number] { width: 8rem; }
+select { min-width: 7rem; max-width: min(85vw, 35rem); }
+button { background: #1a5166; border-color: #1a5166; color: white; cursor: pointer; font-weight: 600; }
+button.secondary { background: white; color: #1a5166; }
+button:disabled, select:disabled { opacity: .55; cursor: default; }
+a { color: #09576a; }
+:focus-visible { outline: 3px solid #d0801b; outline-offset: 2px; }
+.table-region { overflow: auto; max-height: 32rem; border: 1px solid #d3dfe5; margin: .6rem 0; }
+table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+th, td { text-align: left; padding: .42rem .58rem; border-bottom: 1px solid #d3dfe5; vertical-align: top; min-width: 5rem; white-space: pre-line; }
+th { position: sticky; top: 0; background: #e7eff3; }
+#notice { position: sticky; top: .3rem; z-index: 2; padding: .6rem 1rem; background: #e7f3ed; border: 1px solid #8bb49f; }
+#notice[data-error=true], .warning { background: #fff0dd; color: #692203; padding: .6rem 1rem; }
+summary { cursor: pointer; }

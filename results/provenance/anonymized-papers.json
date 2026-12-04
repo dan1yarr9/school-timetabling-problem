@@ -1,0 +1,10 @@
+{
+  "sctp.pdf": {
+    "original_sha256": "f7bccfeec5703cbd54d310102105756116acaa868cc1169864870f75795d064f",
+    "anonymized_sha256": "a761544d2c9872f7c3ab71868266f8e1bb18e0582ad1eae1ec53d86a92fde9e7"
+  },
+  "docs/reference.pdf": {
+    "original_sha256": "9c350bc8c3753f6227ae04965e662cd2bc8348c3b9c454ab7c0582ff8124cd72",
+    "anonymized_sha256": "c6ebfe3ca0c0fbcb9997a8717fb627364e3f58577412f1e4568c04ccbe0aa2b1"
+  }
+}

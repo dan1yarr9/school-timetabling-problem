@@ -3,7 +3,7 @@
     {
       "class": "10а",
       "subject": "history",
-      "teacher": "Жауынбаева А",
+      "teacher": "T010",
       "room": "unverified:11б",
       "day": "D1",
       "period": "P5"
@@ -11,7 +11,7 @@
     {
       "class": "10а",
       "subject": "history",
-      "teacher": "Жауынбаева А",
+      "teacher": "T010",
       "room": "unverified:10в",
       "day": "D2",
       "period": "P2"
@@ -19,7 +19,7 @@
     {
       "class": "10а",
       "subject": "history",
-      "teacher": "Жауынбаева А",
+      "teacher": "T010",
       "room": "unverified:11б",
       "day": "D2",
       "period": "P4"
@@ -27,7 +27,7 @@
     {
       "class": "10а",
       "subject": "history",
-      "teacher": "Жауынбаева А",
+      "teacher": "T010",
       "room": "unverified:10в",
       "day": "D3",
       "period": "P2"
@@ -35,7 +35,7 @@
     {
       "class": "10а",
       "subject": "history",
-      "teacher": "Жауынбаева А",
+      "teacher": "T010",
       "room": "unverified:11а",
       "day": "D3",
       "period": "P4"
@@ -43,7 +43,7 @@
     {
       "class": "10а",
       "subject": "history",
-      "teacher": "Жауынбаева А",
+      "teacher": "T010",
       "room": "unverified:10б",
       "day": "D4",
       "period": "P3"
@@ -51,7 +51,7 @@
     {
       "class": "10а",
       "subject": "history",
-      "teacher": "Жауынбаева А",
+      "teacher": "T010",
       "room": "unverified:11а",
       "day": "D4",
       "period": "P5"
@@ -83,7 +83,7 @@
     {
       "class": "10а",
       "subject": "physics",
-      "teacher": "Джукабаева Г",
+      "teacher": "T001",
       "room": "proxy:physics",
       "day": "D2",
       "period": "P1"
@@ -91,7 +91,7 @@
     {
       "class": "10а",
       "subject": "physics",
-      "teacher": "Джукабаева Г",
+      "teacher": "T001",
       "room": "proxy:physics",
       "day": "D5",
       "period": "P7"
@@ -99,7 +99,7 @@
     {
       "class": "10а",
       "subject": "kazakh",
-      "teacher": "Сапиева А",
+      "teacher": "T027",
       "room": "unverified:10б",
       "day": "D1",
       "period": "P1"
@@ -107,7 +107,7 @@
     {
       "class": "10а",
       "subject": "kazakh",
-      "teacher": "Сапиева А",
+      "teacher": "T027",
       "room": "unverified:10б",
       "day": "D1",
       "period": "P3"
@@ -115,7 +115,7 @@
     {
       "class": "10а",
       "subject": "kazakh",
-      "teacher": "Сапиева А",
+      "teacher": "T027",
       "room": "unverified:11б",
       "day": "D2",
       "period": "P6"
@@ -123,7 +123,7 @@
     {
       "class": "10а",
       "subject": "kazakh",
-      "teacher": "Сапиева А",
+      "teacher": "T027",
       "room": "unverified:11б",
       "day": "D4",
       "period": "P1"
@@ -131,7 +131,7 @@
     {
       "class": "10а",
       "subject": "kazakh",
-      "teacher": "Сапиева А",
+      "teacher": "T027",
       "room": "unverified:11а",
       "day": "D5",
       "period": "P5"
@@ -139,7 +139,7 @@
     {
       "class": "10а",
       "subject": "russian",
-      "teacher": "Разихова А",
+      "teacher": "T028",
       "room": "unverified:10б",
       "day": "D3",
       "period": "P1"
@@ -147,7 +147,7 @@
     {
       "class": "10а",
       "subject": "russian",
-      "teacher": "Разихова А",
+      "teacher": "T028",
       "room": "unverified:11б",
       "day": "D5",
       "period": "P2"
@@ -155,7 +155,7 @@
     {
       "class": "10а",
       "subject": "russian",
-      "teacher": "Разихова А",
+      "teacher": "T028",
       "room": "unverified:11а",
       "day": "D5",
       "period": "P4"
@@ -163,7 +163,7 @@
     {
       "class": "10а",
       "subject": "chemistry",
-      "teacher": "Ғалиматолла М",
+      "teacher": "T023",
       "room": "proxy:chemistry",
       "day": "D3",
       "period": "P7"
@@ -171,7 +171,7 @@
     {
       "class": "10а",
       "subject": "chemistry",
-      "teacher": "Ғалиматолла М",
+      "teacher": "T023",
       "room": "proxy:chemistry",
       "day": "D4",
       "period": "P6"
@@ -179,7 +179,7 @@
     {
       "class": "10а",
       "subject": "geography",
-      "teacher": "Аккайнанова Н",
+      "teacher": "T038",
       "room": "unverified:11а",
       "day": "D3",
       "period": "P6"
@@ -187,7 +187,7 @@
     {
       "class": "10а",
       "subject": "geography",
-      "teacher": "Аккайнанова Н",
+      "teacher": "T038",
       "room": "unverified:11в",
       "day": "D4",
       "period": "P7"
@@ -195,7 +195,7 @@
     {
       "class": "10а",
       "subject": "math",
-      "teacher": "Базарбаева Ә",
+      "teacher": "T015",
       "room": "unverified:11а",
       "day": "D1",
       "period": "P6"
@@ -203,7 +203,7 @@
     {
       "class": "10а",
       "subject": "math",
-      "teacher": "Базарбаева Ә",
+      "teacher": "T015",
       "room": "unverified:11а",
       "day": "D2",
       "period": "P3"
@@ -211,7 +211,7 @@
     {
       "class": "10а",
       "subject": "math",
-      "teacher": "Базарбаева Ә",
+      "teacher": "T015",
       "room": "unverified:11в",
       "day": "D3",
       "period": "P3"
@@ -219,7 +219,7 @@
     {
       "class": "10а",
       "subject": "pe",
-      "teacher": "Жалелов Ермек",
+      "teacher": "T009",
       "room": "unverified:10б",
       "day": "D2",
       "period": "P7"
@@ -227,7 +227,7 @@
     {
       "class": "10а",
       "subject": "pe",
-      "teacher": "Жалелов Ермек",
+      "teacher": "T009",
       "room": "unverified:10в",
       "day": "D3",
       "period": "P5"
@@ -235,7 +235,7 @@
     {
       "class": "10а",
       "subject": "pe",
-      "teacher": "Жалелов Ермек",
+      "teacher": "T009",
       "room": "unverified:10а",
       "day": "D5",
       "period": "P6"
@@ -243,7 +243,7 @@
     {
       "class": "10а",
       "subject": "biology",
-      "teacher": "Базарова Ш",
+      "teacher": "T024",
       "room": "proxy:biology",
       "day": "D1",
       "period": "P4"
@@ -251,7 +251,7 @@
     {
       "class": "10а",
       "subject": "biology",
-      "teacher": "Базарова Ш",
+      "teacher": "T024",
       "room": "proxy:biology",
       "day": "D4",
       "period": "P4"
@@ -267,7 +267,7 @@
     {
       "class": "10а",
       "subject": "military",
-      "teacher": "Каллепесов Т",
+      "teacher": "T016",
       "room": "unverified:10а",
       "day": "D5",
       "period": "P3"
@@ -315,7 +315,7 @@
     {
       "class": "10б",
       "subject": "physics",
-      "teacher": "Ибрагимова Г",
+      "teacher": "T017",
       "room": "proxy:physics",
       "day": "D1",
       "period": "P6"
@@ -323,7 +323,7 @@
     {
       "class": "10б",
       "subject": "physics",
-      "teacher": "Ибрагимова Г",
+      "teacher": "T017",
       "room": "proxy:physics",
       "day": "D2",
       "period": "P7"
@@ -331,7 +331,7 @@
     {
       "class": "10б",
       "subject": "physics",
-      "teacher": "Ибрагимова Г",
+      "teacher": "T017",
       "room": "proxy:physics",
       "day": "D3",
       "period": "P4"
@@ -339,7 +339,7 @@
     {
       "class": "10б",
       "subject": "kazakh",
-      "teacher": "Куандыкова Э",
+      "teacher": "T002",
       "room": "unverified:11б",
       "day": "D1",
       "period": "P1"
@@ -347,7 +347,7 @@
     {
       "class": "10б",
       "subject": "kazakh",
-      "teacher": "Куандыкова Э",
+      "teacher": "T002",
       "room": "unverified:11б",
       "day": "D1",
       "period": "P4"
@@ -355,7 +355,7 @@
     {
       "class": "10б",
       "subject": "kazakh",
-      "teacher": "Куандыкова Э",
+      "teacher": "T002",
       "room": "unverified:11б",
       "day": "D3",
       "period": "P5"
@@ -363,7 +363,7 @@
     {
       "class": "10б",
       "subject": "russian",
-      "teacher": "Нугманова А",
+      "teacher": "T011",
       "room": "unverified:10в",
       "day": "D3",
       "period": "P6"
@@ -371,7 +371,7 @@
     {
       "class": "10б",
       "subject": "russian",
-      "teacher": "Нугманова А",
+      "teacher": "T011",
       "room": "unverified:10а",
       "day": "D4",
       "period": "P6"
@@ -379,7 +379,7 @@
     {
       "class": "10б",
       "subject": "chemistry",
-      "teacher": "Тажигалиева Б",
+      "teacher": "T003",
       "room": "proxy:chemistry",
       "day": "D3",
       "period": "P1"
@@ -387,7 +387,7 @@
     {
       "class": "10б",
       "subject": "chemistry",
-      "teacher": "Тажигалиева Б",
+      "teacher": "T003",
       "room": "proxy:chemistry",
       "day": "D5",
       "period": "P6"
@@ -395,7 +395,7 @@
     {
       "class": "10б",
       "subject": "geography",
-      "teacher": "Аккайнанова Н",
+      "teacher": "T038",
       "room": "unverified:11в",
       "day": "D2",
       "period": "P3"
@@ -403,7 +403,7 @@
     {
       "class": "10б",
       "subject": "geography",
-      "teacher": "Аккайнанова Н",
+      "teacher": "T038",
       "room": "unverified:11б",
       "day": "D3",
       "period": "P3"
@@ -411,7 +411,7 @@
     {
       "class": "10б",
       "subject": "math",
-      "teacher": "Бисенгалиева Г",
+      "teacher": "T034",
       "room": "unverified:10в",
       "day": "D1",
       "period": "P2"
@@ -419,7 +419,7 @@
     {
       "class": "10б",
       "subject": "math",
-      "teacher": "Бисенгалиева Г",
+      "teacher": "T034",
       "room": "unverified:11а",
       "day": "D1",
       "period": "P3"
@@ -427,7 +427,7 @@
     {
       "class": "10б",
       "subject": "math",
-      "teacher": "Бисенгалиева Г",
+      "teacher": "T034",
       "room": "unverified:11а",
       "day": "D2",
       "period": "P2"
@@ -435,7 +435,7 @@
     {
       "class": "10б",
       "subject": "math",
-      "teacher": "Бисенгалиева Г",
+      "teacher": "T034",
       "room": "unverified:11б",
       "day": "D3",
       "period": "P2"
@@ -443,7 +443,7 @@
     {
       "class": "10б",
       "subject": "math",
-      "teacher": "Бисенгалиева Г",
+      "teacher": "T034",
       "room": "unverified:10в",
       "day": "D4",
       "period": "P3"
@@ -451,7 +451,7 @@
     {
       "class": "10б",
       "subject": "pe",
-      "teacher": "Жалелов Ермек",
+      "teacher": "T009",
       "room": "unverified:11а",
       "day": "D2",
       "period": "P6"
@@ -459,7 +459,7 @@
     {
       "class": "10б",
       "subject": "pe",
-      "teacher": "Жалелов Ермек",
+      "teacher": "T009",
       "room": "unverified:10б",
       "day": "D4",
       "period": "P5"
@@ -467,7 +467,7 @@
     {
       "class": "10б",
       "subject": "pe",
-      "teacher": "Жалелов Ермек",
+      "teacher": "T009",
       "room": "unverified:10в",
       "day": "D5",
       "period": "P4"
@@ -475,7 +475,7 @@
     {
       "class": "10б",
       "subject": "biology",
-      "teacher": "Базарова Ш",
+      "teacher": "T024",
       "room": "proxy:biology",
       "day": "D1",
       "period": "P5"
@@ -483,7 +483,7 @@
     {
       "class": "10б",
       "subject": "biology",
-      "teacher": "Базарова Ш",
+      "teacher": "T024",
       "room": "proxy:biology",
       "day": "D5",
       "period": "P5"
@@ -507,7 +507,7 @@
     {
       "class": "10б",
       "subject": "military",
-      "teacher": "Каллепесов Т",
+      "teacher": "T016",
       "room": "unverified:10б",
       "day": "D5",
       "period": "P1"
@@ -571,7 +571,7 @@
     {
       "class": "10в",
       "subject": "physics",
-      "teacher": "Ибрагимова Г",
+      "teacher": "T017",
       "room": "proxy:physics",
       "day": "D1",
       "period": "P1"
@@ -579,7 +579,7 @@
     {
       "class": "10в",
       "subject": "physics",
-      "teacher": "Ибрагимова Г",
+      "teacher": "T017",
       "room": "proxy:physics",
       "day": "D3",
       "period": "P5"
@@ -587,7 +587,7 @@
     {
       "class": "10в",
       "subject": "physics",
-      "teacher": "Ибрагимова Г",
+      "teacher": "T017",
       "room": "proxy:physics",
       "day": "D5",
       "period": "P6"
@@ -595,7 +595,7 @@
     {
       "class": "10в",
       "subject": "kazakh",
-      "teacher": "Сдихова Ж",
+      "teacher": "T021",
       "room": "unverified:11а",
       "day": "D1",
       "period": "P2"
@@ -603,7 +603,7 @@
     {
       "class": "10в",
       "subject": "kazakh",
-      "teacher": "Сдихова Ж",
+      "teacher": "T021",
       "room": "unverified:11б",
       "day": "D2",
       "period": "P2"
@@ -611,7 +611,7 @@
     {
       "class": "10в",
       "subject": "kazakh",
-      "teacher": "Сдихова Ж",
+      "teacher": "T021",
       "room": "unverified:11б",
       "day": "D4",
       "period": "P4"
@@ -635,7 +635,7 @@
     {
       "class": "10в",
       "subject": "chemistry",
-      "teacher": "Ғалиматолла М",
+      "teacher": "T023",
       "room": "proxy:chemistry",
       "day": "D2",
       "period": "P1"
@@ -643,7 +643,7 @@
     {
       "class": "10в",
       "subject": "chemistry",
-      "teacher": "Ғалиматолла М",
+      "teacher": "T023",
       "room": "proxy:chemistry",
       "day": "D2",
       "period": "P5"
@@ -651,7 +651,7 @@
     {
       "class": "10в",
       "subject": "geography",
-      "teacher": "Аккайнанова Н",
+      "teacher": "T038",
       "room": "unverified:10в",
       "day": "D2",
       "period": "P4"
@@ -659,7 +659,7 @@
     {
       "class": "10в",
       "subject": "geography",
-      "teacher": "Аккайнанова Н",
+      "teacher": "T038",
       "room": "unverified:11б",
       "day": "D5",
       "period": "P3"
@@ -667,7 +667,7 @@
     {
       "class": "10в",
       "subject": "math",
-      "teacher": "Ғазизов Р",
+      "teacher": "T031",
       "room": "unverified:10в",
       "day": "D1",
       "period": "P3"
@@ -675,7 +675,7 @@
     {
       "class": "10в",
       "subject": "math",
-      "teacher": "Ғазизов Р",
+      "teacher": "T031",
       "room": "unverified:11б",
       "day": "D3",
       "period": "P1"
@@ -683,7 +683,7 @@
     {
       "class": "10в",
       "subject": "math",
-      "teacher": "Ғазизов Р",
+      "teacher": "T031",
       "room": "unverified:10б",
       "day": "D4",
       "period": "P2"
@@ -691,7 +691,7 @@
     {
       "class": "10в",
       "subject": "math",
-      "teacher": "Ғазизов Р",
+      "teacher": "T031",
       "room": "unverified:11б",
       "day": "D4",
       "period": "P5"
@@ -699,7 +699,7 @@
     {
       "class": "10в",
       "subject": "math",
-      "teacher": "Ғазизов Р",
+      "teacher": "T031",
       "room": "unverified:10в",
       "day": "D5",
       "period": "P2"
@@ -707,7 +707,7 @@
     {
       "class": "10в",
       "subject": "pe",
-      "teacher": "Жалелов Ермек",
+      "teacher": "T009",
       "room": "unverified:10б",
       "day": "D1",
       "period": "P5"
@@ -715,7 +715,7 @@
     {
       "class": "10в",
       "subject": "pe",
-      "teacher": "Жалелов Ермек",
+      "teacher": "T009",
       "room": "unverified:10б",
       "day": "D3",
       "period": "P4"
@@ -723,7 +723,7 @@
     {
       "class": "10в",
       "subject": "pe",
-      "teacher": "Жалелов Ермек",
+      "teacher": "T009",
       "room": "unverified:10а",
       "day": "D5",
       "period": "P1"
@@ -731,7 +731,7 @@
     {
       "class": "10в",
       "subject": "biology",
-      "teacher": "Базарова Ш",
+      "teacher": "T024",
       "room": "proxy:biology",
       "day": "D3",
       "period": "P3"
@@ -739,7 +739,7 @@
     {
       "class": "10в",
       "subject": "biology",
-      "teacher": "Базарова Ш",
+      "teacher": "T024",
       "room": "proxy:biology",
       "day": "D4",
       "period": "P6"
@@ -763,7 +763,7 @@
     {
       "class": "10в",
       "subject": "military",
-      "teacher": "Каллепесов Т",
+      "teacher": "T016",
       "room": "unverified:10б",
       "day": "D3",
       "period": "P2"
@@ -795,7 +795,7 @@
     {
       "class": "11а",
       "subject": "history",
-      "teacher": "Жұмабаева А",
+      "teacher": "T026",
       "room": "unverified:11б",
       "day": "D1",
       "period": "P2"
@@ -803,7 +803,7 @@
     {
       "class": "11а",
       "subject": "history",
-      "teacher": "Жұмабаева А",
+      "teacher": "T026",
       "room": "unverified:10а",
       "day": "D2",
       "period": "P3"
@@ -811,7 +811,7 @@
     {
       "class": "11а",
       "subject": "history",
-      "teacher": "Жұмабаева А",
+      "teacher": "T026",
       "room": "unverified:10б",
       "day": "D3",
       "period": "P3"
@@ -819,7 +819,7 @@
     {
       "class": "11а",
       "subject": "history",
-      "teacher": "Жұмабаева А",
+      "teacher": "T026",
       "room": "unverified:11в",
       "day": "D4",
       "period": "P2"
@@ -827,7 +827,7 @@
     {
       "class": "11а",
       "subject": "history",
-      "teacher": "Жұмабаева А",
+      "teacher": "T026",
       "room": "unverified:11в",
       "day": "D4",
       "period": "P6"
@@ -835,7 +835,7 @@
     {
       "class": "11а",
       "subject": "history",
-      "teacher": "Жұмабаева А",
+      "teacher": "T026",
       "room": "unverified:11б",
       "day": "D5",
       "period": "P4"
@@ -843,7 +843,7 @@
     {
       "class": "11а",
       "subject": "history",
-      "teacher": "Жұмабаева А",
+      "teacher": "T026",
       "room": "unverified:11б",
       "day": "D5",
       "period": "P6"
@@ -875,7 +875,7 @@
     {
       "class": "11а",
       "subject": "physics",
-      "teacher": "Жулдаева С",
+      "teacher": "T008",
       "room": "proxy:physics",
       "day": "D3",
       "period": "P7"
@@ -883,7 +883,7 @@
     {
       "class": "11а",
       "subject": "physics",
-      "teacher": "Жулдаева С",
+      "teacher": "T008",
       "room": "proxy:physics",
       "day": "D5",
       "period": "P1"
@@ -891,7 +891,7 @@
     {
       "class": "11а",
       "subject": "kazakh",
-      "teacher": "Сапиева А",
+      "teacher": "T027",
       "room": "unverified:10б",
       "day": "D1",
       "period": "P4"
@@ -899,7 +899,7 @@
     {
       "class": "11а",
       "subject": "kazakh",
-      "teacher": "Сапиева А",
+      "teacher": "T027",
       "room": "unverified:11в",
       "day": "D2",
       "period": "P7"
@@ -907,7 +907,7 @@
     {
       "class": "11а",
       "subject": "kazakh",
-      "teacher": "Сапиева А",
+      "teacher": "T027",
       "room": "unverified:11б",
       "day": "D3",
       "period": "P6"
@@ -915,7 +915,7 @@
     {
       "class": "11а",
       "subject": "kazakh",
-      "teacher": "Сапиева А",
+      "teacher": "T027",
       "room": "unverified:11в",
       "day": "D4",
       "period": "P4"
@@ -923,7 +923,7 @@
     {
       "class": "11а",
       "subject": "kazakh",
-      "teacher": "Сапиева А",
+      "teacher": "T027",
       "room": "unverified:10б",
       "day": "D5",
       "period": "P2"
@@ -931,7 +931,7 @@
     {
       "class": "11а",
       "subject": "russian",
-      "teacher": "Нугманова А",
+      "teacher": "T011",
       "room": "unverified:10в",
       "day": "D1",
       "period": "P1"
@@ -939,7 +939,7 @@
     {
       "class": "11а",
       "subject": "russian",
-      "teacher": "Нугманова А",
+      "teacher": "T011",
       "room": "unverified:11в",
       "day": "D3",
       "period": "P1"
@@ -947,7 +947,7 @@
     {
       "class": "11а",
       "subject": "russian",
-      "teacher": "Нугманова А",
+      "teacher": "T011",
       "room": "unverified:11а",
       "day": "D4",
       "period": "P3"
@@ -955,7 +955,7 @@
     {
       "class": "11а",
       "subject": "chemistry",
-      "teacher": "Тажигалиева Б",
+      "teacher": "T003",
       "room": "proxy:chemistry",
       "day": "D5",
       "period": "P3"
@@ -963,7 +963,7 @@
     {
       "class": "11а",
       "subject": "chemistry",
-      "teacher": "Тажигалиева Б",
+      "teacher": "T003",
       "room": "proxy:chemistry",
       "day": "D5",
       "period": "P7"
@@ -971,7 +971,7 @@
     {
       "class": "11а",
       "subject": "geography",
-      "teacher": "Аккайнанова Н",
+      "teacher": "T038",
       "room": "unverified:10б",
       "day": "D1",
       "period": "P6"
@@ -979,7 +979,7 @@
     {
       "class": "11а",
       "subject": "geography",
-      "teacher": "Аккайнанова Н",
+      "teacher": "T038",
       "room": "unverified:10а",
       "day": "D2",
       "period": "P5"
@@ -987,7 +987,7 @@
     {
       "class": "11а",
       "subject": "math",
-      "teacher": "Ғазизов Р",
+      "teacher": "T031",
       "room": "unverified:11в",
       "day": "D2",
       "period": "P2"
@@ -995,7 +995,7 @@
     {
       "class": "11а",
       "subject": "math",
-      "teacher": "Ғазизов Р",
+      "teacher": "T031",
       "room": "unverified:11в",
       "day": "D2",
       "period": "P4"
@@ -1003,7 +1003,7 @@
     {
       "class": "11а",
       "subject": "math",
-      "teacher": "Ғазизов Р",
+      "teacher": "T031",
       "room": "unverified:11б",
       "day": "D3",
       "period": "P4"
@@ -1011,7 +1011,7 @@
     {
       "class": "11а",
       "subject": "pe",
-      "teacher": "Муратов Сабыржан",
+      "teacher": "T013",
       "room": "unverified:10в",
       "day": "D2",
       "period": "P1"
@@ -1019,7 +1019,7 @@
     {
       "class": "11а",
       "subject": "pe",
-      "teacher": "Муратов Сабыржан",
+      "teacher": "T013",
       "room": "unverified:11б",
       "day": "D4",
       "period": "P7"
@@ -1027,7 +1027,7 @@
     {
       "class": "11а",
       "subject": "pe",
-      "teacher": "Муратов Сабыржан",
+      "teacher": "T013",
       "room": "unverified:11б",
       "day": "D5",
       "period": "P5"
@@ -1035,7 +1035,7 @@
     {
       "class": "11а",
       "subject": "biology",
-      "teacher": "Құбайдуллина Р",
+      "teacher": "T025",
       "room": "proxy:biology",
       "day": "D1",
       "period": "P3"
@@ -1043,7 +1043,7 @@
     {
       "class": "11а",
       "subject": "biology",
-      "teacher": "Құбайдуллина Р",
+      "teacher": "T025",
       "room": "proxy:biology",
       "day": "D4",
       "period": "P5"
@@ -1059,7 +1059,7 @@
     {
       "class": "11а",
       "subject": "military",
-      "teacher": "Каллепесов Т",
+      "teacher": "T016",
       "room": "unverified:10б",
       "day": "D3",
       "period": "P5"
@@ -1067,7 +1067,7 @@
     {
       "class": "11б",
       "subject": "history",
-      "teacher": "Дармуханова А",
+      "teacher": "T037",
       "room": "unverified:11в",
       "day": "D1",
       "period": "P2"
@@ -1075,7 +1075,7 @@
     {
       "class": "11б",
       "subject": "history",
-      "teacher": "Дармуханова А",
+      "teacher": "T037",
       "room": "unverified:10б",
       "day": "D2",
       "period": "P4"
@@ -1083,7 +1083,7 @@
     {
       "class": "11б",
       "subject": "history",
-      "teacher": "Дармуханова А",
+      "teacher": "T037",
       "room": "unverified:10а",
       "day": "D3",
       "period": "P5"
@@ -1091,7 +1091,7 @@
     {
       "class": "11б",
       "subject": "history",
-      "teacher": "Дармуханова А",
+      "teacher": "T037",
       "room": "unverified:11в",
       "day": "D5",
       "period": "P3"
@@ -1115,7 +1115,7 @@
     {
       "class": "11б",
       "subject": "physics",
-      "teacher": "Джукабаева Г",
+      "teacher": "T001",
       "room": "proxy:physics",
       "day": "D1",
       "period": "P3"
@@ -1123,7 +1123,7 @@
     {
       "class": "11б",
       "subject": "physics",
-      "teacher": "Джукабаева Г",
+      "teacher": "T001",
       "room": "proxy:physics",
       "day": "D2",
       "period": "P3"
@@ -1131,7 +1131,7 @@
     {
       "class": "11б",
       "subject": "physics",
-      "teacher": "Джукабаева Г",
+      "teacher": "T001",
       "room": "proxy:physics",
       "day": "D4",
       "period": "P1"
@@ -1139,7 +1139,7 @@
     {
       "class": "11б",
       "subject": "kazakh",
-      "teacher": "Нәдірғожа Г",
+      "teacher": "T018",
       "room": "unverified:10а",
       "day": "D1",
       "period": "P6"
@@ -1147,7 +1147,7 @@
     {
       "class": "11б",
       "subject": "kazakh",
-      "teacher": "Нәдірғожа Г",
+      "teacher": "T018",
       "room": "unverified:10а",
       "day": "D3",
       "period": "P3"
@@ -1155,7 +1155,7 @@
     {
       "class": "11б",
       "subject": "kazakh",
-      "teacher": "Нәдірғожа Г",
+      "teacher": "T018",
       "room": "unverified:11б",
       "day": "D4",
       "period": "P3"
@@ -1163,7 +1163,7 @@
     {
       "class": "11б",
       "subject": "russian",
-      "teacher": "Разихова А",
+      "teacher": "T028",
       "room": "unverified:11в",
       "day": "D3",
       "period": "P2"
@@ -1171,7 +1171,7 @@
     {
       "class": "11б",
       "subject": "russian",
-      "teacher": "Разихова А",
+      "teacher": "T028",
       "room": "unverified:11в",
       "day": "D3",
       "period": "P4"
@@ -1179,7 +1179,7 @@
     {
       "class": "11б",
       "subject": "chemistry",
-      "teacher": "Ғалиматолла М",
+      "teacher": "T023",
       "room": "proxy:chemistry",
       "day": "D2",
       "period": "P7"
@@ -1187,7 +1187,7 @@
     {
       "class": "11б",
       "subject": "chemistry",
-      "teacher": "Ғалиматолла М",
+      "teacher": "T023",
       "room": "proxy:chemistry",
       "day": "D5",
       "period": "P4"
@@ -1195,7 +1195,7 @@
     {
       "class": "11б",
       "subject": "geography",
-      "teacher": "Аккайнанова Н",
+      "teacher": "T038",
       "room": "unverified:11в",
       "day": "D1",
       "period": "P4"
@@ -1203,7 +1203,7 @@
     {
       "class": "11б",
       "subject": "geography",
-      "teacher": "Аккайнанова Н",
+      "teacher": "T038",
       "room": "unverified:10б",
       "day": "D5",
       "period": "P5"
@@ -1211,7 +1211,7 @@
     {
       "class": "11б",
       "subject": "math",
-      "teacher": "Бисенгалиева Г",
+      "teacher": "T034",
       "room": "unverified:11в",
       "day": "D1",
       "period": "P5"
@@ -1219,7 +1219,7 @@
     {
       "class": "11б",
       "subject": "math",
-      "teacher": "Бисенгалиева Г",
+      "teacher": "T034",
       "room": "unverified:11в",
       "day": "D2",
       "period": "P5"
@@ -1227,7 +1227,7 @@
     {
       "class": "11б",
       "subject": "math",
-      "teacher": "Бисенгалиева Г",
+      "teacher": "T034",
       "room": "unverified:10а",
       "day": "D3",
       "period": "P6"
@@ -1235,7 +1235,7 @@
     {
       "class": "11б",
       "subject": "math",
-      "teacher": "Бисенгалиева Г",
+      "teacher": "T034",
       "room": "unverified:10а",
       "day": "D4",
       "period": "P2"
@@ -1243,7 +1243,7 @@
     {
       "class": "11б",
       "subject": "math",
-      "teacher": "Бисенгалиева Г",
+      "teacher": "T034",
       "room": "unverified:11а",
       "day": "D4",
       "period": "P6"
@@ -1251,7 +1251,7 @@
     {
       "class": "11б",
       "subject": "pe",
-      "teacher": "Муратов Сабыржан",
+      "teacher": "T013",
       "room": "unverified:11в",
       "day": "D2",
       "period": "P6"
@@ -1259,7 +1259,7 @@
     {
       "class": "11б",
       "subject": "pe",
-      "teacher": "Муратов Сабыржан",
+      "teacher": "T013",
       "room": "unverified:10а",
       "day": "D4",
       "period": "P5"
@@ -1267,7 +1267,7 @@
     {
       "class": "11б",
       "subject": "pe",
-      "teacher": "Муратов Сабыржан",
+      "teacher": "T013",
       "room": "unverified:11в",
       "day": "D5",
       "period": "P1"
@@ -1275,7 +1275,7 @@
     {
       "class": "11б",
       "subject": "biology",
-      "teacher": "Құбайдуллина Р",
+      "teacher": "T025",
       "room": "proxy:biology",
       "day": "D1",
       "period": "P1"
@@ -1283,7 +1283,7 @@
     {
       "class": "11б",
       "subject": "biology",
-      "teacher": "Құбайдуллина Р",
+      "teacher": "T025",
       "room": "proxy:biology",
       "day": "D5",
       "period": "P6"
@@ -1307,7 +1307,7 @@
     {
       "class": "11б",
       "subject": "military",
-      "teacher": "Каллепесов Т",
+      "teacher": "T016",
       "room": "unverified:10а",
       "day": "D3",
       "period": "P1"
@@ -1315,7 +1315,7 @@
     {
       "class": "11в",
       "subject": "history",
-      "teacher": "Жұмабаева А",
+      "teacher": "T026",
       "room": "unverified:10а",
       "day": "D1",
       "period": "P4"
@@ -1323,7 +1323,7 @@
     {
       "class": "11в",
       "subject": "history",
-      "teacher": "Жұмабаева А",
+      "teacher": "T026",
       "room": "unverified:10а",
       "day": "D2",
       "period": "P4"
@@ -1331,7 +1331,7 @@
     {
       "class": "11в",
       "subject": "history",
-      "teacher": "Жұмабаева А",
+      "teacher": "T026",
       "room": "unverified:11в",
       "day": "D3",
       "period": "P6"
@@ -1339,7 +1339,7 @@
     {
       "class": "11в",
       "subject": "history",
-      "teacher": "Жұмабаева А",
+      "teacher": "T026",
       "room": "unverified:11в",
       "day": "D4",
       "period": "P3"
@@ -1363,7 +1363,7 @@
     {
       "class": "11в",
       "subject": "physics",
-      "teacher": "Жулдаева С",
+      "teacher": "T008",
       "room": "proxy:physics",
       "day": "D1",
       "period": "P5"
@@ -1371,7 +1371,7 @@
     {
       "class": "11в",
       "subject": "physics",
-      "teacher": "Жулдаева С",
+      "teacher": "T008",
       "room": "proxy:physics",
       "day": "D4",
       "period": "P2"
@@ -1379,7 +1379,7 @@
     {
       "class": "11в",
       "subject": "physics",
-      "teacher": "Жулдаева С",
+      "teacher": "T008",
       "room": "proxy:physics",
       "day": "D5",
       "period": "P5"
@@ -1387,7 +1387,7 @@
     {
       "class": "11в",
       "subject": "kazakh",
-      "teacher": "Куандыкова Э",
+      "teacher": "T002",
       "room": "unverified:10а",
       "day": "D3",
       "period": "P4"
@@ -1395,7 +1395,7 @@
     {
       "class": "11в",
       "subject": "kazakh",
-      "teacher": "Куандыкова Э",
+      "teacher": "T002",
       "room": "unverified:11в",
       "day": "D4",
       "period": "P5"
@@ -1403,7 +1403,7 @@
     {
       "class": "11в",
       "subject": "kazakh",
-      "teacher": "Куандыкова Э",
+      "teacher": "T002",
       "room": "unverified:11в",
       "day": "D5",
       "period": "P2"
@@ -1411,7 +1411,7 @@
     {
       "class": "11в",
       "subject": "russian",
-      "teacher": "Разихова А",
+      "teacher": "T028",
       "room": "unverified:10а",
       "day": "D1",
       "period": "P3"
@@ -1419,7 +1419,7 @@
     {
       "class": "11в",
       "subject": "russian",
-      "teacher": "Разихова А",
+      "teacher": "T028",
       "room": "unverified:10а",
       "day": "D2",
       "period": "P6"
@@ -1427,7 +1427,7 @@
     {
       "class": "11в",
       "subject": "chemistry",
-      "teacher": "Ғалиматолла М",
+      "teacher": "T023",
       "room": "proxy:chemistry",
       "day": "D1",
       "period": "P2"
@@ -1435,7 +1435,7 @@
     {
       "class": "11в",
       "subject": "chemistry",
-      "teacher": "Ғалиматолла М",
+      "teacher": "T023",
       "room": "proxy:chemistry",
       "day": "D4",
       "period": "P4"
@@ -1443,7 +1443,7 @@
     {
       "class": "11в",
       "subject": "geography",
-      "teacher": "Аккайнанова Н",
+      "teacher": "T038",
       "room": "unverified:11в",
       "day": "D5",
       "period": "P4"
@@ -1451,7 +1451,7 @@
     {
       "class": "11в",
       "subject": "geography",
-      "teacher": "Аккайнанова Н",
+      "teacher": "T038",
       "room": "unverified:10б",
       "day": "D5",
       "period": "P6"
@@ -1459,7 +1459,7 @@
     {
       "class": "11в",
       "subject": "math",
-      "teacher": "Ғазизов Р",
+      "teacher": "T031",
       "room": "unverified:11б",
       "day": "D2",
       "period": "P1"
@@ -1467,7 +1467,7 @@
     {
       "class": "11в",
       "subject": "math",
-      "teacher": "Ғазизов Р",
+      "teacher": "T031",
       "room": "unverified:11б",
       "day": "D2",
       "period": "P3"
@@ -1475,7 +1475,7 @@
     {
       "class": "11в",
       "subject": "math",
-      "teacher": "Ғазизов Р",
+      "teacher": "T031",
       "room": "unverified:11а",
       "day": "D3",
       "period": "P3"
@@ -1483,7 +1483,7 @@
     {
       "class": "11в",
       "subject": "math",
-      "teacher": "Ғазизов Р",
+      "teacher": "T031",
       "room": "unverified:11б",
       "day": "D5",
       "period": "P1"
@@ -1491,7 +1491,7 @@
     {
       "class": "11в",
       "subject": "math",
-      "teacher": "Ғазизов Р",
+      "teacher": "T031",
       "room": "unverified:10в",
       "day": "D5",
       "period": "P3"
@@ -1499,7 +1499,7 @@
     {
       "class": "11в",
       "subject": "pe",
-      "teacher": "Муратов Сабыржан",
+      "teacher": "T013",
       "room": "unverified:11б",
       "day": "D2",
       "period": "P7"
@@ -1507,7 +1507,7 @@
     {
       "class": "11в",
       "subject": "pe",
-      "teacher": "Муратов Сабыржан",
+      "teacher": "T013",
       "room": "unverified:11а",
       "day": "D3",
       "period": "P2"
@@ -1515,7 +1515,7 @@
     {
       "class": "11в",
       "subject": "pe",
-      "teacher": "Муратов Сабыржан",
+      "teacher": "T013",
       "room": "unverified:11в",
       "day": "D4",
       "period": "P1"
@@ -1523,7 +1523,7 @@
     {
       "class": "11в",
       "subject": "biology",
-      "teacher": "Базарова Ш",
+      "teacher": "T024",
       "room": "proxy:biology",
       "day": "D1",
       "period": "P6"
@@ -1531,7 +1531,7 @@
     {
       "class": "11в",
       "subject": "biology",
-      "teacher": "Базарова Ш",
+      "teacher": "T024",
       "room": "proxy:biology",
       "day": "D3",
       "period": "P5"
@@ -1555,7 +1555,7 @@
     {
       "class": "11в",
       "subject": "military",
-      "teacher": "Каллепесов Т",
+      "teacher": "T016",
       "room": "unverified:10а",
       "day": "D1",
       "period": "P1"

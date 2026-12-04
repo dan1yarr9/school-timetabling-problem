@@ -18,10 +18,10 @@ RESOURCE_CODES = {
     "Biology room / lab": "biology",
     "Equipped computer rooms and two teachers": "informatics_groups",
     "English classrooms and two teachers": "english_groups",
-    "Мадина": "math_teacher",
-    "Базарбаева Ә": "math_teacher",
-    "Ибрагимова Г": "informatics_physics_teacher",
-    "Разихова А": "russian_teacher",
+    "T030": "math_teacher",
+    "T015": "math_teacher",
+    "T017": "informatics_physics_teacher",
+    "T028": "russian_teacher",
 }
 
 

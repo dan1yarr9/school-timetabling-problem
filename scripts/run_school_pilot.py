@@ -1,21 +1,18 @@
-"""Reconcile the dated workbook block and run a constrained local pilot."""
+"""Reconcile the anonymized school extracts and run a constrained local pilot."""
 from collections import Counter, defaultdict
 import csv
 from hashlib import sha256
 from pathlib import Path
-import re
 import sys
-from xml.etree import ElementTree as ET
-from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_OUTPUT = ROOT / "outputs" / "pilot_2026-09-28"
 sys.path.insert(0, str(ROOT / "src"))
 
-SCHEDULE = ROOT / "docs" / "расписание 2025-2026.xlsx"
-TARIFF = ROOT / "docs" / "Тариф жоба.2026-2027ж.xlsx"
+SCHEDULE = ROOT / "docs/pilot/schedule.csv"
+TARIFF = ROOT / "docs/pilot/teaching_assignments.csv"
+SAFETY_TEACHER = "T026"
 MODEL_PROFILE = ROOT / "data/groups_study_v2/instances/S6_101.json"
-DAY_NAMES = ["Дүйсенбі", "Сейсенбі", "Сәрсенбі", "Бейсенбі", "Жұма"]
 
 SUBJECTS = {
     "math": ("math", "kk", ("матем", "математика")),
@@ -34,68 +31,24 @@ SUBJECTS = {
     "technology": ("technology", "kk", ("техн", "технол", "технолог", "көркем ең")),
     "safety": (None, None, ("зжт/жк",)),
 }
-ALIASES = {label: subject for subject, (_, _, labels) in SUBJECTS.items() for label in labels}
-
-
-def subject_code(label):
-    normalized = label.casefold().strip()
-    return ALIASES[re.sub(r"\s*\(с\)$", "", normalized)]
-
-
-def workbook_sheet(path, name):
-    with ZipFile(path) as archive:
-        workbook = ET.fromstring(archive.read("xl/workbook.xml"))
-        sheet = next(item for item in workbook.findall(".//{*}sheet") if item.get("name") == name)
-        relationship = sheet.get("{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id")
-        relationships = ET.fromstring(archive.read("xl/_rels/workbook.xml.rels"))
-        target = next(item.get("Target") for item in relationships if item.get("Id") == relationship)
-        sheet_path = target.lstrip("/") if target.startswith("/") else f"xl/{target}"
-        strings = ["".join(node.text or "" for node in item.findall(".//{*}t"))
-                   for item in ET.fromstring(archive.read("xl/sharedStrings.xml"))]
-        cells = {}
-        for cell in ET.fromstring(archive.read(sheet_path)).findall(".//{*}c"):
-            value = cell.findtext("{*}v")
-            if value is not None:
-                cells[cell.get("r")] = (strings[int(value)] if cell.get("t") == "s" else value).strip()
-        return cells
 
 
 def load_schedule():
-    cells = workbook_sheet(SCHEDULE, "2026-2027 1-тоқсан")
-    assert "2026-2027" in cells["G141"] and cells["G141"].endswith("28.09")
-    classes = [cells[f"{column}179"] for column in "CDEFGHIJKLMNOPQ"]
-    lessons = []
-    for day_index, day in enumerate(DAY_NAMES, start=1):
-        first_row = 144 + (day_index - 1) * 7
-        assert cells[f"A{first_row}"] == day
-        for period in range(1, 8):
-            row = first_row + period - 1
-            assert cells.get(f"B{row}") == str(period) or (row == 154 and not cells.get("B154"))
-            for column, class_id in zip("CDEFGHIJKLMNOPQ", classes):
-                cell = f"{column}{row}"
-                label = cells.get(cell, "")
-                if label:
-                    lessons.append(dict(class_id=class_id, subject=subject_code(label), label=label,
-                                        day=f"D{day_index}", period=f"P{period}", cell=cell,
-                                        marked_special=label.casefold().endswith("(с)")))
+    with SCHEDULE.open(encoding="utf-8-sig", newline="") as stream:
+        lessons = list(csv.DictReader(stream))
+    for row in lessons:
+        row["marked_special"] = row["marked_special"] == "True"
+    classes = sorted({row["class_id"] for row in lessons}, key=lambda class_id: (int(class_id[:-1]), class_id))
     return classes, lessons
 
 
-def load_tariff(classes):
-    cells = workbook_sheet(TARIFF, "Лист1")
+def load_tariff():
     entries = defaultdict(list)
-    for row in range(4, 46):
-        teacher = cells.get(f"B{row}", "")
-        if row == 31:
-            teacher = cells["B29"]  # merged B29:B31
-        label = cells.get(f"C{row}", "")
-        subject = subject_code(label) if label else "unlabelled"
-        for column, class_id in zip("DEFGHIJKLMNOPQR", classes):
-            cell = f"{column}{row}"
-            assert cells[f"{column}3"] == class_id
-            value = cells.get(cell, "")
-            if value:
-                entries[class_id, subject].append((teacher, int(value), cell))
+    with TARIFF.open(encoding="utf-8-sig", newline="") as stream:
+        for row in csv.DictReader(stream):
+            entries[row["class_id"], row["subject"]].append(
+                (row["teacher"], int(row["hours"]), row["cell"])
+            )
     return entries
 
 
@@ -172,10 +125,10 @@ def make_pilot(classes, source, tariff):
     def conservative_candidates(row):
         c, s = row["class_id"], row["subject"]
         if s == "safety":
-            return [("Жұмабаева А", "precaution_tariff_X11")]
+            return [(SAFETY_TEACHER, "precaution_tariff_X11")]
         if s == "law":
             return [(t, "precaution_history_or_safety") for t in
-                    dict.fromkeys([t for t, _, _ in tariff.get((c, "history"), ())] + ["Жұмабаева А"])]
+                    dict.fromkeys([t for t, _, _ in tariff.get((c, "history"), ())] + [SAFETY_TEACHER])]
         matches = tariff.get((c, s), ())
         return [(t, ("unique_tariff_" if len(matches) == 1 else "candidate_tariff_") + cell)
                 for t, _, cell in matches]
@@ -319,7 +272,7 @@ def main():
         parser.error("Output directory is not empty; choose a new --output directory.")
     output.mkdir(parents=True, exist_ok=True)
     classes, lessons = load_schedule()
-    tariff = load_tariff(classes)
+    tariff = load_tariff()
     senior = classes[9:]
     data, baseline, source, busy = make_pilot(senior, lessons, tariff)
     save_csv(output / "reconciliation.csv", reconcile(classes, lessons, tariff))
@@ -336,7 +289,7 @@ def main():
                    log_path=output / "solver.log", diagnostic=True)
     after = result.pop("timetable")
     report = dict(input_hash=digest(data), source_hashes={
-        p.name: sha256(p.read_bytes()).hexdigest() for p in (SCHEDULE, TARIFF, MODEL_PROFILE)
+        p.relative_to(ROOT).as_posix(): sha256(p.read_bytes()).hexdigest() for p in (SCHEDULE, TARIFF, MODEL_PROFILE)
     }, result=result)
     if after is not None:
         verification = validate(data, after)

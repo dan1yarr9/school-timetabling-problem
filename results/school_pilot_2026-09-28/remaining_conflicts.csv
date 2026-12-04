@@ -1,9 +1,9 @@
 ﻿status,classes,day,lesson,resource,grid_cells,tariff_cells,basis
-teacher_overlap_inferred,8а | 8б,Tuesday,1,Базарбаева Ә,F151 | G151,G27 | H27,One named candidate per class and subject in the draft tariff. Actual delivery or joint teaching unverified.
-teacher_overlap_inferred,7б | 9б,Tuesday,3,Мадина,D153 | J153,E26 | K26,One named candidate per class and subject in the draft tariff. Actual delivery or joint teaching unverified.
-teacher_overlap_inferred,7б | 9б,Friday,4,Мадина,D175 | J175,E26 | K26,One named candidate per class and subject in the draft tariff. Actual delivery or joint teaching unverified.
-teacher_overlap_conditional,7в | 11в,Wednesday,1,Ибрагимова Г,E158 | Q158,F29 | R31,Applies if both informatics tariff lines are concurrent groups and Ibragimova leads one of them.
-teacher_overlap_conditional,9в | 10в,Wednesday,7,Разихова А,K164 | N164,L20 | O20,Applies if Razikhova teaches the 10в Russian lesson on this slot.
+teacher_overlap_inferred,8а | 8б,Tuesday,1,T015,F151 | G151,G27 | H27,One candidate per class and subject in the draft tariff. Actual delivery or joint teaching unverified.
+teacher_overlap_inferred,7б | 9б,Tuesday,3,T030,D153 | J153,E26 | K26,One candidate per class and subject in the draft tariff. Actual delivery or joint teaching unverified.
+teacher_overlap_inferred,7б | 9б,Friday,4,T030,D175 | J175,E26 | K26,One candidate per class and subject in the draft tariff. Actual delivery or joint teaching unverified.
+teacher_overlap_conditional,7в | 11в,Wednesday,1,T017,E158 | Q158,F29 | R31,Applies if both informatics tariff lines are concurrent groups and T017 leads one of them.
+teacher_overlap_conditional,9в | 10в,Wednesday,7,T028,K164 | N164,L20 | O20,Applies if T028 teaches the 10в Russian lesson on this slot.
 concurrent_room_type_demand,7в | 8в,Monday,2,Sports hall / PE area,E145 | H145,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
 concurrent_room_type_demand,8б | 9в,Monday,3,Sports hall / PE area,G146 | K146,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
 concurrent_room_type_demand,7а | 8а,Monday,4,Sports hall / PE area,C147 | F147,,Simultaneous class lessons. A clash depends on actual room allocation or capacity for concurrent use.
