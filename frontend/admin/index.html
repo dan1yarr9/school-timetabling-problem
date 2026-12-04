@@ -8,33 +8,45 @@
   <script type="module" src="/admin.js"></script>
 </head>
 <body>
-  <header><div><p>Национальная гимназия · Атырау</p><h1>Школьное расписание</h1></div>
-    <nav aria-label="Разделы"><a href="#import">Импорт</a><a href="#settings">Настройки</a><a href="#search">Оптимизация</a><a href="#schedule">Расписание</a><a href="#comparison">Сравнение</a></nav>
+  <header>
+    <div class="masthead">
+      <h1>Школьное расписание</h1>
+      <span class="school">Национальная гимназия · Атырау</span>
+    </div>
+    <nav aria-label="Шаги работы" id="tabs">
+      <a href="#import" data-tab="import"><b>1</b> Исходные данные</a>
+      <a href="#search" data-tab="search"><b>2</b> Оптимизация</a>
+      <a href="#schedule" data-tab="schedule"><b>3</b> Расписание</a>
+      <a href="#comparison" data-tab="comparison"><b>4</b> Сравнение и экспорт</a>
+    </nav>
   </header>
   <main>
     <p id="notice" role="status" aria-live="polite" hidden></p>
-    <section id="import">
-      <h2>Импорт и согласование</h2>
+
+    <section id="import" data-panel>
+      <h2>Исходные данные</h2>
+      <p class="hint">Загрузите тарификацию и действующее расписание школы. Программа найдёт редакции сетки и покажет
+        расхождения, которые нужно согласовать до рабочего запуска.</p>
+      <h3>Рабочие книги</h3>
       <div class="controls">
-        <label>Тарификация <input id="tariff" type="file" accept=".xlsx"></label>
-        <label>Расписание <input id="workbook" type="file" accept=".xlsx"></label>
+        <label>Тарификация, XLSX <input id="tariff" type="file" accept=".xlsx"></label>
+        <label>Расписание, XLSX <input id="workbook" type="file" accept=".xlsx"></label>
         <button id="detect">Найти редакции</button>
       </div>
       <div id="editions" class="controls" hidden>
-        <label>Редакция <select id="edition"></select></label>
+        <label>Редакция расписания <select id="edition"></select></label>
         <button id="review">Сверить часы и назначения</button>
       </div>
       <div id="review-links" class="controls" hidden>
-        <a href="/api/review?lang=ru">Отчёт XLSX · RU</a>
-        <a href="/api/review?lang=kk">Отчёт XLSX · KK</a>
-        <button id="template">Скачать шаблон конфигурации</button>
+        <a href="/api/review?lang=ru">Отчёт сверки · RU</a>
+        <a href="/api/review?lang=kk">Отчёт сверки · KK</a>
+        <button id="template" class="secondary">Скачать шаблон конфигурации</button>
       </div>
       <div id="issues"></div>
-    </section>
-    <section id="settings">
-      <h2>Настройки школы</h2>
+
+      <h3>Конфигурация школы</h3>
       <div class="controls">
-        <label>Согласованная конфигурация <input id="configuration" type="file" accept=".json"></label>
+        <label>Согласованная конфигурация, JSON <input id="configuration" type="file" accept=".json"></label>
         <button id="check-input">Проверить конфигурацию</button>
       </div>
       <fieldset id="policies" disabled>
@@ -46,48 +58,83 @@
       </fieldset>
       <div id="input-report"></div>
     </section>
-    <section id="search">
+
+    <section id="search" data-panel hidden>
       <h2>Оптимизация</h2>
+      <p class="hint">Поиск строит новое расписание по проверенной конфигурации. Результат сохраняется как черновая
+        версия и появляется на вкладке «Расписание».</p>
       <div class="controls">
-        <label>Лимит, сек. <input id="limit" type="number" value="600" min="1" max="3600"></label>
+        <label>Лимит времени, сек. <input id="limit" type="number" value="600" min="1" max="3600"></label>
         <label>Потоки <input id="workers" type="number" value="8" min="1" max="8"></label>
         <label>Seed <input id="seed" type="number" value="17" min="0" max="2147483647"></label>
-        <button id="solve">Запустить</button>
+        <button id="solve">Запустить поиск</button>
         <button id="synthetic" class="secondary">Демонстрация на синтетических данных</button>
       </div>
       <p id="search-status" role="status"></p>
       <div id="search-report"></div>
     </section>
-    <section id="schedule">
-      <h2>Расписание</h2>
-      <div class="controls">
+
+    <section id="schedule" data-panel hidden>
+      <div class="toolbar">
+        <h2>Расписание</h2>
         <label>Версия <select id="version"></select></label>
-        <label>Представление <select id="view"><option value="school">Вся школа</option><option value="class_id">Класс</option><option value="teacher">Преподаватель</option><option value="room">Кабинет</option></select></label>
-        <label id="resource-label" hidden>Ресурс <select id="resource"></select></label>
+        <label>Показать <select id="view">
+          <option value="school">Всю школу</option><option value="class_id">Класс</option>
+          <option value="teacher">Преподавателя</option><option value="room">Кабинет</option>
+        </select></label>
+        <label id="resource-label" hidden><span id="resource-name">Класс</span> <select id="resource"></select></label>
+        <span id="release-status" class="badge"></span>
       </div>
-      <p id="release-status"></p>
+      <p id="edit-hint" class="hint"></p>
+      <div id="empty-schedule" class="empty" hidden>
+        <p>Версий расписания пока нет.</p>
+        <p>Загрузите данные на вкладке «Исходные данные» и запустите поиск, либо постройте демонстрацию
+          на синтетических данных.</p>
+        <a href="#search" class="button">Перейти к оптимизации</a>
+      </div>
+      <div id="edit-report"></div>
       <div id="schedule-data"></div>
-      <details id="edit-panel" hidden>
-        <summary>Ручные изменения и версии</summary>
-        <div class="controls">
-          <label>Блок <select id="block"></select></label>
-          <label>Новый урок <select id="slot"></select></label>
-          <label>Закрепление <select id="pin"><option value="">Как сейчас</option><option value="true">Закрепить</option><option value="false">Открепить</option></select></label>
-          <button id="edit">Сохранить правку</button>
-        </div>
-        <div class="controls">
-          <label>Изменённый XLSX <input id="edit-book" type="file" accept=".xlsx"></label>
-          <button id="edit-xlsx">Применить XLSX</button><button id="reoptimize">Переоптимизировать</button><button id="restore">Восстановить выбранную версию</button>
-        </div>
+
+      <div id="selection" class="selection" hidden>
+        <div id="selection-text"></div>
+        <button id="pin-toggle" class="secondary"></button>
+        <button id="selection-clear" class="secondary">Снять выделение</button>
+      </div>
+
+      <div id="pending" class="pending" hidden role="region" aria-label="Несохранённые изменения">
+        <span id="pending-text"></span>
+        <button id="edit">Проверить и сохранить</button>
+        <button id="discard" class="secondary">Отменить изменения</button>
+      </div>
+
+      <div id="version-actions" hidden>
         <div class="controls" id="approve-controls" hidden>
-          <label>Номер или ссылка на решение <input id="approval" maxlength="300"></label>
+          <label>Номер или ссылка на решение об утверждении <input id="approval" maxlength="300"></label>
           <button id="approve">Утвердить расписание</button>
         </div>
-      </details>
+        <div class="controls" id="restore-controls" hidden>
+          <span>Это не последняя версия. Изменять можно только последнюю.</span>
+          <button id="restore" class="secondary">Сделать эту версию текущей</button>
+        </div>
+        <details>
+          <summary>Другие действия</summary>
+          <div class="controls">
+            <label>Изменённый XLSX <input id="edit-book" type="file" accept=".xlsx"></label>
+            <button id="edit-xlsx" class="secondary">Применить правки из XLSX</button>
+            <button id="reoptimize" class="secondary">Переоптимизировать с учётом закреплений</button>
+          </div>
+        </details>
+      </div>
     </section>
-    <section id="comparison"><h2>Сравнение и экспорт</h2>
+
+    <section id="comparison" data-panel hidden>
+      <h2>Сравнение и экспорт</h2>
+      <p class="hint">Метрики выбранной версии против базы сравнения: для найденного поиском расписания это исходная сетка
+        школы, для ручной правки — версия, из которой она получена. Для всех показателей меньше значит лучше.</p>
       <div id="metrics"></div>
-      <div class="controls" id="export-links" hidden><a id="ru-export">Скачать XLSX · RU</a><a id="kk-export">Скачать XLSX · KK</a></div>
+      <div class="controls" id="export-links" hidden>
+        <a id="ru-export" class="button">Скачать XLSX · RU</a><a id="kk-export" class="button secondary">Скачать XLSX · KK</a>
+      </div>
     </section>
   </main>
 </body>
