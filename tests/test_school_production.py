@@ -415,6 +415,33 @@ def test_approved_matrix_and_legacy_are_size_independent():
     assert {"split_policy", "school_split_matrix"} <= errors
 
 
+def test_curriculum_follows_weekly_plan():
+    data, reference = synthetic()
+    totals = Counter()
+    for course in data.curriculum.values():
+        totals[course.class_id] += course.hours
+    expected = {cls: 34 if cls in ("10а", "11а") else 32 if cls.startswith("9") else 31 for cls in data.classes}
+    assert totals == Counter(expected)
+    assert not {s for s in data.subjects if s == "safety" or s.endswith("_special")}
+    # Off-grid lessons free their periods; the 35-slot week itself is unchanged.
+    assert len(data.slots) == 35
+    assert all(block.rsplit(":", 1)[0] in data.series for block in reference.slots)
+    assert audit(data)["valid"]
+    altered = data.model_copy(deep=True)
+    altered.curriculum["7а-math"].hours += 1
+    altered.series["7а-math"].count += 1
+    altered.tariff = [t.model_copy(update={"hours": t.hours + 1}) if t.course == "7а-math" else t
+                      for t in altered.tariff]
+    errors = [item for item in audit(altered)["errors"] if item["code"] == "curriculum_plan"]
+    assert [item["location"] for item in errors] == ["7а"]
+
+
+def test_legacy_pilot_keeps_historical_lessons():
+    data, _ = synthetic(legacy=True)
+    assert sum(course.hours for course in data.curriculum.values()) == 490
+    assert "safety" in data.subjects
+
+
 def test_exact_russian_recovery_and_merged_teacher_cells(tmp_path):
     from school.reconciliation import review_assignments
 

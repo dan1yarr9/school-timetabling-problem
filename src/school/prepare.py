@@ -46,6 +46,21 @@ def dimensions(lessons, profile, slots=None):
     return timetable, objective
 
 
+def grid_lessons(lessons, profile):
+    """Keep the approved weekly grid: ЗжТ/ЖК and profile or olympiad extras run outside it."""
+    excluded = set(profile["curriculum_plan"]["off_grid_subjects"])
+    return [row for row in lessons if row["subject"] not in excluded]
+
+
+def plan_deviations(counts, profile):
+    """Per-class lesson totals that differ from the school curriculum plan."""
+    totals = Counter()
+    for (cls, _), hours in counts.items():
+        totals[cls] += hours
+    expected = profile["curriculum_plan"]["weekly_lessons"]
+    return {cls: (totals[cls], hours) for cls, hours in expected.items() if totals[cls] != hours}
+
+
 def subject_definition(subject, synthetic=False):
     base = subject.removesuffix("_special")
     kind, ru, kk, category, language = SUBJECTS.get(base, ("special", subject, subject, None, None))
@@ -60,7 +75,7 @@ def review_template(report, legacy=False):
     if selected is None:
         raise ValueError("Select an edition before creating a review template")
     profile = read(PROFILE)
-    lessons = selected["lessons"]
+    lessons = selected["lessons"] if legacy else grid_lessons(selected["lessons"], profile)
     counts = Counter((row["class_id"], row["subject"]) for row in lessons)
     slots, objective = dimensions(lessons, profile, selected["slots"])
     classes = {cls: dict(grade=int(cls[:-1]), size=None, home=f"home-{cls}", available=None)
@@ -115,8 +130,14 @@ def review_template(report, legacy=False):
 def synthetic(historical=HISTORICAL, *, legacy=False, source=None):
     profile = read(PROFILE)
     lessons = source["selected"]["lessons"] if source is not None else read_historical(historical)
-    counts = Counter((row["class_id"], row["subject"]) for row in lessons)
+    # Slots come from the full grid, so removing off-grid lessons never removes a period.
     slots, objective = dimensions(lessons, profile)
+    if not legacy:
+        lessons = grid_lessons(lessons, profile)
+    counts = Counter((row["class_id"], row["subject"]) for row in lessons)
+    if not legacy and (deviations := plan_deviations(counts, profile)):
+        raise ValueError("Class lessons differ from the curriculum plan (got, expected): " +
+                         ", ".join(f"{cls} {got}/{want}" for cls, (got, want) in sorted(deviations.items())))
     report = dict(selected=dict(lessons=lessons, slots=list(slots), id=None),
                   tariff_hash=None, timetable_hash=None, rows=[])
     raw = review_template(report, legacy=legacy)
@@ -130,6 +151,7 @@ def synthetic(historical=HISTORICAL, *, legacy=False, source=None):
     if not legacy:
         raw["assumptions"] = [
             "Actual baseline class periods and confirmed split/room rules. All teacher identities and assignments in this run are synthetic.",
+            "Curriculum follows the ҮОЖ 2026-2027 invariant load: 31 lessons in grades 7–8, 32 in grade 9, 34 in 10а/11а and 31 in other classes. ЗжТ/ЖК and profile or olympiad hours are outside the grid.",
             "Assumed synchronous groups, all resources available, physical pupil capacity unchecked, no fixed or profile slots.",
             "Assumed no student gaps, start in period 1, at least 6 lessons per day, doubles allowed, and grade 11 unsplit IT in the computer room.",
             "Bell times and difficulty scale are experimental. Regulatory limits are pending.",

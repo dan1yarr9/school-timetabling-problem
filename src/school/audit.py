@@ -10,6 +10,9 @@ PROFILE = "atyrau-national-gymnasium"
 SCHOOL_DAYS = tuple(f"D{day}" for day in range(1, 6))
 SCHOOL_CLASSES = {f"{grade}{suffix}" for grade in range(7, 12) for suffix in "абв"}
 ROOM_KINDS = {"home": 15, "gym": 1, "free": 1, "computer": 1, "labor_boys": 1, "labor_girls": 1}
+# ҮОЖ 2026-2027 invariant load per class; ЗжТ/ЖК and profile extras are outside the grid.
+WEEKLY_LESSONS = {cls: 34 if cls in ("10а", "11а") else 32 if cls.startswith("9") else 31
+                  for cls in SCHOOL_CLASSES}
 
 
 def readiness(data):
@@ -163,6 +166,12 @@ def audit(data):
                         for subject in MATRIX_SUBJECTS}
             if data.rules.split_matrix != expected or not data.rules.dynamic_language_rooms:
                 add("school_split_matrix", PROFILE, "Use the confirmed matrix and dynamic language-room policy")
+            lessons = Counter()
+            for course in data.curriculum.values():
+                lessons[course.class_id] += course.hours
+            for cls in sorted(SCHOOL_CLASSES & set(data.classes)):
+                if lessons[cls] != WEEKLY_LESSONS[cls]:
+                    add("curriculum_plan", cls, f"Expected {WEEKLY_LESSONS[cls]} weekly lessons, got {lessons[cls]}")
         if Counter(room.kind for room in data.rooms.values()) != ROOM_KINDS:
             add("school_rooms", PROFILE, "Expected 15 home rooms and one of each specialized room")
     if data.rules.split_matrix is not None and any(
