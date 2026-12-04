@@ -62,7 +62,7 @@ def schedule_view(store, version):
             course = data.curriculum[binding.course]
             subject = data.subjects[course.subject]
             rows.append(dict(block=block, slot=slot_id, day=slot.day, period=slot.period, class_id=course.class_id,
-                             subject=subject.ru, group=binding.group, teacher=binding.teacher, room=binding.room or timetable.rooms.get(block),
+                             subject=subject.ru, subject_kk=subject.kk, group=binding.group, teacher=binding.teacher, room=binding.room or timetable.rooms.get(block),
                              fixed=block in fixed_times(data), mandatory=block in data.fixed))
     rows.sort(key=lambda row: (row["day"], row["period"], row["class_id"], row["group"] or ""))
     return {key: item[key] for key in ("id", "parent", "approved", "validation", "metrics", "reference_metrics")} | {
