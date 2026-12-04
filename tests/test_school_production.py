@@ -436,6 +436,26 @@ def test_curriculum_follows_weekly_plan():
     assert [item["location"] for item in errors] == ["7а"]
 
 
+@pytest.mark.solver
+def test_priorities_run_after_unproven_stages(monkeypatch):
+    """Real schools never prove a stage optimal; teacher gaps must still be optimized."""
+    from ortools.sat.python import cp_model
+    original = cp_model.CpSolver.status_name
+
+    def unproven(self, status=None):
+        name = original(self, status)
+        return "FEASIBLE" if name == "OPTIMAL" else name
+
+    monkeypatch.setattr(cp_model.CpSolver, "status_name", unproven)
+    data = school([("a", 23, "special", "whole", ["t"]), ("b", 23, "special", "whole", ["t"])])
+    data.objective.priorities = ["peak", "teacher_gaps"]
+    result = solve(data, workers=1, time_limit=3)
+    assert [stage["stage"] for stage in result["stages"]][-3:] == ["cognitive", "peak", "teacher_gaps"]
+    assert all(stage["status"] == "FEASIBLE" for stage in result["stages"][-3:])
+    assert result["status"] == "FEASIBLE" and result["validation"]["valid"]
+    assert result["metrics"]["teacher_gaps"] == 0
+
+
 def test_legacy_pilot_keeps_historical_lessons():
     data, _ = synthetic(legacy=True)
     assert sum(course.hours for course in data.curriculum.values()) == 490

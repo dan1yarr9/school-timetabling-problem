@@ -20,6 +20,8 @@ from .validation import bounds, doubles_allowed, gaps_allowed, validate
 from .workbooks import approval_errors
 
 LOG = logging.getLogger("school.search")
+# Share of the search budget for the cognitive-load index; the rest goes to the priorities.
+PRIMARY_SHARE = 0.6
 
 
 def interchangeable_rooms(data):
@@ -454,14 +456,19 @@ def solve(data, time_limit=600, workers=8, seed=17, reference=None, source_repor
     secondary = [key for key in data.objective.priorities if key != "changes" or reference is not None]
     if stability_first and reference is not None:
         secondary = ["changes"] + [key for key in secondary if key != "changes"]
-    names = ["cognitive"] + secondary
+    # A priority with nothing to optimize (gaps forbidden, no preferences) would only waste its time share.
+    skipped = [key for key in secondary if isinstance(metrics[key], int)]
+    names = ["cognitive"] + [key for key in secondary if key not in skipped]
     primary = None
     for index, name in enumerate(names):
         budget = remaining()
         if budget <= 0 and index:
             break
         if len(names) > 1 and index == 0 and budget >= 2:
-            budget *= 0.8
+            budget *= PRIMARY_SHARE
+        elif index:
+            # Split what is left evenly; time unused by a stage proven optimal early passes on.
+            budget /= len(names)-index
         model.minimize(metrics[name])
         stage = search(name, max(0.000001, budget))
         if index == 0:
@@ -469,10 +476,10 @@ def solve(data, time_limit=600, workers=8, seed=17, reference=None, source_repor
         if stage["status"] not in ("OPTIMAL", "FEASIBLE"):
             break
         if index+1 < len(names):
+            # Real schools never prove a stage optimal, so later stages must still run.
+            # They may keep or improve every earlier level, never worsen it.
             value = int(measure(data, best, reference)["I" if name == "cognitive" else name])
-            model.add(metrics[name] == value)
-        if index > 0 and stage["status"] != "OPTIMAL":
-            break
+            model.add(metrics[name] <= value)
     status = primary["status"]
     if status == "UNKNOWN" and best is not None:
         status = "FEASIBLE"
@@ -480,7 +487,7 @@ def solve(data, time_limit=600, workers=8, seed=17, reference=None, source_repor
         diagnostics.extend(explain_infeasibility(data, stats))
     result = dict(status=status, timetable=None, model=stats, stages=stages, diagnostics=diagnostics,
                   solve_seconds=perf_counter()-started, workers=workers, seed=seed,
-                  best_bound=primary.get("best_bound"), priorities=names)
+                  best_bound=primary.get("best_bound"), priorities=names, skipped_priorities=skipped)
     if best is not None and status in ("OPTIMAL", "FEASIBLE"):
         result["timetable"] = best.model_dump()
         result["validation"] = validate(data, best, source_report)
