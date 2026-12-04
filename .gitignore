@@ -33,8 +33,9 @@ node_modules/
 .idea/
 .vscode/
 
-# Private source workbooks
+# Private source workbooks and school documents
 /docs/*.xlsx
+/docs/*.docx
 
 # Operating-system metadata
 *:Zone.Identifier
