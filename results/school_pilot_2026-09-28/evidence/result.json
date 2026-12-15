@@ -1,0 +1,85 @@
+{
+  "input_hash": "0abfd7ad248950ee918470fdc0b626aa5a62995775a1221b5bb005f5240340a9",
+  "source_hashes": {
+    "docs/pilot/schedule.csv": "d678efa40b04320bc503d085e2aaf43505cb0b4cd1c54e383d43eace5e4e09a0",
+    "docs/pilot/teaching_assignments.csv": "7a42c806238274c1a74b0a7123c65435e5d7289b58a4eb1b1239dbee977c9fe4",
+    "data/groups_study_v2/instances/S6_101.json": "da29f12f7d7fb3372de17620f3b86a61d6cefa245089caa99395a6ad29b23523"
+  },
+  "result": {
+    "implicit_admissible_q_count": 10001,
+    "actual_q_variables": 0,
+    "formulation": "factored_equivalent_v1",
+    "group_assignment_count": 197,
+    "variables": 15702,
+    "constraints": 10064,
+    "scale": {
+      "Q": 100,
+      "U": "811890000",
+      "coefficients": [
+        819,
+        80300,
+        1493580
+      ],
+      "component_upper_bounds": [
+        334800,
+        3348,
+        180
+      ],
+      "W": 1674,
+      "Mmax": 2,
+      "J": 180
+    },
+    "hint_count": 0,
+    "build_time": 0.12777716199997258,
+    "start_at_first_period": true,
+    "start_at_first_period_constraints": 30,
+    "native_status": "OPTIMAL",
+    "status_code": 4,
+    "first_solution_time": 0.37300877999996374,
+    "raw_objective": 166937860.0,
+    "beta": 166937860.0,
+    "workers": 8,
+    "requested_workers": 8,
+    "effective_workers": 8,
+    "solver_seed": 17,
+    "time_limit": 45.0,
+    "binary_export_tolerance": 1e-06,
+    "thread_setting_accepted": true,
+    "configured_workers": 8,
+    "parameters": "random_seed: 17\nmax_time_in_seconds: 45\nlog_search_progress: true\nstop_after_first_solution: false\nnum_search_workers: 8\nabsolute_gap_limit: 0\nrelative_gap_limit: 0\nlog_to_stdout: false",
+    "solve_time": 1.6894693580000002,
+    "response_stats": "CpSolverResponse summary:\nstatus: OPTIMAL\nobjective: 166937860\nbest_bound: 166937860\nintegers: 808\nbooleans: 3669\nconflicts: 0\nbranches: 5444\npropagations: 115080\ninteger_propagations: 25488\nrestarts: 0\nlp_iterations: 0\nwalltime: 1.68947\nusertime: 1.68947\ndeterministic_time: 4.08598\ngap_integral: 20.2374\nsolution_fingerprint: 0x418acf436f414c9e\n",
+    "solve_wall_time": 1.6908360359999506,
+    "export_time": 0.011610918000030779
+  },
+  "before": {
+    "D": "714/5",
+    "B": "1538",
+    "Z": "47",
+    "E": "119/2790",
+    "Bn": "769/1674",
+    "Zn": "47/180",
+    "F": "10269749/40594500",
+    "I": "205394980",
+    "U": "811890000",
+    "D_LB": "198/25",
+    "D_minus_LB": "3372/25"
+  },
+  "after": {
+    "D": "584/5",
+    "B": "1532",
+    "Z": "23",
+    "E": "146/4185",
+    "Bn": "383/837",
+    "Zn": "23/180",
+    "F": "8346893/40594500",
+    "I": "166937860",
+    "U": "811890000",
+    "D_LB": "198/25",
+    "D_minus_LB": "2722/25"
+  },
+  "slot_count": 197,
+  "unchanged_hours": true,
+  "changed_subject_slots": 98,
+  "fixed_slots": 63
+}

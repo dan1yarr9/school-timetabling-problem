@@ -1,0 +1,21 @@
+{
+  "name": "school-timetable",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node --test --test-isolation=none tests/view.test.js",
+    "test:browser": "playwright test",
+    "build": "python3 ../scripts/build_frontend.py --prepare && vite build",
+    "dev": "../.venv/bin/python ../run.py serve"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.1.0"
+  },
+  "dependencies": {
+    "katex": "0.19.1"
+  }
+}

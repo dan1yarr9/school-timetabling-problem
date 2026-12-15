@@ -1,0 +1,180 @@
+{
+  "profile": "atyrau-national-gymnasium",
+  "class_ids": [
+    "7а",
+    "7б",
+    "7в",
+    "8а",
+    "8б",
+    "8в",
+    "9а",
+    "9б",
+    "9в",
+    "10а",
+    "10б",
+    "10в",
+    "11а",
+    "11б",
+    "11в"
+  ],
+  "days": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5"
+  ],
+  "classes_per_gym_slot": 2,
+  "specialized_rooms": {
+    "gym": "gym",
+    "free": "free",
+    "computer": "computer",
+    "labor_boys": "labor_boys",
+    "labor_girls": "labor_girls"
+  },
+  "class_sizes": null,
+  "group_teacher_assignments": null,
+  "group_synchrony": {
+    "english": null,
+    "informatics": null,
+    "labor": null,
+    "russian": null
+  },
+  "unsplit_informatics": null,
+  "teacher_availability": null,
+  "room_availability": null,
+  "class_availability": null,
+  "room_pupil_capacities": null,
+  "fixed": null,
+  "profile_rules": null,
+  "room_exceptions": null,
+  "individual_limits": null,
+  "doubles": null,
+  "pupil_gaps": null,
+  "start_at_first": null,
+  "bells": null,
+  "reference_revision": "S6-R144",
+  "norms": {
+    "version": "kz-school-review-v1",
+    "source": null,
+    "class_limits": {},
+    "heavy_daily_max": {},
+    "max_lesson_minutes": null,
+    "min_break_minutes": null,
+    "long_break_min_count": null,
+    "long_break_minutes": null,
+    "long_break_after": []
+  },
+  "objective": {
+    "day_targets": {
+      "D1": "18/100",
+      "D2": "23/100",
+      "D3": "23/100",
+      "D4": "20/100",
+      "D5": "16/100"
+    },
+    "period_penalties": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "weights": [
+      "819/2425",
+      "803/2425",
+      "803/2425"
+    ],
+    "priorities": [
+      "peak",
+      "fairness",
+      "changes",
+      "teacher_gaps",
+      "pupil_gaps",
+      "preferences"
+    ]
+  },
+  "curriculum_plan": {
+    "source": "ҮОЖ 2026-2027: инварианттық оқу жүктемесі; ЗжТ/ЖК және бейіндік/олимпиадалық сағаттар кестеден тыс",
+    "weekly_lessons": {
+      "7а": 31,
+      "7б": 31,
+      "7в": 31,
+      "8а": 31,
+      "8б": 31,
+      "8в": 31,
+      "9а": 32,
+      "9б": 32,
+      "9в": 32,
+      "10а": 34,
+      "10б": 31,
+      "10в": 31,
+      "11а": 34,
+      "11б": 31,
+      "11в": 31
+    },
+    "off_grid_subjects": [
+      "safety",
+      "biology_special",
+      "chemistry_special",
+      "math_special"
+    ]
+  },
+  "split_matrix": {
+    "english": {
+      "7а": true,
+      "7б": true,
+      "7в": true,
+      "8а": true,
+      "8б": true,
+      "8в": true,
+      "9а": true,
+      "9б": true,
+      "9в": true,
+      "10а": true,
+      "10б": true,
+      "10в": true,
+      "11а": false,
+      "11б": false,
+      "11в": true
+    },
+    "russian": {
+      "7а": true,
+      "7б": true,
+      "7в": true,
+      "8а": true,
+      "8б": true,
+      "8в": true,
+      "9а": true,
+      "9б": true,
+      "9в": true,
+      "10а": true,
+      "10б": true,
+      "10в": true,
+      "11а": false,
+      "11б": false,
+      "11в": true
+    },
+    "informatics": {
+      "7а": true,
+      "7б": true,
+      "7в": true,
+      "8а": true,
+      "8б": true,
+      "8в": true,
+      "9а": true,
+      "9б": true,
+      "9в": true,
+      "10а": true,
+      "10б": true,
+      "10в": true,
+      "11а": false,
+      "11б": false,
+      "11в": true
+    }
+  },
+  "dynamic_language_rooms": true,
+  "reference_date": "2026-09-28"
+}

@@ -1,0 +1,36 @@
+{
+  "current": "docs/final paper.pdf",
+  "papers": {
+    "docs/final paper.pdf": {
+      "version": "RKNP_11B_QR",
+      "status": "current",
+      "sha256": "93adce2573a94918103d4c367712a0cfb449eed082873db5066675cda2bbc8b7",
+      "pages": 18,
+      "source_docx": "RKNP_11B_QR.docx (private author copy, not distributed)",
+      "source_docx_sha256": "f94b3fd2c465d590f46d777b0f9a505c5df18ec0d2338a4786fe1d03e5f6fcc5",
+      "public_docx_sha256": "a01d090244dfd15a9f020436463bc56916c57c13024a37820a58f60b88ce2351",
+      "conversion": "Microsoft Word for Microsoft 365, Document.ExportAsFixedFormat (wdFormatPDF), fonts embedded; pypdf removed XMP and set neutral document information",
+      "anonymization": [
+        "Cover page: the student's name was removed; the line now reads '11-сынып оқушысы'.",
+        "Cover page: the supervisor's name was replaced with 'аты-жөні жария нұсқада көрсетілмеген.'",
+        "DOCX core properties: creator and lastModifiedBy were cleared.",
+        "PDF: XMP metadata removed; Title 'School Timetable Optimization', Subject 'Anonymized research paper'."
+      ],
+      "technical_corrections": [
+        "The table-of-contents bookmark _Toc2026111003 (КІРІСПЕ) was attached to the first essay paragraph in the source DOCX, so Word printed page 5 for КІРІСПЕ. The public copy moves the bookmark to the КІРІСПЕ heading; no visible text changed."
+      ],
+      "pagination_note": "The author describes a 17-page layout. Microsoft Word renders the unchanged source DOCX as 18 pages: section 2.2 ends with three paragraphs on page 14, so 2.3 starts on page 15, 2.4 on page 16, the conclusion with both QR codes on page 17 and the references on page 18. Page links are derived from src/paper_context.json, not hard-coded.",
+      "qr_codes": {
+        "GitHub репозиторийі": "https://github.com/dan1yarr9/school-timetabling-problem",
+        "Сауалнама нәтижелері": "https://docs.google.com/forms/d/e/1FAIpQLScajBG5SzGpa8Y2ar8-XsEMduXYY50ICelbQcE04VpvoX8LsA/viewanalytics"
+      }
+    },
+    "git:d206dc0:docs/final paper.pdf": {
+      "version": "pre-RKNP_11B_QR anonymized final paper",
+      "status": "superseded",
+      "sha256": "10ee4596eede92f0744292828b74b9321d45e60578dd826e13d18f34ee6fcb0c",
+      "pages": 18,
+      "note": "Former docs/final paper.pdf (18 pages). Not distributed as a file; the exact bytes are preserved in Git history: git show d206dc0:'docs/final paper.pdf'."
+    }
+  }
+}

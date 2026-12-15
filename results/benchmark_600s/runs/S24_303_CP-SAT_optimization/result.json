@@ -1,0 +1,51 @@
+{
+  "implicit_admissible_q_count": 3024000,
+  "actual_q_variables": 0,
+  "formulation": "synchronized_groups_v3",
+  "group_assignment_count": 840,
+  "variables": 405720,
+  "constraints": 35440,
+  "scale": {
+    "Q": 100,
+    "U": "9044280000",
+    "coefficients": [
+      2457,
+      240900,
+      4159540
+    ],
+    "component_upper_bounds": [
+      1243200,
+      12432,
+      720
+    ],
+    "W": 6216,
+    "Mmax": 2,
+    "J": 720
+  },
+  "hint_count": 0,
+  "build_time": 3.11824350400002,
+  "native_status": "UNKNOWN",
+  "status_code": 0,
+  "first_solution_time": null,
+  "raw_objective": null,
+  "beta": 1096049304.0,
+  "workers": 4,
+  "requested_workers": 4,
+  "effective_workers": 4,
+  "solver_seed": 17,
+  "time_limit": 600.0,
+  "binary_export_tolerance": 1e-06,
+  "thread_setting_accepted": true,
+  "configured_workers": 4,
+  "parameters": "random_seed: 17\nmax_time_in_seconds: 600\nlog_search_progress: true\nstop_after_first_solution: false\nnum_search_workers: 4\nabsolute_gap_limit: 0\nrelative_gap_limit: 0\nlog_to_stdout: false",
+  "solve_time": 600.272093844,
+  "response_stats": "CpSolverResponse summary:\nstatus: UNKNOWN\nobjective: 19921910400\nbest_bound: 1096049304\nintegers: 97419\nbooleans: 405621\nconflicts: 475\nbranches: 4656945\npropagations: 131740256\ninteger_propagations: 28632957\nrestarts: 6\nlp_iterations: 443635\nwalltime: 600.272\nusertime: 600.272\ndeterministic_time: 1433.73\ngap_integral: 33673.8\n",
+  "solve_wall_time": 600.274469903,
+  "input_hash": "1471d5a09a863a1ae05676f557d851e4f1f5cc0d1a66bee96b7ec5c1432d403e",
+  "backend": "CP-SAT",
+  "mode": "optimization",
+  "model_version": "synchronized-groups-3.0.0",
+  "python": "3.14.2",
+  "ortools": "9.15.6755",
+  "validation_status": "NO_SOLUTION"
+}

@@ -1,0 +1,6962 @@
+[
+  {
+    "class": "C01",
+    "subject": "S1",
+    "teacher": "T070",
+    "room": "R_ADD_GENERAL_01",
+    "day": "D1",
+    "period": "P3"
+  },
+  {
+    "class": "C01",
+    "subject": "S1",
+    "teacher": "T070",
+    "room": "R12",
+    "day": "D2",
+    "period": "P1"
+  },
+  {
+    "class": "C01",
+    "subject": "S1",
+    "teacher": "T006",
+    "room": "R05",
+    "day": "D4",
+    "period": "P2"
+  },
+  {
+    "class": "C01",
+    "subject": "S1",
+    "teacher": "T063",
+    "room": "R15",
+    "day": "D4",
+    "period": "P5"
+  },
+  {
+    "class": "C01",
+    "subject": "S1",
+    "teacher": "T070",
+    "room": "R13",
+    "day": "D5",
+    "period": "P5"
+  },
+  {
+    "class": "C01",
+    "subject": "S2",
+    "teacher": "T034",
+    "room": "R23",
+    "day": "D3",
+    "period": "P3"
+  },
+  {
+    "class": "C01",
+    "subject": "S2",
+    "teacher": "T037",
+    "room": "R17",
+    "day": "D5",
+    "period": "P1"
+  },
+  {
+    "class": "C01",
+    "subject": "S3",
+    "teacher": "T057",
+    "room": "R20",
+    "day": "D2",
+    "period": "P4",
+    "group": "G1"
+  },
+  {
+    "class": "C01",
+    "subject": "S3",
+    "teacher": "T028",
+    "room": "R11",
+    "day": "D2",
+    "period": "P4",
+    "group": "G2"
+  },
+  {
+    "class": "C01",
+    "subject": "S3",
+    "teacher": "T072",
+    "room": "R17",
+    "day": "D4",
+    "period": "P4",
+    "group": "G1"
+  },
+  {
+    "class": "C01",
+    "subject": "S3",
+    "teacher": "T014",
+    "room": "R22",
+    "day": "D4",
+    "period": "P4",
+    "group": "G2"
+  },
+  {
+    "class": "C01",
+    "subject": "S3",
+    "teacher": "T057",
+    "room": "R16",
+    "day": "D5",
+    "period": "P3",
+    "group": "G1"
+  },
+  {
+    "class": "C01",
+    "subject": "S3",
+    "teacher": "T029",
+    "room": "R14",
+    "day": "D5",
+    "period": "P3",
+    "group": "G2"
+  },
+  {
+    "class": "C01",
+    "subject": "S4",
+    "teacher": "T025",
+    "room": "R06",
+    "day": "D1",
+    "period": "P5"
+  },
+  {
+    "class": "C01",
+    "subject": "S4",
+    "teacher": "T071",
+    "room": "R20",
+    "day": "D3",
+    "period": "P5"
+  },
+  {
+    "class": "C01",
+    "subject": "S4",
+    "teacher": "T029",
+    "room": "R10",
+    "day": "D4",
+    "period": "P7"
+  },
+  {
+    "class": "C01",
+    "subject": "S5",
+    "teacher": "T004",
+    "room": "R16",
+    "day": "D3",
+    "period": "P7"
+  },
+  {
+    "class": "C01",
+    "subject": "S5",
+    "teacher": "T047",
+    "room": "R10",
+    "day": "D5",
+    "period": "P6"
+  },
+  {
+    "class": "C01",
+    "subject": "S6",
+    "teacher": "T019",
+    "room": "R19",
+    "day": "D2",
+    "period": "P6"
+  },
+  {
+    "class": "C01",
+    "subject": "S6",
+    "teacher": "T043",
+    "room": "R06",
+    "day": "D3",
+    "period": "P2"
+  },
+  {
+    "class": "C01",
+    "subject": "S7",
+    "teacher": "T011",
+    "room": "R01",
+    "day": "D1",
+    "period": "P1"
+  },
+  {
+    "class": "C01",
+    "subject": "S7",
+    "teacher": "T041",
+    "room": "R12",
+    "day": "D2",
+    "period": "P3"
+  },
+  {
+    "class": "C01",
+    "subject": "S8",
+    "teacher": "T056",
+    "room": "R16",
+    "day": "D4",
+    "period": "P3"
+  },
+  {
+    "class": "C01",
+    "subject": "S8",
+    "teacher": "T027",
+    "room": "R23",
+    "day": "D5",
+    "period": "P2"
+  },
+  {
+    "class": "C01",
+    "subject": "S9",
+    "teacher": "T018",
+    "room": "R18",
+    "day": "D2",
+    "period": "P5"
+  },
+  {
+    "class": "C01",
+    "subject": "S9",
+    "teacher": "T030",
+    "room": "R04",
+    "day": "D3",
+    "period": "P6"
+  },
+  {
+    "class": "C01",
+    "subject": "S10",
+    "teacher": "T062",
+    "room": "R04",
+    "day": "D4",
+    "period": "P6"
+  },
+  {
+    "class": "C01",
+    "subject": "S10",
+    "teacher": "T018",
+    "room": "R_ADD_GENERAL_02",
+    "day": "D5",
+    "period": "P4"
+  },
+  {
+    "class": "C01",
+    "subject": "S11",
+    "teacher": "T069",
+    "room": "R21",
+    "day": "D1",
+    "period": "P4"
+  },
+  {
+    "class": "C01",
+    "subject": "S11",
+    "teacher": "T049",
+    "room": "R21",
+    "day": "D1",
+    "period": "P6"
+  },
+  {
+    "class": "C01",
+    "subject": "S11",
+    "teacher": "T058",
+    "room": "R05",
+    "day": "D3",
+    "period": "P4"
+  },
+  {
+    "class": "C01",
+    "subject": "S12",
+    "teacher": "T046",
+    "room": "R_ADD_COMPUTERS_03",
+    "day": "D1",
+    "period": "P2",
+    "group": "G1"
+  },
+  {
+    "class": "C01",
+    "subject": "S12",
+    "teacher": "T049",
+    "room": "R_ADD_COMPUTERS_02",
+    "day": "D1",
+    "period": "P2",
+    "group": "G2"
+  },
+  {
+    "class": "C01",
+    "subject": "S12",
+    "teacher": "T065",
+    "room": "R_ADD_COMPUTERS_02",
+    "day": "D2",
+    "period": "P2",
+    "group": "G1"
+  },
+  {
+    "class": "C01",
+    "subject": "S12",
+    "teacher": "T049",
+    "room": "R18",
+    "day": "D2",
+    "period": "P2",
+    "group": "G2"
+  },
+  {
+    "class": "C02",
+    "subject": "S1",
+    "teacher": "T051",
+    "room": "R01",
+    "day": "D1",
+    "period": "P2"
+  },
+  {
+    "class": "C02",
+    "subject": "S1",
+    "teacher": "T063",
+    "room": "R19",
+    "day": "D2",
+    "period": "P2"
+  },
+  {
+    "class": "C02",
+    "subject": "S1",
+    "teacher": "T070",
+    "room": "R05",
+    "day": "D3",
+    "period": "P3"
+  },
+  {
+    "class": "C02",
+    "subject": "S1",
+    "teacher": "T024",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D4",
+    "period": "P1"
+  },
+  {
+    "class": "C02",
+    "subject": "S1",
+    "teacher": "T024",
+    "room": "R17",
+    "day": "D4",
+    "period": "P6"
+  },
+  {
+    "class": "C02",
+    "subject": "S2",
+    "teacher": "T072",
+    "room": "R19",
+    "day": "D2",
+    "period": "P3"
+  },
+  {
+    "class": "C02",
+    "subject": "S2",
+    "teacher": "T024",
+    "room": "R24",
+    "day": "D2",
+    "period": "P6"
+  },
+  {
+    "class": "C02",
+    "subject": "S3",
+    "teacher": "T034",
+    "room": "R01",
+    "day": "D1",
+    "period": "P7",
+    "group": "G1"
+  },
+  {
+    "class": "C02",
+    "subject": "S3",
+    "teacher": "T028",
+    "room": "R04",
+    "day": "D1",
+    "period": "P7",
+    "group": "G2"
+  },
+  {
+    "class": "C02",
+    "subject": "S3",
+    "teacher": "T032",
+    "room": "R23",
+    "day": "D3",
+    "period": "P6",
+    "group": "G1"
+  },
+  {
+    "class": "C02",
+    "subject": "S3",
+    "teacher": "T057",
+    "room": "R22",
+    "day": "D3",
+    "period": "P6",
+    "group": "G2"
+  },
+  {
+    "class": "C02",
+    "subject": "S3",
+    "teacher": "T014",
+    "room": "R19",
+    "day": "D4",
+    "period": "P3",
+    "group": "G1"
+  },
+  {
+    "class": "C02",
+    "subject": "S3",
+    "teacher": "T048",
+    "room": "R22",
+    "day": "D4",
+    "period": "P3",
+    "group": "G2"
+  },
+  {
+    "class": "C02",
+    "subject": "S4",
+    "teacher": "T022",
+    "room": "R10",
+    "day": "D2",
+    "period": "P4"
+  },
+  {
+    "class": "C02",
+    "subject": "S4",
+    "teacher": "T071",
+    "room": "R16",
+    "day": "D5",
+    "period": "P2"
+  },
+  {
+    "class": "C02",
+    "subject": "S4",
+    "teacher": "T025",
+    "room": "R20",
+    "day": "D5",
+    "period": "P4"
+  },
+  {
+    "class": "C02",
+    "subject": "S5",
+    "teacher": "T036",
+    "room": "R19",
+    "day": "D1",
+    "period": "P5"
+  },
+  {
+    "class": "C02",
+    "subject": "S5",
+    "teacher": "T047",
+    "room": "R01",
+    "day": "D2",
+    "period": "P5"
+  },
+  {
+    "class": "C02",
+    "subject": "S6",
+    "teacher": "T013",
+    "room": "R10",
+    "day": "D2",
+    "period": "P1"
+  },
+  {
+    "class": "C02",
+    "subject": "S6",
+    "teacher": "T038",
+    "room": "R19",
+    "day": "D5",
+    "period": "P7"
+  },
+  {
+    "class": "C02",
+    "subject": "S7",
+    "teacher": "T064",
+    "room": "R16",
+    "day": "D1",
+    "period": "P3"
+  },
+  {
+    "class": "C02",
+    "subject": "S7",
+    "teacher": "T038",
+    "room": "R15",
+    "day": "D3",
+    "period": "P4"
+  },
+  {
+    "class": "C02",
+    "subject": "S8",
+    "teacher": "T026",
+    "room": "R_ADD_GENERAL_04",
+    "day": "D1",
+    "period": "P6"
+  },
+  {
+    "class": "C02",
+    "subject": "S8",
+    "teacher": "T026",
+    "room": "R_ADD_COMPUTERS_02",
+    "day": "D5",
+    "period": "P5"
+  },
+  {
+    "class": "C02",
+    "subject": "S9",
+    "teacher": "T030",
+    "room": "R18",
+    "day": "D1",
+    "period": "P4"
+  },
+  {
+    "class": "C02",
+    "subject": "S9",
+    "teacher": "T007",
+    "room": "R07",
+    "day": "D5",
+    "period": "P3"
+  },
+  {
+    "class": "C02",
+    "subject": "S10",
+    "teacher": "T030",
+    "room": "R14",
+    "day": "D3",
+    "period": "P5"
+  },
+  {
+    "class": "C02",
+    "subject": "S10",
+    "teacher": "T058",
+    "room": "R17",
+    "day": "D4",
+    "period": "P2"
+  },
+  {
+    "class": "C02",
+    "subject": "S11",
+    "teacher": "T046",
+    "room": "R05",
+    "day": "D3",
+    "period": "P1"
+  },
+  {
+    "class": "C02",
+    "subject": "S11",
+    "teacher": "T060",
+    "room": "R21",
+    "day": "D4",
+    "period": "P5"
+  },
+  {
+    "class": "C02",
+    "subject": "S11",
+    "teacher": "T060",
+    "room": "R12",
+    "day": "D5",
+    "period": "P6"
+  },
+  {
+    "class": "C02",
+    "subject": "S12",
+    "teacher": "T069",
+    "room": "R18",
+    "day": "D3",
+    "period": "P2",
+    "group": "G1"
+  },
+  {
+    "class": "C02",
+    "subject": "S12",
+    "teacher": "T065",
+    "room": "R_ADD_COMPUTERS_04",
+    "day": "D3",
+    "period": "P2",
+    "group": "G2"
+  },
+  {
+    "class": "C02",
+    "subject": "S12",
+    "teacher": "T046",
+    "room": "R_ADD_COMPUTERS_04",
+    "day": "D4",
+    "period": "P4",
+    "group": "G1"
+  },
+  {
+    "class": "C02",
+    "subject": "S12",
+    "teacher": "T060",
+    "room": "R_ADD_COMPUTERS_03",
+    "day": "D4",
+    "period": "P4",
+    "group": "G2"
+  },
+  {
+    "class": "C03",
+    "subject": "S1",
+    "teacher": "T006",
+    "room": "R13",
+    "day": "D1",
+    "period": "P3"
+  },
+  {
+    "class": "C03",
+    "subject": "S1",
+    "teacher": "T045",
+    "room": "R22",
+    "day": "D1",
+    "period": "P5"
+  },
+  {
+    "class": "C03",
+    "subject": "S1",
+    "teacher": "T016",
+    "room": "R07",
+    "day": "D2",
+    "period": "P1"
+  },
+  {
+    "class": "C03",
+    "subject": "S1",
+    "teacher": "T045",
+    "room": "R10",
+    "day": "D3",
+    "period": "P1"
+  },
+  {
+    "class": "C03",
+    "subject": "S1",
+    "teacher": "T066",
+    "room": "R17",
+    "day": "D5",
+    "period": "P2"
+  },
+  {
+    "class": "C03",
+    "subject": "S2",
+    "teacher": "T072",
+    "room": "R09",
+    "day": "D3",
+    "period": "P3"
+  },
+  {
+    "class": "C03",
+    "subject": "S2",
+    "teacher": "T014",
+    "room": "R23",
+    "day": "D4",
+    "period": "P2"
+  },
+  {
+    "class": "C03",
+    "subject": "S3",
+    "teacher": "T034",
+    "room": "R_ADD_GENERAL_04",
+    "day": "D2",
+    "period": "P4",
+    "group": "G1"
+  },
+  {
+    "class": "C03",
+    "subject": "S3",
+    "teacher": "T048",
+    "room": "R_ADD_GENERAL_01",
+    "day": "D2",
+    "period": "P4",
+    "group": "G2"
+  },
+  {
+    "class": "C03",
+    "subject": "S3",
+    "teacher": "T072",
+    "room": "R02",
+    "day": "D2",
+    "period": "P6",
+    "group": "G1"
+  },
+  {
+    "class": "C03",
+    "subject": "S3",
+    "teacher": "T048",
+    "room": "R01",
+    "day": "D2",
+    "period": "P6",
+    "group": "G2"
+  },
+  {
+    "class": "C03",
+    "subject": "S3",
+    "teacher": "T068",
+    "room": "R10",
+    "day": "D3",
+    "period": "P4",
+    "group": "G1"
+  },
+  {
+    "class": "C03",
+    "subject": "S3",
+    "teacher": "T057",
+    "room": "R_ADD_GENERAL_01",
+    "day": "D3",
+    "period": "P4",
+    "group": "G2"
+  },
+  {
+    "class": "C03",
+    "subject": "S4",
+    "teacher": "T025",
+    "room": "R09",
+    "day": "D1",
+    "period": "P1"
+  },
+  {
+    "class": "C03",
+    "subject": "S4",
+    "teacher": "T005",
+    "room": "R15",
+    "day": "D4",
+    "period": "P4"
+  },
+  {
+    "class": "C03",
+    "subject": "S4",
+    "teacher": "T040",
+    "room": "R20",
+    "day": "D4",
+    "period": "P6"
+  },
+  {
+    "class": "C03",
+    "subject": "S5",
+    "teacher": "T071",
+    "room": "R19",
+    "day": "D4",
+    "period": "P1"
+  },
+  {
+    "class": "C03",
+    "subject": "S5",
+    "teacher": "T047",
+    "room": "R01",
+    "day": "D5",
+    "period": "P1"
+  },
+  {
+    "class": "C03",
+    "subject": "S6",
+    "teacher": "T038",
+    "room": "R10",
+    "day": "D3",
+    "period": "P6"
+  },
+  {
+    "class": "C03",
+    "subject": "S6",
+    "teacher": "T044",
+    "room": "R10",
+    "day": "D5",
+    "period": "P5"
+  },
+  {
+    "class": "C03",
+    "subject": "S7",
+    "teacher": "T026",
+    "room": "R_ADD_GENERAL_01",
+    "day": "D2",
+    "period": "P5"
+  },
+  {
+    "class": "C03",
+    "subject": "S7",
+    "teacher": "T015",
+    "room": "R11",
+    "day": "D3",
+    "period": "P2"
+  },
+  {
+    "class": "C03",
+    "subject": "S8",
+    "teacher": "T026",
+    "room": "R_ADD_GENERAL_02",
+    "day": "D2",
+    "period": "P2"
+  },
+  {
+    "class": "C03",
+    "subject": "S8",
+    "teacher": "T027",
+    "room": "R14",
+    "day": "D4",
+    "period": "P3"
+  },
+  {
+    "class": "C03",
+    "subject": "S9",
+    "teacher": "T039",
+    "room": "R01",
+    "day": "D3",
+    "period": "P5"
+  },
+  {
+    "class": "C03",
+    "subject": "S9",
+    "teacher": "T067",
+    "room": "R_ADD_GENERAL_03",
+    "day": "D4",
+    "period": "P5"
+  },
+  {
+    "class": "C03",
+    "subject": "S10",
+    "teacher": "T054",
+    "room": "R22",
+    "day": "D1",
+    "period": "P2"
+  },
+  {
+    "class": "C03",
+    "subject": "S10",
+    "teacher": "T067",
+    "room": "R_ADD_COMPUTERS_02",
+    "day": "D1",
+    "period": "P6"
+  },
+  {
+    "class": "C03",
+    "subject": "S11",
+    "teacher": "T065",
+    "room": "R12",
+    "day": "D1",
+    "period": "P4"
+  },
+  {
+    "class": "C03",
+    "subject": "S11",
+    "teacher": "T061",
+    "room": "R05",
+    "day": "D5",
+    "period": "P3"
+  },
+  {
+    "class": "C03",
+    "subject": "S11",
+    "teacher": "T012",
+    "room": "R21",
+    "day": "D5",
+    "period": "P6"
+  },
+  {
+    "class": "C03",
+    "subject": "S12",
+    "teacher": "T065",
+    "room": "R24",
+    "day": "D2",
+    "period": "P3",
+    "group": "G1"
+  },
+  {
+    "class": "C03",
+    "subject": "S12",
+    "teacher": "T046",
+    "room": "R18",
+    "day": "D2",
+    "period": "P3",
+    "group": "G2"
+  },
+  {
+    "class": "C03",
+    "subject": "S12",
+    "teacher": "T059",
+    "room": "R_ADD_COMPUTERS_03",
+    "day": "D5",
+    "period": "P4",
+    "group": "G1"
+  },
+  {
+    "class": "C03",
+    "subject": "S12",
+    "teacher": "T006",
+    "room": "R04",
+    "day": "D5",
+    "period": "P4",
+    "group": "G2"
+  },
+  {
+    "class": "C04",
+    "subject": "S1",
+    "teacher": "T059",
+    "room": "R_ADD_COMPUTERS_04",
+    "day": "D2",
+    "period": "P6"
+  },
+  {
+    "class": "C04",
+    "subject": "S1",
+    "teacher": "T063",
+    "room": "R_ADD_COMPUTERS_03",
+    "day": "D3",
+    "period": "P2"
+  },
+  {
+    "class": "C04",
+    "subject": "S1",
+    "teacher": "T006",
+    "room": "R_ADD_GENERAL_04",
+    "day": "D3",
+    "period": "P5"
+  },
+  {
+    "class": "C04",
+    "subject": "S1",
+    "teacher": "T016",
+    "room": "R07",
+    "day": "D4",
+    "period": "P3"
+  },
+  {
+    "class": "C04",
+    "subject": "S1",
+    "teacher": "T059",
+    "room": "R03",
+    "day": "D5",
+    "period": "P5"
+  },
+  {
+    "class": "C04",
+    "subject": "S2",
+    "teacher": "T014",
+    "room": "R10",
+    "day": "D2",
+    "period": "P2"
+  },
+  {
+    "class": "C04",
+    "subject": "S2",
+    "teacher": "T072",
+    "room": "R09",
+    "day": "D5",
+    "period": "P3"
+  },
+  {
+    "class": "C04",
+    "subject": "S3",
+    "teacher": "T057",
+    "room": "R_ADD_GENERAL_01",
+    "day": "D1",
+    "period": "P2",
+    "group": "G1"
+  },
+  {
+    "class": "C04",
+    "subject": "S3",
+    "teacher": "T034",
+    "room": "R12",
+    "day": "D1",
+    "period": "P2",
+    "group": "G2"
+  },
+  {
+    "class": "C04",
+    "subject": "S3",
+    "teacher": "T029",
+    "room": "R05",
+    "day": "D4",
+    "period": "P1",
+    "group": "G1"
+  },
+  {
+    "class": "C04",
+    "subject": "S3",
+    "teacher": "T057",
+    "room": "R12",
+    "day": "D4",
+    "period": "P1",
+    "group": "G2"
+  },
+  {
+    "class": "C04",
+    "subject": "S3",
+    "teacher": "T072",
+    "room": "R_ADD_GENERAL_04",
+    "day": "D5",
+    "period": "P1",
+    "group": "G1"
+  },
+  {
+    "class": "C04",
+    "subject": "S3",
+    "teacher": "T034",
+    "room": "R05",
+    "day": "D5",
+    "period": "P1",
+    "group": "G2"
+  },
+  {
+    "class": "C04",
+    "subject": "S4",
+    "teacher": "T025",
+    "room": "R19",
+    "day": "D1",
+    "period": "P4"
+  },
+  {
+    "class": "C04",
+    "subject": "S4",
+    "teacher": "T052",
+    "room": "R15",
+    "day": "D3",
+    "period": "P3"
+  },
+  {
+    "class": "C04",
+    "subject": "S4",
+    "teacher": "T052",
+    "room": "R16",
+    "day": "D5",
+    "period": "P6"
+  },
+  {
+    "class": "C04",
+    "subject": "S5",
+    "teacher": "T004",
+    "room": "R16",
+    "day": "D2",
+    "period": "P4"
+  },
+  {
+    "class": "C04",
+    "subject": "S5",
+    "teacher": "T036",
+    "room": "R10",
+    "day": "D4",
+    "period": "P6"
+  },
+  {
+    "class": "C04",
+    "subject": "S6",
+    "teacher": "T004",
+    "room": "R16",
+    "day": "D1",
+    "period": "P1"
+  },
+  {
+    "class": "C04",
+    "subject": "S6",
+    "teacher": "T021",
+    "room": "R01",
+    "day": "D1",
+    "period": "P3"
+  },
+  {
+    "class": "C04",
+    "subject": "S7",
+    "teacher": "T021",
+    "room": "R14",
+    "day": "D2",
+    "period": "P3"
+  },
+  {
+    "class": "C04",
+    "subject": "S7",
+    "teacher": "T011",
+    "room": "R13",
+    "day": "D4",
+    "period": "P2"
+  },
+  {
+    "class": "C04",
+    "subject": "S8",
+    "teacher": "T064",
+    "room": "R05",
+    "day": "D2",
+    "period": "P7"
+  },
+  {
+    "class": "C04",
+    "subject": "S8",
+    "teacher": "T026",
+    "room": "R09",
+    "day": "D3",
+    "period": "P1"
+  },
+  {
+    "class": "C04",
+    "subject": "S9",
+    "teacher": "T031",
+    "room": "R18",
+    "day": "D3",
+    "period": "P4"
+  },
+  {
+    "class": "C04",
+    "subject": "S9",
+    "teacher": "T027",
+    "room": "R_ADD_GENERAL_02",
+    "day": "D3",
+    "period": "P6"
+  },
+  {
+    "class": "C04",
+    "subject": "S10",
+    "teacher": "T018",
+    "room": "R11",
+    "day": "D4",
+    "period": "P5"
+  },
+  {
+    "class": "C04",
+    "subject": "S10",
+    "teacher": "T010",
+    "room": "R17",
+    "day": "D5",
+    "period": "P4"
+  },
+  {
+    "class": "C04",
+    "subject": "S11",
+    "teacher": "T009",
+    "room": "R08",
+    "day": "D1",
+    "period": "P5"
+  },
+  {
+    "class": "C04",
+    "subject": "S11",
+    "teacher": "T046",
+    "room": "R12",
+    "day": "D2",
+    "period": "P5"
+  },
+  {
+    "class": "C04",
+    "subject": "S11",
+    "teacher": "T012",
+    "room": "R21",
+    "day": "D5",
+    "period": "P2"
+  },
+  {
+    "class": "C04",
+    "subject": "S12",
+    "teacher": "T053",
+    "room": "R_ADD_COMPUTERS_04",
+    "day": "D1",
+    "period": "P6",
+    "group": "G1"
+  },
+  {
+    "class": "C04",
+    "subject": "S12",
+    "teacher": "T020",
+    "room": "R24",
+    "day": "D1",
+    "period": "P6",
+    "group": "G2"
+  },
+  {
+    "class": "C04",
+    "subject": "S12",
+    "teacher": "T009",
+    "room": "R13",
+    "day": "D4",
+    "period": "P4",
+    "group": "G1"
+  },
+  {
+    "class": "C04",
+    "subject": "S12",
+    "teacher": "T063",
+    "room": "R24",
+    "day": "D4",
+    "period": "P4",
+    "group": "G2"
+  },
+  {
+    "class": "C05",
+    "subject": "S1",
+    "teacher": "T070",
+    "room": "R11",
+    "day": "D1",
+    "period": "P6"
+  },
+  {
+    "class": "C05",
+    "subject": "S1",
+    "teacher": "T020",
+    "room": "R_ADD_GENERAL_03",
+    "day": "D3",
+    "period": "P1"
+  },
+  {
+    "class": "C05",
+    "subject": "S1",
+    "teacher": "T066",
+    "room": "R19",
+    "day": "D3",
+    "period": "P3"
+  },
+  {
+    "class": "C05",
+    "subject": "S1",
+    "teacher": "T059",
+    "room": "R11",
+    "day": "D4",
+    "period": "P2"
+  },
+  {
+    "class": "C05",
+    "subject": "S1",
+    "teacher": "T070",
+    "room": "R11",
+    "day": "D5",
+    "period": "P4"
+  },
+  {
+    "class": "C05",
+    "subject": "S2",
+    "teacher": "T033",
+    "room": "R19",
+    "day": "D2",
+    "period": "P4"
+  },
+  {
+    "class": "C05",
+    "subject": "S2",
+    "teacher": "T034",
+    "room": "R14",
+    "day": "D3",
+    "period": "P2"
+  },
+  {
+    "class": "C05",
+    "subject": "S3",
+    "teacher": "T034",
+    "room": "R07",
+    "day": "D3",
+    "period": "P4",
+    "group": "G1"
+  },
+  {
+    "class": "C05",
+    "subject": "S3",
+    "teacher": "T048",
+    "room": "R09",
+    "day": "D3",
+    "period": "P4",
+    "group": "G2"
+  },
+  {
+    "class": "C05",
+    "subject": "S3",
+    "teacher": "T068",
+    "room": "R16",
+    "day": "D4",
+    "period": "P4",
+    "group": "G1"
+  },
+  {
+    "class": "C05",
+    "subject": "S3",
+    "teacher": "T057",
+    "room": "R_ADD_GENERAL_04",
+    "day": "D4",
+    "period": "P4",
+    "group": "G2"
+  },
+  {
+    "class": "C05",
+    "subject": "S3",
+    "teacher": "T008",
+    "room": "R08",
+    "day": "D5",
+    "period": "P2",
+    "group": "G1"
+  },
+  {
+    "class": "C05",
+    "subject": "S3",
+    "teacher": "T057",
+    "room": "R18",
+    "day": "D5",
+    "period": "P2",
+    "group": "G2"
+  },
+  {
+    "class": "C05",
+    "subject": "S4",
+    "teacher": "T040",
+    "room": "R20",
+    "day": "D1",
+    "period": "P2"
+  },
+  {
+    "class": "C05",
+    "subject": "S4",
+    "teacher": "T005",
+    "room": "R09",
+    "day": "D2",
+    "period": "P6"
+  },
+  {
+    "class": "C05",
+    "subject": "S4",
+    "teacher": "T029",
+    "room": "R20",
+    "day": "D3",
+    "period": "P6"
+  },
+  {
+    "class": "C05",
+    "subject": "S5",
+    "teacher": "T005",
+    "room": "R19",
+    "day": "D2",
+    "period": "P1"
+  },
+  {
+    "class": "C05",
+    "subject": "S5",
+    "teacher": "T004",
+    "room": "R15",
+    "day": "D4",
+    "period": "P1"
+  },
+  {
+    "class": "C05",
+    "subject": "S6",
+    "teacher": "T043",
+    "room": "R06",
+    "day": "D1",
+    "period": "P4"
+  },
+  {
+    "class": "C05",
+    "subject": "S6",
+    "teacher": "T013",
+    "room": "R16",
+    "day": "D4",
+    "period": "P6"
+  },
+  {
+    "class": "C05",
+    "subject": "S7",
+    "teacher": "T055",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D1",
+    "period": "P3"
+  },
+  {
+    "class": "C05",
+    "subject": "S7",
+    "teacher": "T064",
+    "room": "R_ADD_GENERAL_04",
+    "day": "D1",
+    "period": "P5"
+  },
+  {
+    "class": "C05",
+    "subject": "S8",
+    "teacher": "T026",
+    "room": "R_ADD_COMPUTERS_03",
+    "day": "D1",
+    "period": "P1"
+  },
+  {
+    "class": "C05",
+    "subject": "S8",
+    "teacher": "T055",
+    "room": "R03",
+    "day": "D4",
+    "period": "P5"
+  },
+  {
+    "class": "C05",
+    "subject": "S9",
+    "teacher": "T062",
+    "room": "R11",
+    "day": "D2",
+    "period": "P5"
+  },
+  {
+    "class": "C05",
+    "subject": "S9",
+    "teacher": "T003",
+    "room": "R12",
+    "day": "D5",
+    "period": "P3"
+  },
+  {
+    "class": "C05",
+    "subject": "S10",
+    "teacher": "T018",
+    "room": "R13",
+    "day": "D3",
+    "period": "P5"
+  },
+  {
+    "class": "C05",
+    "subject": "S10",
+    "teacher": "T062",
+    "room": "R17",
+    "day": "D5",
+    "period": "P6"
+  },
+  {
+    "class": "C05",
+    "subject": "S11",
+    "teacher": "T049",
+    "room": "R21",
+    "day": "D4",
+    "period": "P3"
+  },
+  {
+    "class": "C05",
+    "subject": "S11",
+    "teacher": "T009",
+    "room": "R12",
+    "day": "D5",
+    "period": "P5"
+  },
+  {
+    "class": "C05",
+    "subject": "S11",
+    "teacher": "T049",
+    "room": "R08",
+    "day": "D5",
+    "period": "P7"
+  },
+  {
+    "class": "C05",
+    "subject": "S12",
+    "teacher": "T046",
+    "room": "R24",
+    "day": "D2",
+    "period": "P2",
+    "group": "G1"
+  },
+  {
+    "class": "C05",
+    "subject": "S12",
+    "teacher": "T069",
+    "room": "R13",
+    "day": "D2",
+    "period": "P2",
+    "group": "G2"
+  },
+  {
+    "class": "C05",
+    "subject": "S12",
+    "teacher": "T009",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D2",
+    "period": "P3",
+    "group": "G1"
+  },
+  {
+    "class": "C05",
+    "subject": "S12",
+    "teacher": "T060",
+    "room": "R_ADD_COMPUTERS_03",
+    "day": "D2",
+    "period": "P3",
+    "group": "G2"
+  },
+  {
+    "class": "C06",
+    "subject": "S1",
+    "teacher": "T053",
+    "room": "R_ADD_GENERAL_01",
+    "day": "D2",
+    "period": "P3"
+  },
+  {
+    "class": "C06",
+    "subject": "S1",
+    "teacher": "T006",
+    "room": "R_ADD_COMPUTERS_03",
+    "day": "D3",
+    "period": "P1"
+  },
+  {
+    "class": "C06",
+    "subject": "S1",
+    "teacher": "T033",
+    "room": "R17",
+    "day": "D3",
+    "period": "P3"
+  },
+  {
+    "class": "C06",
+    "subject": "S1",
+    "teacher": "T051",
+    "room": "R_ADD_GENERAL_03",
+    "day": "D5",
+    "period": "P4"
+  },
+  {
+    "class": "C06",
+    "subject": "S1",
+    "teacher": "T006",
+    "room": "R11",
+    "day": "D5",
+    "period": "P5"
+  },
+  {
+    "class": "C06",
+    "subject": "S2",
+    "teacher": "T014",
+    "room": "R11",
+    "day": "D3",
+    "period": "P5"
+  },
+  {
+    "class": "C06",
+    "subject": "S2",
+    "teacher": "T037",
+    "room": "R10",
+    "day": "D5",
+    "period": "P3"
+  },
+  {
+    "class": "C06",
+    "subject": "S3",
+    "teacher": "T068",
+    "room": "R03",
+    "day": "D1",
+    "period": "P1",
+    "group": "G1"
+  },
+  {
+    "class": "C06",
+    "subject": "S3",
+    "teacher": "T029",
+    "room": "R23",
+    "day": "D1",
+    "period": "P1",
+    "group": "G2"
+  },
+  {
+    "class": "C06",
+    "subject": "S3",
+    "teacher": "T008",
+    "room": "R22",
+    "day": "D1",
+    "period": "P3",
+    "group": "G1"
+  },
+  {
+    "class": "C06",
+    "subject": "S3",
+    "teacher": "T034",
+    "room": "R10",
+    "day": "D1",
+    "period": "P3",
+    "group": "G2"
+  },
+  {
+    "class": "C06",
+    "subject": "S3",
+    "teacher": "T032",
+    "room": "R_ADD_COMPUTERS_04",
+    "day": "D2",
+    "period": "P5",
+    "group": "G1"
+  },
+  {
+    "class": "C06",
+    "subject": "S3",
+    "teacher": "T072",
+    "room": "R17",
+    "day": "D2",
+    "period": "P5",
+    "group": "G2"
+  },
+  {
+    "class": "C06",
+    "subject": "S4",
+    "teacher": "T035",
+    "room": "R15",
+    "day": "D1",
+    "period": "P5"
+  },
+  {
+    "class": "C06",
+    "subject": "S4",
+    "teacher": "T040",
+    "room": "R15",
+    "day": "D4",
+    "period": "P2"
+  },
+  {
+    "class": "C06",
+    "subject": "S4",
+    "teacher": "T005",
+    "room": "R15",
+    "day": "D5",
+    "period": "P1"
+  },
+  {
+    "class": "C06",
+    "subject": "S5",
+    "teacher": "T002",
+    "room": "R19",
+    "day": "D4",
+    "period": "P4"
+  },
+  {
+    "class": "C06",
+    "subject": "S5",
+    "teacher": "T071",
+    "room": "R16",
+    "day": "D4",
+    "period": "P7"
+  },
+  {
+    "class": "C06",
+    "subject": "S6",
+    "teacher": "T004",
+    "room": "R16",
+    "day": "D2",
+    "period": "P1"
+  },
+  {
+    "class": "C06",
+    "subject": "S6",
+    "teacher": "T038",
+    "room": "R20",
+    "day": "D5",
+    "period": "P6"
+  },
+  {
+    "class": "C06",
+    "subject": "S7",
+    "teacher": "T011",
+    "room": "R10",
+    "day": "D3",
+    "period": "P2"
+  },
+  {
+    "class": "C06",
+    "subject": "S7",
+    "teacher": "T064",
+    "room": "R24",
+    "day": "D4",
+    "period": "P6"
+  },
+  {
+    "class": "C06",
+    "subject": "S8",
+    "teacher": "T031",
+    "room": "R09",
+    "day": "D2",
+    "period": "P2"
+  },
+  {
+    "class": "C06",
+    "subject": "S8",
+    "teacher": "T039",
+    "room": "R_ADD_COMPUTERS_02",
+    "day": "D3",
+    "period": "P4"
+  },
+  {
+    "class": "C06",
+    "subject": "S9",
+    "teacher": "T010",
+    "room": "R09",
+    "day": "D2",
+    "period": "P4"
+  },
+  {
+    "class": "C06",
+    "subject": "S9",
+    "teacher": "T010",
+    "room": "R_ADD_GENERAL_02",
+    "day": "D4",
+    "period": "P5"
+  },
+  {
+    "class": "C06",
+    "subject": "S10",
+    "teacher": "T061",
+    "room": "R13",
+    "day": "D2",
+    "period": "P6"
+  },
+  {
+    "class": "C06",
+    "subject": "S10",
+    "teacher": "T050",
+    "room": "R10",
+    "day": "D5",
+    "period": "P2"
+  },
+  {
+    "class": "C06",
+    "subject": "S11",
+    "teacher": "T058",
+    "room": "R05",
+    "day": "D1",
+    "period": "P4"
+  },
+  {
+    "class": "C06",
+    "subject": "S11",
+    "teacher": "T060",
+    "room": "R08",
+    "day": "D1",
+    "period": "P6"
+  },
+  {
+    "class": "C06",
+    "subject": "S11",
+    "teacher": "T061",
+    "room": "R08",
+    "day": "D4",
+    "period": "P3"
+  },
+  {
+    "class": "C06",
+    "subject": "S12",
+    "teacher": "T053",
+    "room": "R04",
+    "day": "D1",
+    "period": "P2",
+    "group": "G1"
+  },
+  {
+    "class": "C06",
+    "subject": "S12",
+    "teacher": "T070",
+    "room": "R13",
+    "day": "D1",
+    "period": "P2",
+    "group": "G2"
+  },
+  {
+    "class": "C06",
+    "subject": "S12",
+    "teacher": "T049",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D3",
+    "period": "P6",
+    "group": "G1"
+  },
+  {
+    "class": "C06",
+    "subject": "S12",
+    "teacher": "T063",
+    "room": "R_ADD_COMPUTERS_02",
+    "day": "D3",
+    "period": "P6",
+    "group": "G2"
+  },
+  {
+    "class": "C07",
+    "subject": "S1",
+    "teacher": "T063",
+    "room": "R24",
+    "day": "D1",
+    "period": "P2"
+  },
+  {
+    "class": "C07",
+    "subject": "S1",
+    "teacher": "T006",
+    "room": "R12",
+    "day": "D2",
+    "period": "P2"
+  },
+  {
+    "class": "C07",
+    "subject": "S1",
+    "teacher": "T070",
+    "room": "R06",
+    "day": "D2",
+    "period": "P3"
+  },
+  {
+    "class": "C07",
+    "subject": "S1",
+    "teacher": "T051",
+    "room": "R_ADD_GENERAL_04",
+    "day": "D3",
+    "period": "P3"
+  },
+  {
+    "class": "C07",
+    "subject": "S1",
+    "teacher": "T051",
+    "room": "R_ADD_GENERAL_01",
+    "day": "D4",
+    "period": "P4"
+  },
+  {
+    "class": "C07",
+    "subject": "S2",
+    "teacher": "T034",
+    "room": "R01",
+    "day": "D2",
+    "period": "P1"
+  },
+  {
+    "class": "C07",
+    "subject": "S2",
+    "teacher": "T032",
+    "room": "R12",
+    "day": "D3",
+    "period": "P2"
+  },
+  {
+    "class": "C07",
+    "subject": "S3",
+    "teacher": "T048",
+    "room": "R14",
+    "day": "D1",
+    "period": "P6",
+    "group": "G1"
+  },
+  {
+    "class": "C07",
+    "subject": "S3",
+    "teacher": "T052",
+    "room": "R07",
+    "day": "D1",
+    "period": "P6",
+    "group": "G2"
+  },
+  {
+    "class": "C07",
+    "subject": "S3",
+    "teacher": "T048",
+    "room": "R21",
+    "day": "D4",
+    "period": "P1",
+    "group": "G1"
+  },
+  {
+    "class": "C07",
+    "subject": "S3",
+    "teacher": "T008",
+    "room": "R07",
+    "day": "D4",
+    "period": "P1",
+    "group": "G2"
+  },
+  {
+    "class": "C07",
+    "subject": "S3",
+    "teacher": "T057",
+    "room": "R_ADD_COMPUTERS_02",
+    "day": "D4",
+    "period": "P2",
+    "group": "G1"
+  },
+  {
+    "class": "C07",
+    "subject": "S3",
+    "teacher": "T029",
+    "room": "R07",
+    "day": "D4",
+    "period": "P2",
+    "group": "G2"
+  },
+  {
+    "class": "C07",
+    "subject": "S4",
+    "teacher": "T022",
+    "room": "R15",
+    "day": "D1",
+    "period": "P3"
+  },
+  {
+    "class": "C07",
+    "subject": "S4",
+    "teacher": "T005",
+    "room": "R06",
+    "day": "D2",
+    "period": "P5"
+  },
+  {
+    "class": "C07",
+    "subject": "S4",
+    "teacher": "T040",
+    "room": "R06",
+    "day": "D2",
+    "period": "P6"
+  },
+  {
+    "class": "C07",
+    "subject": "S5",
+    "teacher": "T004",
+    "room": "R16",
+    "day": "D3",
+    "period": "P5"
+  },
+  {
+    "class": "C07",
+    "subject": "S5",
+    "teacher": "T025",
+    "room": "R20",
+    "day": "D5",
+    "period": "P5"
+  },
+  {
+    "class": "C07",
+    "subject": "S6",
+    "teacher": "T038",
+    "room": "R10",
+    "day": "D1",
+    "period": "P4"
+  },
+  {
+    "class": "C07",
+    "subject": "S6",
+    "teacher": "T038",
+    "room": "R06",
+    "day": "D4",
+    "period": "P6"
+  },
+  {
+    "class": "C07",
+    "subject": "S7",
+    "teacher": "T043",
+    "room": "R01",
+    "day": "D5",
+    "period": "P2"
+  },
+  {
+    "class": "C07",
+    "subject": "S7",
+    "teacher": "T055",
+    "room": "R02",
+    "day": "D5",
+    "period": "P7"
+  },
+  {
+    "class": "C07",
+    "subject": "S8",
+    "teacher": "T007",
+    "room": "R06",
+    "day": "D4",
+    "period": "P3"
+  },
+  {
+    "class": "C07",
+    "subject": "S8",
+    "teacher": "T007",
+    "room": "R_ADD_COMPUTERS_02",
+    "day": "D5",
+    "period": "P6"
+  },
+  {
+    "class": "C07",
+    "subject": "S9",
+    "teacher": "T003",
+    "room": "R05",
+    "day": "D2",
+    "period": "P4"
+  },
+  {
+    "class": "C07",
+    "subject": "S9",
+    "teacher": "T007",
+    "room": "R03",
+    "day": "D3",
+    "period": "P4"
+  },
+  {
+    "class": "C07",
+    "subject": "S10",
+    "teacher": "T062",
+    "room": "R14",
+    "day": "D1",
+    "period": "P5"
+  },
+  {
+    "class": "C07",
+    "subject": "S10",
+    "teacher": "T001",
+    "room": "R03",
+    "day": "D3",
+    "period": "P6"
+  },
+  {
+    "class": "C07",
+    "subject": "S11",
+    "teacher": "T054",
+    "room": "R12",
+    "day": "D1",
+    "period": "P7"
+  },
+  {
+    "class": "C07",
+    "subject": "S11",
+    "teacher": "T046",
+    "room": "R12",
+    "day": "D4",
+    "period": "P5"
+  },
+  {
+    "class": "C07",
+    "subject": "S11",
+    "teacher": "T042",
+    "room": "R05",
+    "day": "D5",
+    "period": "P4"
+  },
+  {
+    "class": "C07",
+    "subject": "S12",
+    "teacher": "T009",
+    "room": "R18",
+    "day": "D3",
+    "period": "P7",
+    "group": "G1"
+  },
+  {
+    "class": "C07",
+    "subject": "S12",
+    "teacher": "T053",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D3",
+    "period": "P7",
+    "group": "G2"
+  },
+  {
+    "class": "C07",
+    "subject": "S12",
+    "teacher": "T060",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D5",
+    "period": "P3",
+    "group": "G1"
+  },
+  {
+    "class": "C07",
+    "subject": "S12",
+    "teacher": "T006",
+    "room": "R24",
+    "day": "D5",
+    "period": "P3",
+    "group": "G2"
+  },
+  {
+    "class": "C08",
+    "subject": "S1",
+    "teacher": "T066",
+    "room": "R04",
+    "day": "D2",
+    "period": "P2"
+  },
+  {
+    "class": "C08",
+    "subject": "S1",
+    "teacher": "T020",
+    "room": "R09",
+    "day": "D2",
+    "period": "P3"
+  },
+  {
+    "class": "C08",
+    "subject": "S1",
+    "teacher": "T016",
+    "room": "R03",
+    "day": "D3",
+    "period": "P5"
+  },
+  {
+    "class": "C08",
+    "subject": "S1",
+    "teacher": "T053",
+    "room": "R14",
+    "day": "D4",
+    "period": "P5"
+  },
+  {
+    "class": "C08",
+    "subject": "S1",
+    "teacher": "T070",
+    "room": "R18",
+    "day": "D5",
+    "period": "P6"
+  },
+  {
+    "class": "C08",
+    "subject": "S2",
+    "teacher": "T016",
+    "room": "R02",
+    "day": "D3",
+    "period": "P2"
+  },
+  {
+    "class": "C08",
+    "subject": "S2",
+    "teacher": "T037",
+    "room": "R05",
+    "day": "D4",
+    "period": "P3"
+  },
+  {
+    "class": "C08",
+    "subject": "S3",
+    "teacher": "T068",
+    "room": "R04",
+    "day": "D1",
+    "period": "P5",
+    "group": "G1"
+  },
+  {
+    "class": "C08",
+    "subject": "S3",
+    "teacher": "T057",
+    "room": "R23",
+    "day": "D1",
+    "period": "P5",
+    "group": "G2"
+  },
+  {
+    "class": "C08",
+    "subject": "S3",
+    "teacher": "T072",
+    "room": "R11",
+    "day": "D2",
+    "period": "P1",
+    "group": "G1"
+  },
+  {
+    "class": "C08",
+    "subject": "S3",
+    "teacher": "T032",
+    "room": "R06",
+    "day": "D2",
+    "period": "P1",
+    "group": "G2"
+  },
+  {
+    "class": "C08",
+    "subject": "S3",
+    "teacher": "T034",
+    "room": "R05",
+    "day": "D3",
+    "period": "P7",
+    "group": "G1"
+  },
+  {
+    "class": "C08",
+    "subject": "S3",
+    "teacher": "T032",
+    "room": "R22",
+    "day": "D3",
+    "period": "P7",
+    "group": "G2"
+  },
+  {
+    "class": "C08",
+    "subject": "S4",
+    "teacher": "T005",
+    "room": "R06",
+    "day": "D1",
+    "period": "P7"
+  },
+  {
+    "class": "C08",
+    "subject": "S4",
+    "teacher": "T035",
+    "room": "R15",
+    "day": "D2",
+    "period": "P6"
+  },
+  {
+    "class": "C08",
+    "subject": "S4",
+    "teacher": "T048",
+    "room": "R06",
+    "day": "D5",
+    "period": "P4"
+  },
+  {
+    "class": "C08",
+    "subject": "S5",
+    "teacher": "T002",
+    "room": "R09",
+    "day": "D4",
+    "period": "P1"
+  },
+  {
+    "class": "C08",
+    "subject": "S5",
+    "teacher": "T047",
+    "room": "R09",
+    "day": "D5",
+    "period": "P2"
+  },
+  {
+    "class": "C08",
+    "subject": "S6",
+    "teacher": "T021",
+    "room": "R06",
+    "day": "D1",
+    "period": "P2"
+  },
+  {
+    "class": "C08",
+    "subject": "S6",
+    "teacher": "T021",
+    "room": "R10",
+    "day": "D4",
+    "period": "P2"
+  },
+  {
+    "class": "C08",
+    "subject": "S7",
+    "teacher": "T011",
+    "room": "R18",
+    "day": "D3",
+    "period": "P6"
+  },
+  {
+    "class": "C08",
+    "subject": "S7",
+    "teacher": "T026",
+    "room": "R23",
+    "day": "D5",
+    "period": "P3"
+  },
+  {
+    "class": "C08",
+    "subject": "S8",
+    "teacher": "T015",
+    "room": "R_ADD_COMPUTERS_03",
+    "day": "D1",
+    "period": "P4"
+  },
+  {
+    "class": "C08",
+    "subject": "S8",
+    "teacher": "T003",
+    "room": "R02",
+    "day": "D3",
+    "period": "P4"
+  },
+  {
+    "class": "C08",
+    "subject": "S9",
+    "teacher": "T003",
+    "room": "R03",
+    "day": "D1",
+    "period": "P6"
+  },
+  {
+    "class": "C08",
+    "subject": "S9",
+    "teacher": "T010",
+    "room": "R_ADD_COMPUTERS_02",
+    "day": "D4",
+    "period": "P4"
+  },
+  {
+    "class": "C08",
+    "subject": "S10",
+    "teacher": "T012",
+    "room": "R13",
+    "day": "D4",
+    "period": "P6"
+  },
+  {
+    "class": "C08",
+    "subject": "S10",
+    "teacher": "T050",
+    "room": "R18",
+    "day": "D5",
+    "period": "P5"
+  },
+  {
+    "class": "C08",
+    "subject": "S11",
+    "teacher": "T046",
+    "room": "R21",
+    "day": "D1",
+    "period": "P3"
+  },
+  {
+    "class": "C08",
+    "subject": "S11",
+    "teacher": "T058",
+    "room": "R08",
+    "day": "D2",
+    "period": "P4"
+  },
+  {
+    "class": "C08",
+    "subject": "S11",
+    "teacher": "T009",
+    "room": "R12",
+    "day": "D5",
+    "period": "P7"
+  },
+  {
+    "class": "C08",
+    "subject": "S12",
+    "teacher": "T006",
+    "room": "R13",
+    "day": "D2",
+    "period": "P5",
+    "group": "G1"
+  },
+  {
+    "class": "C08",
+    "subject": "S12",
+    "teacher": "T069",
+    "room": "R24",
+    "day": "D2",
+    "period": "P5",
+    "group": "G2"
+  },
+  {
+    "class": "C08",
+    "subject": "S12",
+    "teacher": "T069",
+    "room": "R13",
+    "day": "D3",
+    "period": "P3",
+    "group": "G1"
+  },
+  {
+    "class": "C08",
+    "subject": "S12",
+    "teacher": "T060",
+    "room": "R24",
+    "day": "D3",
+    "period": "P3",
+    "group": "G2"
+  },
+  {
+    "class": "C09",
+    "subject": "S1",
+    "teacher": "T016",
+    "room": "R02",
+    "day": "D1",
+    "period": "P4"
+  },
+  {
+    "class": "C09",
+    "subject": "S1",
+    "teacher": "T059",
+    "room": "R02",
+    "day": "D2",
+    "period": "P4"
+  },
+  {
+    "class": "C09",
+    "subject": "S1",
+    "teacher": "T020",
+    "room": "R07",
+    "day": "D2",
+    "period": "P5"
+  },
+  {
+    "class": "C09",
+    "subject": "S1",
+    "teacher": "T045",
+    "room": "R_ADD_COMPUTERS_04",
+    "day": "D3",
+    "period": "P3"
+  },
+  {
+    "class": "C09",
+    "subject": "S1",
+    "teacher": "T020",
+    "room": "R_ADD_COMPUTERS_04",
+    "day": "D3",
+    "period": "P4"
+  },
+  {
+    "class": "C09",
+    "subject": "S2",
+    "teacher": "T037",
+    "room": "R22",
+    "day": "D2",
+    "period": "P3"
+  },
+  {
+    "class": "C09",
+    "subject": "S2",
+    "teacher": "T045",
+    "room": "R_ADD_GENERAL_03",
+    "day": "D4",
+    "period": "P3"
+  },
+  {
+    "class": "C09",
+    "subject": "S3",
+    "teacher": "T028",
+    "room": "R_ADD_GENERAL_01",
+    "day": "D2",
+    "period": "P6",
+    "group": "G1"
+  },
+  {
+    "class": "C09",
+    "subject": "S3",
+    "teacher": "T032",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D2",
+    "period": "P6",
+    "group": "G2"
+  },
+  {
+    "class": "C09",
+    "subject": "S3",
+    "teacher": "T028",
+    "room": "R16",
+    "day": "D3",
+    "period": "P1",
+    "group": "G1"
+  },
+  {
+    "class": "C09",
+    "subject": "S3",
+    "teacher": "T029",
+    "room": "R_ADD_GENERAL_01",
+    "day": "D3",
+    "period": "P1",
+    "group": "G2"
+  },
+  {
+    "class": "C09",
+    "subject": "S3",
+    "teacher": "T032",
+    "room": "R17",
+    "day": "D5",
+    "period": "P3",
+    "group": "G1"
+  },
+  {
+    "class": "C09",
+    "subject": "S3",
+    "teacher": "T034",
+    "room": "R15",
+    "day": "D5",
+    "period": "P3",
+    "group": "G2"
+  },
+  {
+    "class": "C09",
+    "subject": "S4",
+    "teacher": "T005",
+    "room": "R09",
+    "day": "D1",
+    "period": "P3"
+  },
+  {
+    "class": "C09",
+    "subject": "S4",
+    "teacher": "T022",
+    "room": "R09",
+    "day": "D4",
+    "period": "P6"
+  },
+  {
+    "class": "C09",
+    "subject": "S4",
+    "teacher": "T028",
+    "room": "R06",
+    "day": "D5",
+    "period": "P6"
+  },
+  {
+    "class": "C09",
+    "subject": "S5",
+    "teacher": "T040",
+    "room": "R06",
+    "day": "D1",
+    "period": "P6"
+  },
+  {
+    "class": "C09",
+    "subject": "S5",
+    "teacher": "T044",
+    "room": "R01",
+    "day": "D3",
+    "period": "P6"
+  },
+  {
+    "class": "C09",
+    "subject": "S6",
+    "teacher": "T023",
+    "room": "R09",
+    "day": "D2",
+    "period": "P1"
+  },
+  {
+    "class": "C09",
+    "subject": "S6",
+    "teacher": "T047",
+    "room": "R10",
+    "day": "D4",
+    "period": "P1"
+  },
+  {
+    "class": "C09",
+    "subject": "S7",
+    "teacher": "T019",
+    "room": "R22",
+    "day": "D3",
+    "period": "P2"
+  },
+  {
+    "class": "C09",
+    "subject": "S7",
+    "teacher": "T017",
+    "room": "R_ADD_GENERAL_02",
+    "day": "D4",
+    "period": "P2"
+  },
+  {
+    "class": "C09",
+    "subject": "S8",
+    "teacher": "T064",
+    "room": "R18",
+    "day": "D1",
+    "period": "P2"
+  },
+  {
+    "class": "C09",
+    "subject": "S8",
+    "teacher": "T026",
+    "room": "R_ADD_GENERAL_01",
+    "day": "D4",
+    "period": "P5"
+  },
+  {
+    "class": "C09",
+    "subject": "S9",
+    "teacher": "T050",
+    "room": "R04",
+    "day": "D4",
+    "period": "P4"
+  },
+  {
+    "class": "C09",
+    "subject": "S9",
+    "teacher": "T010",
+    "room": "R14",
+    "day": "D5",
+    "period": "P2"
+  },
+  {
+    "class": "C09",
+    "subject": "S10",
+    "teacher": "T001",
+    "room": "R_ADD_GENERAL_03",
+    "day": "D1",
+    "period": "P5"
+  },
+  {
+    "class": "C09",
+    "subject": "S10",
+    "teacher": "T018",
+    "room": "R03",
+    "day": "D2",
+    "period": "P2"
+  },
+  {
+    "class": "C09",
+    "subject": "S11",
+    "teacher": "T060",
+    "room": "R21",
+    "day": "D3",
+    "period": "P5"
+  },
+  {
+    "class": "C09",
+    "subject": "S11",
+    "teacher": "T054",
+    "room": "R21",
+    "day": "D5",
+    "period": "P1"
+  },
+  {
+    "class": "C09",
+    "subject": "S11",
+    "teacher": "T060",
+    "room": "R05",
+    "day": "D5",
+    "period": "P5"
+  },
+  {
+    "class": "C09",
+    "subject": "S12",
+    "teacher": "T060",
+    "room": "R24",
+    "day": "D1",
+    "period": "P1",
+    "group": "G1"
+  },
+  {
+    "class": "C09",
+    "subject": "S12",
+    "teacher": "T069",
+    "room": "R13",
+    "day": "D1",
+    "period": "P1",
+    "group": "G2"
+  },
+  {
+    "class": "C09",
+    "subject": "S12",
+    "teacher": "T060",
+    "room": "R13",
+    "day": "D5",
+    "period": "P4",
+    "group": "G1"
+  },
+  {
+    "class": "C09",
+    "subject": "S12",
+    "teacher": "T009",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D5",
+    "period": "P4",
+    "group": "G2"
+  },
+  {
+    "class": "C10",
+    "subject": "S1",
+    "teacher": "T016",
+    "room": "R03",
+    "day": "D1",
+    "period": "P3"
+  },
+  {
+    "class": "C10",
+    "subject": "S1",
+    "teacher": "T020",
+    "room": "R14",
+    "day": "D2",
+    "period": "P1"
+  },
+  {
+    "class": "C10",
+    "subject": "S1",
+    "teacher": "T033",
+    "room": "R14",
+    "day": "D3",
+    "period": "P6"
+  },
+  {
+    "class": "C10",
+    "subject": "S1",
+    "teacher": "T053",
+    "room": "R_ADD_GENERAL_04",
+    "day": "D4",
+    "period": "P2"
+  },
+  {
+    "class": "C10",
+    "subject": "S1",
+    "teacher": "T066",
+    "room": "R14",
+    "day": "D5",
+    "period": "P6"
+  },
+  {
+    "class": "C10",
+    "subject": "S2",
+    "teacher": "T057",
+    "room": "R11",
+    "day": "D2",
+    "period": "P2"
+  },
+  {
+    "class": "C10",
+    "subject": "S2",
+    "teacher": "T016",
+    "room": "R22",
+    "day": "D2",
+    "period": "P6"
+  },
+  {
+    "class": "C10",
+    "subject": "S3",
+    "teacher": "T037",
+    "room": "R07",
+    "day": "D1",
+    "period": "P2",
+    "group": "G1"
+  },
+  {
+    "class": "C10",
+    "subject": "S3",
+    "teacher": "T029",
+    "room": "R_ADD_GENERAL_03",
+    "day": "D1",
+    "period": "P2",
+    "group": "G2"
+  },
+  {
+    "class": "C10",
+    "subject": "S3",
+    "teacher": "T008",
+    "room": "R02",
+    "day": "D1",
+    "period": "P5",
+    "group": "G1"
+  },
+  {
+    "class": "C10",
+    "subject": "S3",
+    "teacher": "T014",
+    "room": "R03",
+    "day": "D1",
+    "period": "P5",
+    "group": "G2"
+  },
+  {
+    "class": "C10",
+    "subject": "S3",
+    "teacher": "T028",
+    "room": "R_ADD_GENERAL_02",
+    "day": "D2",
+    "period": "P3",
+    "group": "G1"
+  },
+  {
+    "class": "C10",
+    "subject": "S3",
+    "teacher": "T048",
+    "room": "R10",
+    "day": "D2",
+    "period": "P3",
+    "group": "G2"
+  },
+  {
+    "class": "C10",
+    "subject": "S4",
+    "teacher": "T035",
+    "room": "R10",
+    "day": "D4",
+    "period": "P4"
+  },
+  {
+    "class": "C10",
+    "subject": "S4",
+    "teacher": "T040",
+    "room": "R10",
+    "day": "D5",
+    "period": "P1"
+  },
+  {
+    "class": "C10",
+    "subject": "S4",
+    "teacher": "T005",
+    "room": "R19",
+    "day": "D5",
+    "period": "P4"
+  },
+  {
+    "class": "C10",
+    "subject": "S5",
+    "teacher": "T071",
+    "room": "R09",
+    "day": "D3",
+    "period": "P2"
+  },
+  {
+    "class": "C10",
+    "subject": "S5",
+    "teacher": "T071",
+    "room": "R19",
+    "day": "D4",
+    "period": "P5"
+  },
+  {
+    "class": "C10",
+    "subject": "S6",
+    "teacher": "T036",
+    "room": "R20",
+    "day": "D4",
+    "period": "P7"
+  },
+  {
+    "class": "C10",
+    "subject": "S6",
+    "teacher": "T044",
+    "room": "R19",
+    "day": "D5",
+    "period": "P2"
+  },
+  {
+    "class": "C10",
+    "subject": "S7",
+    "teacher": "T011",
+    "room": "R04",
+    "day": "D4",
+    "period": "P3"
+  },
+  {
+    "class": "C10",
+    "subject": "S7",
+    "teacher": "T064",
+    "room": "R_ADD_COMPUTERS_04",
+    "day": "D5",
+    "period": "P3"
+  },
+  {
+    "class": "C10",
+    "subject": "S8",
+    "teacher": "T003",
+    "room": "R04",
+    "day": "D2",
+    "period": "P5"
+  },
+  {
+    "class": "C10",
+    "subject": "S8",
+    "teacher": "T055",
+    "room": "R10",
+    "day": "D3",
+    "period": "P5"
+  },
+  {
+    "class": "C10",
+    "subject": "S9",
+    "teacher": "T056",
+    "room": "R_ADD_GENERAL_04",
+    "day": "D3",
+    "period": "P1"
+  },
+  {
+    "class": "C10",
+    "subject": "S9",
+    "teacher": "T003",
+    "room": "R11",
+    "day": "D3",
+    "period": "P3"
+  },
+  {
+    "class": "C10",
+    "subject": "S10",
+    "teacher": "T050",
+    "room": "R_ADD_GENERAL_04",
+    "day": "D1",
+    "period": "P4"
+  },
+  {
+    "class": "C10",
+    "subject": "S10",
+    "teacher": "T010",
+    "room": "R_ADD_COMPUTERS_03",
+    "day": "D5",
+    "period": "P5"
+  },
+  {
+    "class": "C10",
+    "subject": "S11",
+    "teacher": "T012",
+    "room": "R12",
+    "day": "D1",
+    "period": "P1"
+  },
+  {
+    "class": "C10",
+    "subject": "S11",
+    "teacher": "T012",
+    "room": "R12",
+    "day": "D1",
+    "period": "P6"
+  },
+  {
+    "class": "C10",
+    "subject": "S11",
+    "teacher": "T046",
+    "room": "R08",
+    "day": "D4",
+    "period": "P6"
+  },
+  {
+    "class": "C10",
+    "subject": "S12",
+    "teacher": "T060",
+    "room": "R_ADD_COMPUTERS_04",
+    "day": "D2",
+    "period": "P4",
+    "group": "G1"
+  },
+  {
+    "class": "C10",
+    "subject": "S12",
+    "teacher": "T053",
+    "room": "R_ADD_COMPUTERS_02",
+    "day": "D2",
+    "period": "P4",
+    "group": "G2"
+  },
+  {
+    "class": "C10",
+    "subject": "S12",
+    "teacher": "T009",
+    "room": "R13",
+    "day": "D3",
+    "period": "P4",
+    "group": "G1"
+  },
+  {
+    "class": "C10",
+    "subject": "S12",
+    "teacher": "T053",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D3",
+    "period": "P4",
+    "group": "G2"
+  },
+  {
+    "class": "C11",
+    "subject": "S1",
+    "teacher": "T024",
+    "room": "R19",
+    "day": "D1",
+    "period": "P1"
+  },
+  {
+    "class": "C11",
+    "subject": "S1",
+    "teacher": "T006",
+    "room": "R03",
+    "day": "D3",
+    "period": "P2"
+  },
+  {
+    "class": "C11",
+    "subject": "S1",
+    "teacher": "T070",
+    "room": "R07",
+    "day": "D3",
+    "period": "P5"
+  },
+  {
+    "class": "C11",
+    "subject": "S1",
+    "teacher": "T024",
+    "room": "R02",
+    "day": "D5",
+    "period": "P5"
+  },
+  {
+    "class": "C11",
+    "subject": "S1",
+    "teacher": "T024",
+    "room": "R_ADD_GENERAL_03",
+    "day": "D5",
+    "period": "P6"
+  },
+  {
+    "class": "C11",
+    "subject": "S2",
+    "teacher": "T057",
+    "room": "R08",
+    "day": "D3",
+    "period": "P3"
+  },
+  {
+    "class": "C11",
+    "subject": "S2",
+    "teacher": "T024",
+    "room": "R12",
+    "day": "D4",
+    "period": "P3"
+  },
+  {
+    "class": "C11",
+    "subject": "S3",
+    "teacher": "T068",
+    "room": "R_ADD_GENERAL_04",
+    "day": "D1",
+    "period": "P2",
+    "group": "G1"
+  },
+  {
+    "class": "C11",
+    "subject": "S3",
+    "teacher": "T008",
+    "room": "R21",
+    "day": "D1",
+    "period": "P2",
+    "group": "G2"
+  },
+  {
+    "class": "C11",
+    "subject": "S3",
+    "teacher": "T068",
+    "room": "R16",
+    "day": "D2",
+    "period": "P2",
+    "group": "G1"
+  },
+  {
+    "class": "C11",
+    "subject": "S3",
+    "teacher": "T052",
+    "room": "R05",
+    "day": "D2",
+    "period": "P2",
+    "group": "G2"
+  },
+  {
+    "class": "C11",
+    "subject": "S3",
+    "teacher": "T048",
+    "room": "R17",
+    "day": "D3",
+    "period": "P1",
+    "group": "G1"
+  },
+  {
+    "class": "C11",
+    "subject": "S3",
+    "teacher": "T014",
+    "room": "R11",
+    "day": "D3",
+    "period": "P1",
+    "group": "G2"
+  },
+  {
+    "class": "C11",
+    "subject": "S4",
+    "teacher": "T071",
+    "room": "R09",
+    "day": "D2",
+    "period": "P5"
+  },
+  {
+    "class": "C11",
+    "subject": "S4",
+    "teacher": "T040",
+    "room": "R20",
+    "day": "D4",
+    "period": "P1"
+  },
+  {
+    "class": "C11",
+    "subject": "S4",
+    "teacher": "T005",
+    "room": "R06",
+    "day": "D5",
+    "period": "P3"
+  },
+  {
+    "class": "C11",
+    "subject": "S5",
+    "teacher": "T071",
+    "room": "R16",
+    "day": "D1",
+    "period": "P4"
+  },
+  {
+    "class": "C11",
+    "subject": "S5",
+    "teacher": "T025",
+    "room": "R15",
+    "day": "D2",
+    "period": "P3"
+  },
+  {
+    "class": "C11",
+    "subject": "S6",
+    "teacher": "T021",
+    "room": "R01",
+    "day": "D1",
+    "period": "P6"
+  },
+  {
+    "class": "C11",
+    "subject": "S6",
+    "teacher": "T019",
+    "room": "R20",
+    "day": "D4",
+    "period": "P5"
+  },
+  {
+    "class": "C11",
+    "subject": "S7",
+    "teacher": "T011",
+    "room": "R08",
+    "day": "D2",
+    "period": "P1"
+  },
+  {
+    "class": "C11",
+    "subject": "S7",
+    "teacher": "T026",
+    "room": "R_ADD_GENERAL_03",
+    "day": "D2",
+    "period": "P4"
+  },
+  {
+    "class": "C11",
+    "subject": "S8",
+    "teacher": "T007",
+    "room": "R_ADD_GENERAL_04",
+    "day": "D4",
+    "period": "P6"
+  },
+  {
+    "class": "C11",
+    "subject": "S8",
+    "teacher": "T039",
+    "room": "R22",
+    "day": "D5",
+    "period": "P2"
+  },
+  {
+    "class": "C11",
+    "subject": "S9",
+    "teacher": "T018",
+    "room": "R_ADD_GENERAL_01",
+    "day": "D4",
+    "period": "P2"
+  },
+  {
+    "class": "C11",
+    "subject": "S9",
+    "teacher": "T062",
+    "room": "R14",
+    "day": "D4",
+    "period": "P4"
+  },
+  {
+    "class": "C11",
+    "subject": "S10",
+    "teacher": "T067",
+    "room": "R_ADD_COMPUTERS_02",
+    "day": "D1",
+    "period": "P5"
+  },
+  {
+    "class": "C11",
+    "subject": "S10",
+    "teacher": "T061",
+    "room": "R16",
+    "day": "D3",
+    "period": "P4"
+  },
+  {
+    "class": "C11",
+    "subject": "S11",
+    "teacher": "T060",
+    "room": "R08",
+    "day": "D1",
+    "period": "P3"
+  },
+  {
+    "class": "C11",
+    "subject": "S11",
+    "teacher": "T012",
+    "room": "R12",
+    "day": "D2",
+    "period": "P6"
+  },
+  {
+    "class": "C11",
+    "subject": "S11",
+    "teacher": "T058",
+    "room": "R12",
+    "day": "D5",
+    "period": "P4"
+  },
+  {
+    "class": "C11",
+    "subject": "S12",
+    "teacher": "T070",
+    "room": "R24",
+    "day": "D3",
+    "period": "P6",
+    "group": "G1"
+  },
+  {
+    "class": "C11",
+    "subject": "S12",
+    "teacher": "T046",
+    "room": "R_ADD_COMPUTERS_04",
+    "day": "D3",
+    "period": "P6",
+    "group": "G2"
+  },
+  {
+    "class": "C11",
+    "subject": "S12",
+    "teacher": "T020",
+    "room": "R_ADD_COMPUTERS_02",
+    "day": "D5",
+    "period": "P1",
+    "group": "G1"
+  },
+  {
+    "class": "C11",
+    "subject": "S12",
+    "teacher": "T006",
+    "room": "R18",
+    "day": "D5",
+    "period": "P1",
+    "group": "G2"
+  },
+  {
+    "class": "C12",
+    "subject": "S1",
+    "teacher": "T053",
+    "room": "R_ADD_GENERAL_02",
+    "day": "D2",
+    "period": "P5"
+  },
+  {
+    "class": "C12",
+    "subject": "S1",
+    "teacher": "T063",
+    "room": "R02",
+    "day": "D2",
+    "period": "P7"
+  },
+  {
+    "class": "C12",
+    "subject": "S1",
+    "teacher": "T066",
+    "room": "R05",
+    "day": "D3",
+    "period": "P2"
+  },
+  {
+    "class": "C12",
+    "subject": "S1",
+    "teacher": "T063",
+    "room": "R12",
+    "day": "D3",
+    "period": "P3"
+  },
+  {
+    "class": "C12",
+    "subject": "S1",
+    "teacher": "T066",
+    "room": "R02",
+    "day": "D4",
+    "period": "P5"
+  },
+  {
+    "class": "C12",
+    "subject": "S2",
+    "teacher": "T037",
+    "room": "R_ADD_COMPUTERS_04",
+    "day": "D2",
+    "period": "P2"
+  },
+  {
+    "class": "C12",
+    "subject": "S2",
+    "teacher": "T034",
+    "room": "R24",
+    "day": "D4",
+    "period": "P1"
+  },
+  {
+    "class": "C12",
+    "subject": "S3",
+    "teacher": "T029",
+    "room": "R17",
+    "day": "D1",
+    "period": "P3",
+    "group": "G1"
+  },
+  {
+    "class": "C12",
+    "subject": "S3",
+    "teacher": "T037",
+    "room": "R_ADD_COMPUTERS_02",
+    "day": "D1",
+    "period": "P3",
+    "group": "G2"
+  },
+  {
+    "class": "C12",
+    "subject": "S3",
+    "teacher": "T029",
+    "room": "R17",
+    "day": "D2",
+    "period": "P4",
+    "group": "G1"
+  },
+  {
+    "class": "C12",
+    "subject": "S3",
+    "teacher": "T068",
+    "room": "R23",
+    "day": "D2",
+    "period": "P4",
+    "group": "G2"
+  },
+  {
+    "class": "C12",
+    "subject": "S3",
+    "teacher": "T072",
+    "room": "R_ADD_GENERAL_01",
+    "day": "D4",
+    "period": "P3",
+    "group": "G1"
+  },
+  {
+    "class": "C12",
+    "subject": "S3",
+    "teacher": "T052",
+    "room": "R_ADD_COMPUTERS_03",
+    "day": "D4",
+    "period": "P3",
+    "group": "G2"
+  },
+  {
+    "class": "C12",
+    "subject": "S4",
+    "teacher": "T028",
+    "room": "R19",
+    "day": "D1",
+    "period": "P6"
+  },
+  {
+    "class": "C12",
+    "subject": "S4",
+    "teacher": "T040",
+    "room": "R10",
+    "day": "D5",
+    "period": "P4"
+  },
+  {
+    "class": "C12",
+    "subject": "S4",
+    "teacher": "T048",
+    "room": "R09",
+    "day": "D5",
+    "period": "P6"
+  },
+  {
+    "class": "C12",
+    "subject": "S5",
+    "teacher": "T036",
+    "room": "R10",
+    "day": "D1",
+    "period": "P1"
+  },
+  {
+    "class": "C12",
+    "subject": "S5",
+    "teacher": "T036",
+    "room": "R09",
+    "day": "D5",
+    "period": "P1"
+  },
+  {
+    "class": "C12",
+    "subject": "S6",
+    "teacher": "T043",
+    "room": "R09",
+    "day": "D1",
+    "period": "P5"
+  },
+  {
+    "class": "C12",
+    "subject": "S6",
+    "teacher": "T011",
+    "room": "R15",
+    "day": "D3",
+    "period": "P7"
+  },
+  {
+    "class": "C12",
+    "subject": "S7",
+    "teacher": "T026",
+    "room": "R06",
+    "day": "D4",
+    "period": "P2"
+  },
+  {
+    "class": "C12",
+    "subject": "S7",
+    "teacher": "T017",
+    "room": "R07",
+    "day": "D4",
+    "period": "P6"
+  },
+  {
+    "class": "C12",
+    "subject": "S8",
+    "teacher": "T026",
+    "room": "R02",
+    "day": "D1",
+    "period": "P2"
+  },
+  {
+    "class": "C12",
+    "subject": "S8",
+    "teacher": "T003",
+    "room": "R02",
+    "day": "D5",
+    "period": "P2"
+  },
+  {
+    "class": "C12",
+    "subject": "S9",
+    "teacher": "T027",
+    "room": "R08",
+    "day": "D3",
+    "period": "P4"
+  },
+  {
+    "class": "C12",
+    "subject": "S9",
+    "teacher": "T018",
+    "room": "R_ADD_GENERAL_01",
+    "day": "D5",
+    "period": "P5"
+  },
+  {
+    "class": "C12",
+    "subject": "S10",
+    "teacher": "T018",
+    "room": "R07",
+    "day": "D1",
+    "period": "P4"
+  },
+  {
+    "class": "C12",
+    "subject": "S10",
+    "teacher": "T010",
+    "room": "R17",
+    "day": "D2",
+    "period": "P3"
+  },
+  {
+    "class": "C12",
+    "subject": "S11",
+    "teacher": "T001",
+    "room": "R05",
+    "day": "D2",
+    "period": "P6"
+  },
+  {
+    "class": "C12",
+    "subject": "S11",
+    "teacher": "T060",
+    "room": "R08",
+    "day": "D3",
+    "period": "P6"
+  },
+  {
+    "class": "C12",
+    "subject": "S11",
+    "teacher": "T012",
+    "room": "R12",
+    "day": "D4",
+    "period": "P4"
+  },
+  {
+    "class": "C12",
+    "subject": "S12",
+    "teacher": "T049",
+    "room": "R_ADD_COMPUTERS_04",
+    "day": "D3",
+    "period": "P5",
+    "group": "G1"
+  },
+  {
+    "class": "C12",
+    "subject": "S12",
+    "teacher": "T046",
+    "room": "R18",
+    "day": "D3",
+    "period": "P5",
+    "group": "G2"
+  },
+  {
+    "class": "C12",
+    "subject": "S12",
+    "teacher": "T069",
+    "room": "R18",
+    "day": "D5",
+    "period": "P3",
+    "group": "G1"
+  },
+  {
+    "class": "C12",
+    "subject": "S12",
+    "teacher": "T065",
+    "room": "R04",
+    "day": "D5",
+    "period": "P3",
+    "group": "G2"
+  },
+  {
+    "class": "C13",
+    "subject": "S1",
+    "teacher": "T070",
+    "room": "R_ADD_GENERAL_04",
+    "day": "D2",
+    "period": "P2"
+  },
+  {
+    "class": "C13",
+    "subject": "S1",
+    "teacher": "T024",
+    "room": "R13",
+    "day": "D2",
+    "period": "P3"
+  },
+  {
+    "class": "C13",
+    "subject": "S1",
+    "teacher": "T053",
+    "room": "R_ADD_GENERAL_02",
+    "day": "D3",
+    "period": "P1"
+  },
+  {
+    "class": "C13",
+    "subject": "S1",
+    "teacher": "T070",
+    "room": "R14",
+    "day": "D4",
+    "period": "P2"
+  },
+  {
+    "class": "C13",
+    "subject": "S1",
+    "teacher": "T020",
+    "room": "R07",
+    "day": "D4",
+    "period": "P5"
+  },
+  {
+    "class": "C13",
+    "subject": "S2",
+    "teacher": "T037",
+    "room": "R15",
+    "day": "D3",
+    "period": "P2"
+  },
+  {
+    "class": "C13",
+    "subject": "S2",
+    "teacher": "T024",
+    "room": "R07",
+    "day": "D3",
+    "period": "P3"
+  },
+  {
+    "class": "C13",
+    "subject": "S3",
+    "teacher": "T014",
+    "room": "R07",
+    "day": "D1",
+    "period": "P1",
+    "group": "G1"
+  },
+  {
+    "class": "C13",
+    "subject": "S3",
+    "teacher": "T008",
+    "room": "R04",
+    "day": "D1",
+    "period": "P1",
+    "group": "G2"
+  },
+  {
+    "class": "C13",
+    "subject": "S3",
+    "teacher": "T032",
+    "room": "R06",
+    "day": "D1",
+    "period": "P3",
+    "group": "G1"
+  },
+  {
+    "class": "C13",
+    "subject": "S3",
+    "teacher": "T048",
+    "room": "R02",
+    "day": "D1",
+    "period": "P3",
+    "group": "G2"
+  },
+  {
+    "class": "C13",
+    "subject": "S3",
+    "teacher": "T057",
+    "room": "R23",
+    "day": "D3",
+    "period": "P5",
+    "group": "G1"
+  },
+  {
+    "class": "C13",
+    "subject": "S3",
+    "teacher": "T037",
+    "room": "R_ADD_GENERAL_02",
+    "day": "D3",
+    "period": "P5",
+    "group": "G2"
+  },
+  {
+    "class": "C13",
+    "subject": "S4",
+    "teacher": "T071",
+    "room": "R20",
+    "day": "D4",
+    "period": "P3"
+  },
+  {
+    "class": "C13",
+    "subject": "S4",
+    "teacher": "T071",
+    "room": "R19",
+    "day": "D5",
+    "period": "P1"
+  },
+  {
+    "class": "C13",
+    "subject": "S4",
+    "teacher": "T040",
+    "room": "R19",
+    "day": "D5",
+    "period": "P3"
+  },
+  {
+    "class": "C13",
+    "subject": "S5",
+    "teacher": "T002",
+    "room": "R15",
+    "day": "D3",
+    "period": "P6"
+  },
+  {
+    "class": "C13",
+    "subject": "S5",
+    "teacher": "T013",
+    "room": "R19",
+    "day": "D4",
+    "period": "P7"
+  },
+  {
+    "class": "C13",
+    "subject": "S6",
+    "teacher": "T044",
+    "room": "R09",
+    "day": "D2",
+    "period": "P7"
+  },
+  {
+    "class": "C13",
+    "subject": "S6",
+    "teacher": "T002",
+    "room": "R15",
+    "day": "D5",
+    "period": "P5"
+  },
+  {
+    "class": "C13",
+    "subject": "S7",
+    "teacher": "T017",
+    "room": "R_ADD_COMPUTERS_03",
+    "day": "D3",
+    "period": "P4"
+  },
+  {
+    "class": "C13",
+    "subject": "S7",
+    "teacher": "T019",
+    "room": "R11",
+    "day": "D4",
+    "period": "P6"
+  },
+  {
+    "class": "C13",
+    "subject": "S8",
+    "teacher": "T055",
+    "room": "R_ADD_COMPUTERS_02",
+    "day": "D2",
+    "period": "P5"
+  },
+  {
+    "class": "C13",
+    "subject": "S8",
+    "teacher": "T015",
+    "room": "R_ADD_GENERAL_03",
+    "day": "D2",
+    "period": "P6"
+  },
+  {
+    "class": "C13",
+    "subject": "S9",
+    "teacher": "T031",
+    "room": "R20",
+    "day": "D1",
+    "period": "P4"
+  },
+  {
+    "class": "C13",
+    "subject": "S9",
+    "teacher": "T056",
+    "room": "R02",
+    "day": "D4",
+    "period": "P4"
+  },
+  {
+    "class": "C13",
+    "subject": "S10",
+    "teacher": "T062",
+    "room": "R_ADD_GENERAL_01",
+    "day": "D5",
+    "period": "P4"
+  },
+  {
+    "class": "C13",
+    "subject": "S10",
+    "teacher": "T061",
+    "room": "R13",
+    "day": "D5",
+    "period": "P6"
+  },
+  {
+    "class": "C13",
+    "subject": "S11",
+    "teacher": "T061",
+    "room": "R08",
+    "day": "D1",
+    "period": "P2"
+  },
+  {
+    "class": "C13",
+    "subject": "S11",
+    "teacher": "T054",
+    "room": "R05",
+    "day": "D1",
+    "period": "P6"
+  },
+  {
+    "class": "C13",
+    "subject": "S11",
+    "teacher": "T042",
+    "room": "R05",
+    "day": "D5",
+    "period": "P2"
+  },
+  {
+    "class": "C13",
+    "subject": "S12",
+    "teacher": "T049",
+    "room": "R18",
+    "day": "D1",
+    "period": "P5",
+    "group": "G1"
+  },
+  {
+    "class": "C13",
+    "subject": "S12",
+    "teacher": "T020",
+    "room": "R_ADD_COMPUTERS_04",
+    "day": "D1",
+    "period": "P5",
+    "group": "G2"
+  },
+  {
+    "class": "C13",
+    "subject": "S12",
+    "teacher": "T049",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D2",
+    "period": "P4",
+    "group": "G1"
+  },
+  {
+    "class": "C13",
+    "subject": "S12",
+    "teacher": "T009",
+    "room": "R04",
+    "day": "D2",
+    "period": "P4",
+    "group": "G2"
+  },
+  {
+    "class": "C14",
+    "subject": "S1",
+    "teacher": "T020",
+    "room": "R22",
+    "day": "D2",
+    "period": "P2"
+  },
+  {
+    "class": "C14",
+    "subject": "S1",
+    "teacher": "T051",
+    "room": "R_ADD_GENERAL_02",
+    "day": "D2",
+    "period": "P4"
+  },
+  {
+    "class": "C14",
+    "subject": "S1",
+    "teacher": "T051",
+    "room": "R07",
+    "day": "D3",
+    "period": "P1"
+  },
+  {
+    "class": "C14",
+    "subject": "S1",
+    "teacher": "T059",
+    "room": "R11",
+    "day": "D4",
+    "period": "P3"
+  },
+  {
+    "class": "C14",
+    "subject": "S1",
+    "teacher": "T016",
+    "room": "R08",
+    "day": "D5",
+    "period": "P3"
+  },
+  {
+    "class": "C14",
+    "subject": "S2",
+    "teacher": "T033",
+    "room": "R17",
+    "day": "D1",
+    "period": "P1"
+  },
+  {
+    "class": "C14",
+    "subject": "S2",
+    "teacher": "T024",
+    "room": "R15",
+    "day": "D1",
+    "period": "P2"
+  },
+  {
+    "class": "C14",
+    "subject": "S3",
+    "teacher": "T032",
+    "room": "R_ADD_GENERAL_02",
+    "day": "D3",
+    "period": "P3",
+    "group": "G1"
+  },
+  {
+    "class": "C14",
+    "subject": "S3",
+    "teacher": "T029",
+    "room": "R20",
+    "day": "D3",
+    "period": "P3",
+    "group": "G2"
+  },
+  {
+    "class": "C14",
+    "subject": "S3",
+    "teacher": "T034",
+    "room": "R03",
+    "day": "D4",
+    "period": "P2",
+    "group": "G1"
+  },
+  {
+    "class": "C14",
+    "subject": "S3",
+    "teacher": "T068",
+    "room": "R12",
+    "day": "D4",
+    "period": "P2",
+    "group": "G2"
+  },
+  {
+    "class": "C14",
+    "subject": "S3",
+    "teacher": "T034",
+    "room": "R07",
+    "day": "D5",
+    "period": "P6",
+    "group": "G1"
+  },
+  {
+    "class": "C14",
+    "subject": "S3",
+    "teacher": "T057",
+    "room": "R11",
+    "day": "D5",
+    "period": "P6",
+    "group": "G2"
+  },
+  {
+    "class": "C14",
+    "subject": "S4",
+    "teacher": "T035",
+    "room": "R19",
+    "day": "D3",
+    "period": "P5"
+  },
+  {
+    "class": "C14",
+    "subject": "S4",
+    "teacher": "T025",
+    "room": "R01",
+    "day": "D4",
+    "period": "P5"
+  },
+  {
+    "class": "C14",
+    "subject": "S4",
+    "teacher": "T025",
+    "room": "R09",
+    "day": "D4",
+    "period": "P7"
+  },
+  {
+    "class": "C14",
+    "subject": "S5",
+    "teacher": "T002",
+    "room": "R10",
+    "day": "D1",
+    "period": "P6"
+  },
+  {
+    "class": "C14",
+    "subject": "S5",
+    "teacher": "T004",
+    "room": "R09",
+    "day": "D5",
+    "period": "P4"
+  },
+  {
+    "class": "C14",
+    "subject": "S6",
+    "teacher": "T038",
+    "room": "R10",
+    "day": "D2",
+    "period": "P5"
+  },
+  {
+    "class": "C14",
+    "subject": "S6",
+    "teacher": "T036",
+    "room": "R20",
+    "day": "D2",
+    "period": "P7"
+  },
+  {
+    "class": "C14",
+    "subject": "S7",
+    "teacher": "T038",
+    "room": "R04",
+    "day": "D3",
+    "period": "P2"
+  },
+  {
+    "class": "C14",
+    "subject": "S7",
+    "teacher": "T041",
+    "room": "R12",
+    "day": "D3",
+    "period": "P4"
+  },
+  {
+    "class": "C14",
+    "subject": "S8",
+    "teacher": "T041",
+    "room": "R_ADD_COMPUTERS_04",
+    "day": "D1",
+    "period": "P3"
+  },
+  {
+    "class": "C14",
+    "subject": "S8",
+    "teacher": "T017",
+    "room": "R03",
+    "day": "D2",
+    "period": "P6"
+  },
+  {
+    "class": "C14",
+    "subject": "S9",
+    "teacher": "T030",
+    "room": "R08",
+    "day": "D2",
+    "period": "P3"
+  },
+  {
+    "class": "C14",
+    "subject": "S9",
+    "teacher": "T027",
+    "room": "R11",
+    "day": "D4",
+    "period": "P4"
+  },
+  {
+    "class": "C14",
+    "subject": "S10",
+    "teacher": "T061",
+    "room": "R11",
+    "day": "D3",
+    "period": "P6"
+  },
+  {
+    "class": "C14",
+    "subject": "S10",
+    "teacher": "T030",
+    "room": "R07",
+    "day": "D5",
+    "period": "P2"
+  },
+  {
+    "class": "C14",
+    "subject": "S11",
+    "teacher": "T046",
+    "room": "R21",
+    "day": "D1",
+    "period": "P5"
+  },
+  {
+    "class": "C14",
+    "subject": "S11",
+    "teacher": "T058",
+    "room": "R21",
+    "day": "D4",
+    "period": "P6"
+  },
+  {
+    "class": "C14",
+    "subject": "S11",
+    "teacher": "T065",
+    "room": "R21",
+    "day": "D5",
+    "period": "P5"
+  },
+  {
+    "class": "C14",
+    "subject": "S12",
+    "teacher": "T063",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D1",
+    "period": "P4",
+    "group": "G1"
+  },
+  {
+    "class": "C14",
+    "subject": "S12",
+    "teacher": "T060",
+    "room": "R24",
+    "day": "D1",
+    "period": "P4",
+    "group": "G2"
+  },
+  {
+    "class": "C14",
+    "subject": "S12",
+    "teacher": "T069",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D5",
+    "period": "P1",
+    "group": "G1"
+  },
+  {
+    "class": "C14",
+    "subject": "S12",
+    "teacher": "T046",
+    "room": "R04",
+    "day": "D5",
+    "period": "P1",
+    "group": "G2"
+  },
+  {
+    "class": "C15",
+    "subject": "S1",
+    "teacher": "T033",
+    "room": "R23",
+    "day": "D2",
+    "period": "P2"
+  },
+  {
+    "class": "C15",
+    "subject": "S1",
+    "teacher": "T033",
+    "room": "R20",
+    "day": "D2",
+    "period": "P3"
+  },
+  {
+    "class": "C15",
+    "subject": "S1",
+    "teacher": "T051",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D3",
+    "period": "P2"
+  },
+  {
+    "class": "C15",
+    "subject": "S1",
+    "teacher": "T070",
+    "room": "R23",
+    "day": "D4",
+    "period": "P5"
+  },
+  {
+    "class": "C15",
+    "subject": "S1",
+    "teacher": "T024",
+    "room": "R13",
+    "day": "D5",
+    "period": "P3"
+  },
+  {
+    "class": "C15",
+    "subject": "S2",
+    "teacher": "T037",
+    "room": "R_ADD_COMPUTERS_03",
+    "day": "D2",
+    "period": "P4"
+  },
+  {
+    "class": "C15",
+    "subject": "S2",
+    "teacher": "T033",
+    "room": "R02",
+    "day": "D4",
+    "period": "P1"
+  },
+  {
+    "class": "C15",
+    "subject": "S3",
+    "teacher": "T057",
+    "room": "R07",
+    "day": "D1",
+    "period": "P3",
+    "group": "G1"
+  },
+  {
+    "class": "C15",
+    "subject": "S3",
+    "teacher": "T072",
+    "room": "R14",
+    "day": "D1",
+    "period": "P3",
+    "group": "G2"
+  },
+  {
+    "class": "C15",
+    "subject": "S3",
+    "teacher": "T037",
+    "room": "R17",
+    "day": "D1",
+    "period": "P5",
+    "group": "G1"
+  },
+  {
+    "class": "C15",
+    "subject": "S3",
+    "teacher": "T052",
+    "room": "R07",
+    "day": "D1",
+    "period": "P5",
+    "group": "G2"
+  },
+  {
+    "class": "C15",
+    "subject": "S3",
+    "teacher": "T029",
+    "room": "R11",
+    "day": "D2",
+    "period": "P6",
+    "group": "G1"
+  },
+  {
+    "class": "C15",
+    "subject": "S3",
+    "teacher": "T008",
+    "room": "R07",
+    "day": "D2",
+    "period": "P6",
+    "group": "G2"
+  },
+  {
+    "class": "C15",
+    "subject": "S4",
+    "teacher": "T040",
+    "room": "R06",
+    "day": "D3",
+    "period": "P3"
+  },
+  {
+    "class": "C15",
+    "subject": "S4",
+    "teacher": "T025",
+    "room": "R10",
+    "day": "D4",
+    "period": "P3"
+  },
+  {
+    "class": "C15",
+    "subject": "S4",
+    "teacher": "T052",
+    "room": "R19",
+    "day": "D5",
+    "period": "P5"
+  },
+  {
+    "class": "C15",
+    "subject": "S5",
+    "teacher": "T035",
+    "room": "R16",
+    "day": "D1",
+    "period": "P6"
+  },
+  {
+    "class": "C15",
+    "subject": "S5",
+    "teacher": "T002",
+    "room": "R09",
+    "day": "D3",
+    "period": "P5"
+  },
+  {
+    "class": "C15",
+    "subject": "S6",
+    "teacher": "T044",
+    "room": "R15",
+    "day": "D1",
+    "period": "P1"
+  },
+  {
+    "class": "C15",
+    "subject": "S6",
+    "teacher": "T023",
+    "room": "R06",
+    "day": "D5",
+    "period": "P1"
+  },
+  {
+    "class": "C15",
+    "subject": "S7",
+    "teacher": "T011",
+    "room": "R24",
+    "day": "D3",
+    "period": "P4"
+  },
+  {
+    "class": "C15",
+    "subject": "S7",
+    "teacher": "T017",
+    "room": "R_ADD_GENERAL_04",
+    "day": "D5",
+    "period": "P2"
+  },
+  {
+    "class": "C15",
+    "subject": "S8",
+    "teacher": "T055",
+    "room": "R03",
+    "day": "D1",
+    "period": "P4"
+  },
+  {
+    "class": "C15",
+    "subject": "S8",
+    "teacher": "T003",
+    "room": "R_ADD_GENERAL_04",
+    "day": "D5",
+    "period": "P4"
+  },
+  {
+    "class": "C15",
+    "subject": "S9",
+    "teacher": "T003",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D1",
+    "period": "P2"
+  },
+  {
+    "class": "C15",
+    "subject": "S9",
+    "teacher": "T003",
+    "room": "R04",
+    "day": "D4",
+    "period": "P2"
+  },
+  {
+    "class": "C15",
+    "subject": "S10",
+    "teacher": "T067",
+    "room": "R_ADD_GENERAL_01",
+    "day": "D3",
+    "period": "P6"
+  },
+  {
+    "class": "C15",
+    "subject": "S10",
+    "teacher": "T050",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D5",
+    "period": "P6"
+  },
+  {
+    "class": "C15",
+    "subject": "S11",
+    "teacher": "T042",
+    "room": "R05",
+    "day": "D2",
+    "period": "P5"
+  },
+  {
+    "class": "C15",
+    "subject": "S11",
+    "teacher": "T049",
+    "room": "R21",
+    "day": "D4",
+    "period": "P4"
+  },
+  {
+    "class": "C15",
+    "subject": "S11",
+    "teacher": "T001",
+    "room": "R12",
+    "day": "D4",
+    "period": "P6"
+  },
+  {
+    "class": "C15",
+    "subject": "S12",
+    "teacher": "T053",
+    "room": "R18",
+    "day": "D2",
+    "period": "P1",
+    "group": "G1"
+  },
+  {
+    "class": "C15",
+    "subject": "S12",
+    "teacher": "T069",
+    "room": "R13",
+    "day": "D2",
+    "period": "P1",
+    "group": "G2"
+  },
+  {
+    "class": "C15",
+    "subject": "S12",
+    "teacher": "T059",
+    "room": "R04",
+    "day": "D3",
+    "period": "P7",
+    "group": "G1"
+  },
+  {
+    "class": "C15",
+    "subject": "S12",
+    "teacher": "T006",
+    "room": "R_ADD_COMPUTERS_02",
+    "day": "D3",
+    "period": "P7",
+    "group": "G2"
+  },
+  {
+    "class": "C16",
+    "subject": "S1",
+    "teacher": "T024",
+    "room": "R07",
+    "day": "D2",
+    "period": "P2"
+  },
+  {
+    "class": "C16",
+    "subject": "S1",
+    "teacher": "T006",
+    "room": "R22",
+    "day": "D2",
+    "period": "P4"
+  },
+  {
+    "class": "C16",
+    "subject": "S1",
+    "teacher": "T059",
+    "room": "R17",
+    "day": "D3",
+    "period": "P2"
+  },
+  {
+    "class": "C16",
+    "subject": "S1",
+    "teacher": "T066",
+    "room": "R07",
+    "day": "D3",
+    "period": "P6"
+  },
+  {
+    "class": "C16",
+    "subject": "S1",
+    "teacher": "T033",
+    "room": "R20",
+    "day": "D5",
+    "period": "P3"
+  },
+  {
+    "class": "C16",
+    "subject": "S2",
+    "teacher": "T045",
+    "room": "R16",
+    "day": "D1",
+    "period": "P2"
+  },
+  {
+    "class": "C16",
+    "subject": "S2",
+    "teacher": "T066",
+    "room": "R11",
+    "day": "D1",
+    "period": "P3"
+  },
+  {
+    "class": "C16",
+    "subject": "S3",
+    "teacher": "T048",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D1",
+    "period": "P5",
+    "group": "G1"
+  },
+  {
+    "class": "C16",
+    "subject": "S3",
+    "teacher": "T028",
+    "room": "R13",
+    "day": "D1",
+    "period": "P5",
+    "group": "G2"
+  },
+  {
+    "class": "C16",
+    "subject": "S3",
+    "teacher": "T029",
+    "room": "R06",
+    "day": "D4",
+    "period": "P4",
+    "group": "G1"
+  },
+  {
+    "class": "C16",
+    "subject": "S3",
+    "teacher": "T048",
+    "room": "R23",
+    "day": "D4",
+    "period": "P4",
+    "group": "G2"
+  },
+  {
+    "class": "C16",
+    "subject": "S3",
+    "teacher": "T008",
+    "room": "R22",
+    "day": "D5",
+    "period": "P6",
+    "group": "G1"
+  },
+  {
+    "class": "C16",
+    "subject": "S3",
+    "teacher": "T037",
+    "room": "R23",
+    "day": "D5",
+    "period": "P6",
+    "group": "G2"
+  },
+  {
+    "class": "C16",
+    "subject": "S4",
+    "teacher": "T048",
+    "room": "R16",
+    "day": "D2",
+    "period": "P7"
+  },
+  {
+    "class": "C16",
+    "subject": "S4",
+    "teacher": "T028",
+    "room": "R06",
+    "day": "D3",
+    "period": "P4"
+  },
+  {
+    "class": "C16",
+    "subject": "S4",
+    "teacher": "T005",
+    "room": "R15",
+    "day": "D4",
+    "period": "P6"
+  },
+  {
+    "class": "C16",
+    "subject": "S5",
+    "teacher": "T036",
+    "room": "R19",
+    "day": "D2",
+    "period": "P5"
+  },
+  {
+    "class": "C16",
+    "subject": "S5",
+    "teacher": "T044",
+    "room": "R15",
+    "day": "D5",
+    "period": "P4"
+  },
+  {
+    "class": "C16",
+    "subject": "S6",
+    "teacher": "T044",
+    "room": "R10",
+    "day": "D1",
+    "period": "P7"
+  },
+  {
+    "class": "C16",
+    "subject": "S6",
+    "teacher": "T038",
+    "room": "R16",
+    "day": "D4",
+    "period": "P1"
+  },
+  {
+    "class": "C16",
+    "subject": "S7",
+    "teacher": "T011",
+    "room": "R03",
+    "day": "D3",
+    "period": "P3"
+  },
+  {
+    "class": "C16",
+    "subject": "S7",
+    "teacher": "T043",
+    "room": "R_ADD_COMPUTERS_03",
+    "day": "D3",
+    "period": "P5"
+  },
+  {
+    "class": "C16",
+    "subject": "S8",
+    "teacher": "T007",
+    "room": "R17",
+    "day": "D4",
+    "period": "P5"
+  },
+  {
+    "class": "C16",
+    "subject": "S8",
+    "teacher": "T041",
+    "room": "R14",
+    "day": "D5",
+    "period": "P5"
+  },
+  {
+    "class": "C16",
+    "subject": "S9",
+    "teacher": "T030",
+    "room": "R17",
+    "day": "D2",
+    "period": "P6"
+  },
+  {
+    "class": "C16",
+    "subject": "S9",
+    "teacher": "T003",
+    "room": "R08",
+    "day": "D3",
+    "period": "P1"
+  },
+  {
+    "class": "C16",
+    "subject": "S10",
+    "teacher": "T050",
+    "room": "R02",
+    "day": "D1",
+    "period": "P6"
+  },
+  {
+    "class": "C16",
+    "subject": "S10",
+    "teacher": "T062",
+    "room": "R_ADD_GENERAL_01",
+    "day": "D5",
+    "period": "P1"
+  },
+  {
+    "class": "C16",
+    "subject": "S11",
+    "teacher": "T009",
+    "room": "R08",
+    "day": "D1",
+    "period": "P4"
+  },
+  {
+    "class": "C16",
+    "subject": "S11",
+    "teacher": "T001",
+    "room": "R05",
+    "day": "D2",
+    "period": "P3"
+  },
+  {
+    "class": "C16",
+    "subject": "S11",
+    "teacher": "T065",
+    "room": "R08",
+    "day": "D4",
+    "period": "P2"
+  },
+  {
+    "class": "C16",
+    "subject": "S12",
+    "teacher": "T060",
+    "room": "R_ADD_COMPUTERS_04",
+    "day": "D4",
+    "period": "P3",
+    "group": "G1"
+  },
+  {
+    "class": "C16",
+    "subject": "S12",
+    "teacher": "T046",
+    "room": "R18",
+    "day": "D4",
+    "period": "P3",
+    "group": "G2"
+  },
+  {
+    "class": "C16",
+    "subject": "S12",
+    "teacher": "T065",
+    "room": "R_ADD_COMPUTERS_02",
+    "day": "D5",
+    "period": "P2",
+    "group": "G1"
+  },
+  {
+    "class": "C16",
+    "subject": "S12",
+    "teacher": "T049",
+    "room": "R24",
+    "day": "D5",
+    "period": "P2",
+    "group": "G2"
+  },
+  {
+    "class": "C17",
+    "subject": "S1",
+    "teacher": "T063",
+    "room": "R18",
+    "day": "D1",
+    "period": "P3"
+  },
+  {
+    "class": "C17",
+    "subject": "S1",
+    "teacher": "T016",
+    "room": "R_ADD_COMPUTERS_03",
+    "day": "D2",
+    "period": "P2"
+  },
+  {
+    "class": "C17",
+    "subject": "S1",
+    "teacher": "T063",
+    "room": "R03",
+    "day": "D2",
+    "period": "P3"
+  },
+  {
+    "class": "C17",
+    "subject": "S1",
+    "teacher": "T053",
+    "room": "R_ADD_GENERAL_02",
+    "day": "D3",
+    "period": "P2"
+  },
+  {
+    "class": "C17",
+    "subject": "S1",
+    "teacher": "T024",
+    "room": "R14",
+    "day": "D5",
+    "period": "P4"
+  },
+  {
+    "class": "C17",
+    "subject": "S2",
+    "teacher": "T045",
+    "room": "R21",
+    "day": "D3",
+    "period": "P4"
+  },
+  {
+    "class": "C17",
+    "subject": "S2",
+    "teacher": "T032",
+    "room": "R06",
+    "day": "D5",
+    "period": "P2"
+  },
+  {
+    "class": "C17",
+    "subject": "S3",
+    "teacher": "T052",
+    "room": "R_ADD_GENERAL_01",
+    "day": "D1",
+    "period": "P1",
+    "group": "G1"
+  },
+  {
+    "class": "C17",
+    "subject": "S3",
+    "teacher": "T032",
+    "room": "R18",
+    "day": "D1",
+    "period": "P1",
+    "group": "G2"
+  },
+  {
+    "class": "C17",
+    "subject": "S3",
+    "teacher": "T028",
+    "room": "R03",
+    "day": "D4",
+    "period": "P1",
+    "group": "G1"
+  },
+  {
+    "class": "C17",
+    "subject": "S3",
+    "teacher": "T072",
+    "room": "R22",
+    "day": "D4",
+    "period": "P1",
+    "group": "G2"
+  },
+  {
+    "class": "C17",
+    "subject": "S3",
+    "teacher": "T057",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D4",
+    "period": "P6",
+    "group": "G1"
+  },
+  {
+    "class": "C17",
+    "subject": "S3",
+    "teacher": "T029",
+    "room": "R_ADD_GENERAL_02",
+    "day": "D4",
+    "period": "P6",
+    "group": "G2"
+  },
+  {
+    "class": "C17",
+    "subject": "S4",
+    "teacher": "T052",
+    "room": "R15",
+    "day": "D2",
+    "period": "P5"
+  },
+  {
+    "class": "C17",
+    "subject": "S4",
+    "teacher": "T022",
+    "room": "R09",
+    "day": "D4",
+    "period": "P2"
+  },
+  {
+    "class": "C17",
+    "subject": "S4",
+    "teacher": "T025",
+    "room": "R01",
+    "day": "D5",
+    "period": "P6"
+  },
+  {
+    "class": "C17",
+    "subject": "S5",
+    "teacher": "T044",
+    "room": "R10",
+    "day": "D1",
+    "period": "P5"
+  },
+  {
+    "class": "C17",
+    "subject": "S5",
+    "teacher": "T002",
+    "room": "R09",
+    "day": "D3",
+    "period": "P7"
+  },
+  {
+    "class": "C17",
+    "subject": "S6",
+    "teacher": "T043",
+    "room": "R20",
+    "day": "D1",
+    "period": "P6"
+  },
+  {
+    "class": "C17",
+    "subject": "S6",
+    "teacher": "T021",
+    "room": "R06",
+    "day": "D2",
+    "period": "P7"
+  },
+  {
+    "class": "C17",
+    "subject": "S7",
+    "teacher": "T026",
+    "room": "R04",
+    "day": "D3",
+    "period": "P3"
+  },
+  {
+    "class": "C17",
+    "subject": "S7",
+    "teacher": "T019",
+    "room": "R_ADD_GENERAL_04",
+    "day": "D5",
+    "period": "P3"
+  },
+  {
+    "class": "C17",
+    "subject": "S8",
+    "teacher": "T041",
+    "room": "R21",
+    "day": "D3",
+    "period": "P6"
+  },
+  {
+    "class": "C17",
+    "subject": "S8",
+    "teacher": "T015",
+    "room": "R_ADD_GENERAL_04",
+    "day": "D4",
+    "period": "P5"
+  },
+  {
+    "class": "C17",
+    "subject": "S9",
+    "teacher": "T010",
+    "room": "R14",
+    "day": "D1",
+    "period": "P4"
+  },
+  {
+    "class": "C17",
+    "subject": "S9",
+    "teacher": "T010",
+    "room": "R03",
+    "day": "D4",
+    "period": "P3"
+  },
+  {
+    "class": "C17",
+    "subject": "S10",
+    "teacher": "T050",
+    "room": "R03",
+    "day": "D2",
+    "period": "P4"
+  },
+  {
+    "class": "C17",
+    "subject": "S10",
+    "teacher": "T062",
+    "room": "R23",
+    "day": "D5",
+    "period": "P5"
+  },
+  {
+    "class": "C17",
+    "subject": "S11",
+    "teacher": "T058",
+    "room": "R05",
+    "day": "D1",
+    "period": "P2"
+  },
+  {
+    "class": "C17",
+    "subject": "S11",
+    "teacher": "T065",
+    "room": "R21",
+    "day": "D2",
+    "period": "P6"
+  },
+  {
+    "class": "C17",
+    "subject": "S11",
+    "teacher": "T042",
+    "room": "R12",
+    "day": "D5",
+    "period": "P1"
+  },
+  {
+    "class": "C17",
+    "subject": "S12",
+    "teacher": "T009",
+    "room": "R04",
+    "day": "D3",
+    "period": "P5",
+    "group": "G1"
+  },
+  {
+    "class": "C17",
+    "subject": "S12",
+    "teacher": "T069",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D3",
+    "period": "P5",
+    "group": "G2"
+  },
+  {
+    "class": "C17",
+    "subject": "S12",
+    "teacher": "T065",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D4",
+    "period": "P4",
+    "group": "G1"
+  },
+  {
+    "class": "C17",
+    "subject": "S12",
+    "teacher": "T059",
+    "room": "R18",
+    "day": "D4",
+    "period": "P4",
+    "group": "G2"
+  },
+  {
+    "class": "C18",
+    "subject": "S1",
+    "teacher": "T016",
+    "room": "R19",
+    "day": "D1",
+    "period": "P2"
+  },
+  {
+    "class": "C18",
+    "subject": "S1",
+    "teacher": "T059",
+    "room": "R_ADD_GENERAL_01",
+    "day": "D2",
+    "period": "P2"
+  },
+  {
+    "class": "C18",
+    "subject": "S1",
+    "teacher": "T066",
+    "room": "R_ADD_COMPUTERS_03",
+    "day": "D2",
+    "period": "P6"
+  },
+  {
+    "class": "C18",
+    "subject": "S1",
+    "teacher": "T070",
+    "room": "R02",
+    "day": "D3",
+    "period": "P1"
+  },
+  {
+    "class": "C18",
+    "subject": "S1",
+    "teacher": "T006",
+    "room": "R02",
+    "day": "D4",
+    "period": "P3"
+  },
+  {
+    "class": "C18",
+    "subject": "S2",
+    "teacher": "T057",
+    "room": "R07",
+    "day": "D3",
+    "period": "P2"
+  },
+  {
+    "class": "C18",
+    "subject": "S2",
+    "teacher": "T051",
+    "room": "R22",
+    "day": "D5",
+    "period": "P3"
+  },
+  {
+    "class": "C18",
+    "subject": "S3",
+    "teacher": "T032",
+    "room": "R_ADD_GENERAL_01",
+    "day": "D3",
+    "period": "P5",
+    "group": "G1"
+  },
+  {
+    "class": "C18",
+    "subject": "S3",
+    "teacher": "T068",
+    "room": "R05",
+    "day": "D3",
+    "period": "P5",
+    "group": "G2"
+  },
+  {
+    "class": "C18",
+    "subject": "S3",
+    "teacher": "T048",
+    "room": "R_ADD_GENERAL_03",
+    "day": "D3",
+    "period": "P6",
+    "group": "G1"
+  },
+  {
+    "class": "C18",
+    "subject": "S3",
+    "teacher": "T052",
+    "room": "R_ADD_GENERAL_04",
+    "day": "D3",
+    "period": "P6",
+    "group": "G2"
+  },
+  {
+    "class": "C18",
+    "subject": "S3",
+    "teacher": "T072",
+    "room": "R_ADD_GENERAL_03",
+    "day": "D4",
+    "period": "P2",
+    "group": "G1"
+  },
+  {
+    "class": "C18",
+    "subject": "S3",
+    "teacher": "T037",
+    "room": "R_ADD_COMPUTERS_03",
+    "day": "D4",
+    "period": "P2",
+    "group": "G2"
+  },
+  {
+    "class": "C18",
+    "subject": "S4",
+    "teacher": "T035",
+    "room": "R06",
+    "day": "D2",
+    "period": "P4"
+  },
+  {
+    "class": "C18",
+    "subject": "S4",
+    "teacher": "T048",
+    "room": "R20",
+    "day": "D5",
+    "period": "P1"
+  },
+  {
+    "class": "C18",
+    "subject": "S4",
+    "teacher": "T040",
+    "room": "R06",
+    "day": "D5",
+    "period": "P5"
+  },
+  {
+    "class": "C18",
+    "subject": "S5",
+    "teacher": "T047",
+    "room": "R15",
+    "day": "D1",
+    "period": "P4"
+  },
+  {
+    "class": "C18",
+    "subject": "S5",
+    "teacher": "T002",
+    "room": "R10",
+    "day": "D4",
+    "period": "P5"
+  },
+  {
+    "class": "C18",
+    "subject": "S6",
+    "teacher": "T002",
+    "room": "R01",
+    "day": "D3",
+    "period": "P3"
+  },
+  {
+    "class": "C18",
+    "subject": "S6",
+    "teacher": "T011",
+    "room": "R06",
+    "day": "D4",
+    "period": "P1"
+  },
+  {
+    "class": "C18",
+    "subject": "S7",
+    "teacher": "T021",
+    "room": "R14",
+    "day": "D3",
+    "period": "P4"
+  },
+  {
+    "class": "C18",
+    "subject": "S7",
+    "teacher": "T011",
+    "room": "R01",
+    "day": "D4",
+    "period": "P4"
+  },
+  {
+    "class": "C18",
+    "subject": "S8",
+    "teacher": "T055",
+    "room": "R21",
+    "day": "D2",
+    "period": "P3"
+  },
+  {
+    "class": "C18",
+    "subject": "S8",
+    "teacher": "T015",
+    "room": "R03",
+    "day": "D4",
+    "period": "P6"
+  },
+  {
+    "class": "C18",
+    "subject": "S9",
+    "teacher": "T031",
+    "room": "R04",
+    "day": "D1",
+    "period": "P3"
+  },
+  {
+    "class": "C18",
+    "subject": "S9",
+    "teacher": "T018",
+    "room": "R03",
+    "day": "D5",
+    "period": "P2"
+  },
+  {
+    "class": "C18",
+    "subject": "S10",
+    "teacher": "T050",
+    "room": "R08",
+    "day": "D2",
+    "period": "P5"
+  },
+  {
+    "class": "C18",
+    "subject": "S10",
+    "teacher": "T030",
+    "room": "R04",
+    "day": "D5",
+    "period": "P6"
+  },
+  {
+    "class": "C18",
+    "subject": "S11",
+    "teacher": "T049",
+    "room": "R21",
+    "day": "D1",
+    "period": "P1"
+  },
+  {
+    "class": "C18",
+    "subject": "S11",
+    "teacher": "T069",
+    "room": "R12",
+    "day": "D1",
+    "period": "P5"
+  },
+  {
+    "class": "C18",
+    "subject": "S11",
+    "teacher": "T001",
+    "room": "R21",
+    "day": "D5",
+    "period": "P4"
+  },
+  {
+    "class": "C18",
+    "subject": "S12",
+    "teacher": "T059",
+    "room": "R13",
+    "day": "D1",
+    "period": "P6",
+    "group": "G1"
+  },
+  {
+    "class": "C18",
+    "subject": "S12",
+    "teacher": "T046",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D1",
+    "period": "P6",
+    "group": "G2"
+  },
+  {
+    "class": "C18",
+    "subject": "S12",
+    "teacher": "T065",
+    "room": "R_ADD_COMPUTERS_03",
+    "day": "D2",
+    "period": "P7",
+    "group": "G1"
+  },
+  {
+    "class": "C18",
+    "subject": "S12",
+    "teacher": "T060",
+    "room": "R24",
+    "day": "D2",
+    "period": "P7",
+    "group": "G2"
+  },
+  {
+    "class": "C19",
+    "subject": "S1",
+    "teacher": "T066",
+    "room": "R_ADD_GENERAL_04",
+    "day": "D2",
+    "period": "P3"
+  },
+  {
+    "class": "C19",
+    "subject": "S1",
+    "teacher": "T020",
+    "room": "R_ADD_GENERAL_04",
+    "day": "D3",
+    "period": "P2"
+  },
+  {
+    "class": "C19",
+    "subject": "S1",
+    "teacher": "T066",
+    "room": "R11",
+    "day": "D3",
+    "period": "P4"
+  },
+  {
+    "class": "C19",
+    "subject": "S1",
+    "teacher": "T063",
+    "room": "R_ADD_GENERAL_02",
+    "day": "D5",
+    "period": "P3"
+  },
+  {
+    "class": "C19",
+    "subject": "S1",
+    "teacher": "T020",
+    "room": "R23",
+    "day": "D5",
+    "period": "P4"
+  },
+  {
+    "class": "C19",
+    "subject": "S2",
+    "teacher": "T034",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D2",
+    "period": "P2"
+  },
+  {
+    "class": "C19",
+    "subject": "S2",
+    "teacher": "T051",
+    "room": "R23",
+    "day": "D4",
+    "period": "P3"
+  },
+  {
+    "class": "C19",
+    "subject": "S3",
+    "teacher": "T048",
+    "room": "R11",
+    "day": "D1",
+    "period": "P2",
+    "group": "G1"
+  },
+  {
+    "class": "C19",
+    "subject": "S3",
+    "teacher": "T014",
+    "room": "R_ADD_COMPUTERS_04",
+    "day": "D1",
+    "period": "P2",
+    "group": "G2"
+  },
+  {
+    "class": "C19",
+    "subject": "S3",
+    "teacher": "T028",
+    "room": "R_ADD_GENERAL_03",
+    "day": "D1",
+    "period": "P3",
+    "group": "G1"
+  },
+  {
+    "class": "C19",
+    "subject": "S3",
+    "teacher": "T014",
+    "room": "R_ADD_COMPUTERS_03",
+    "day": "D1",
+    "period": "P3",
+    "group": "G2"
+  },
+  {
+    "class": "C19",
+    "subject": "S3",
+    "teacher": "T037",
+    "room": "R14",
+    "day": "D4",
+    "period": "P1",
+    "group": "G1"
+  },
+  {
+    "class": "C19",
+    "subject": "S3",
+    "teacher": "T052",
+    "room": "R11",
+    "day": "D4",
+    "period": "P1",
+    "group": "G2"
+  },
+  {
+    "class": "C19",
+    "subject": "S4",
+    "teacher": "T052",
+    "room": "R01",
+    "day": "D2",
+    "period": "P4"
+  },
+  {
+    "class": "C19",
+    "subject": "S4",
+    "teacher": "T022",
+    "room": "R16",
+    "day": "D3",
+    "period": "P6"
+  },
+  {
+    "class": "C19",
+    "subject": "S4",
+    "teacher": "T005",
+    "room": "R06",
+    "day": "D4",
+    "period": "P5"
+  },
+  {
+    "class": "C19",
+    "subject": "S5",
+    "teacher": "T047",
+    "room": "R19",
+    "day": "D1",
+    "period": "P7"
+  },
+  {
+    "class": "C19",
+    "subject": "S5",
+    "teacher": "T002",
+    "room": "R20",
+    "day": "D2",
+    "period": "P5"
+  },
+  {
+    "class": "C19",
+    "subject": "S6",
+    "teacher": "T047",
+    "room": "R01",
+    "day": "D1",
+    "period": "P5"
+  },
+  {
+    "class": "C19",
+    "subject": "S6",
+    "teacher": "T043",
+    "room": "R01",
+    "day": "D2",
+    "period": "P7"
+  },
+  {
+    "class": "C19",
+    "subject": "S7",
+    "teacher": "T023",
+    "room": "R22",
+    "day": "D3",
+    "period": "P3"
+  },
+  {
+    "class": "C19",
+    "subject": "S7",
+    "teacher": "T023",
+    "room": "R17",
+    "day": "D3",
+    "period": "P5"
+  },
+  {
+    "class": "C19",
+    "subject": "S8",
+    "teacher": "T056",
+    "room": "R_ADD_COMPUTERS_04",
+    "day": "D1",
+    "period": "P4"
+  },
+  {
+    "class": "C19",
+    "subject": "S8",
+    "teacher": "T027",
+    "room": "R07",
+    "day": "D5",
+    "period": "P5"
+  },
+  {
+    "class": "C19",
+    "subject": "S9",
+    "teacher": "T030",
+    "room": "R15",
+    "day": "D3",
+    "period": "P1"
+  },
+  {
+    "class": "C19",
+    "subject": "S9",
+    "teacher": "T010",
+    "room": "R_ADD_GENERAL_03",
+    "day": "D4",
+    "period": "P6"
+  },
+  {
+    "class": "C19",
+    "subject": "S10",
+    "teacher": "T062",
+    "room": "R23",
+    "day": "D1",
+    "period": "P6"
+  },
+  {
+    "class": "C19",
+    "subject": "S10",
+    "teacher": "T050",
+    "room": "R02",
+    "day": "D4",
+    "period": "P2"
+  },
+  {
+    "class": "C19",
+    "subject": "S11",
+    "teacher": "T042",
+    "room": "R08",
+    "day": "D2",
+    "period": "P6"
+  },
+  {
+    "class": "C19",
+    "subject": "S11",
+    "teacher": "T001",
+    "room": "R05",
+    "day": "D4",
+    "period": "P4"
+  },
+  {
+    "class": "C19",
+    "subject": "S11",
+    "teacher": "T054",
+    "room": "R12",
+    "day": "D5",
+    "period": "P2"
+  },
+  {
+    "class": "C19",
+    "subject": "S12",
+    "teacher": "T009",
+    "room": "R13",
+    "day": "D5",
+    "period": "P1",
+    "group": "G1"
+  },
+  {
+    "class": "C19",
+    "subject": "S12",
+    "teacher": "T065",
+    "room": "R_ADD_COMPUTERS_03",
+    "day": "D5",
+    "period": "P1",
+    "group": "G2"
+  },
+  {
+    "class": "C19",
+    "subject": "S12",
+    "teacher": "T046",
+    "room": "R_ADD_COMPUTERS_03",
+    "day": "D5",
+    "period": "P6",
+    "group": "G1"
+  },
+  {
+    "class": "C19",
+    "subject": "S12",
+    "teacher": "T009",
+    "room": "R24",
+    "day": "D5",
+    "period": "P6",
+    "group": "G2"
+  },
+  {
+    "class": "C20",
+    "subject": "S1",
+    "teacher": "T063",
+    "room": "R04",
+    "day": "D1",
+    "period": "P6"
+  },
+  {
+    "class": "C20",
+    "subject": "S1",
+    "teacher": "T045",
+    "room": "R14",
+    "day": "D2",
+    "period": "P2"
+  },
+  {
+    "class": "C20",
+    "subject": "S1",
+    "teacher": "T016",
+    "room": "R02",
+    "day": "D3",
+    "period": "P3"
+  },
+  {
+    "class": "C20",
+    "subject": "S1",
+    "teacher": "T020",
+    "room": "R01",
+    "day": "D4",
+    "period": "P3"
+  },
+  {
+    "class": "C20",
+    "subject": "S1",
+    "teacher": "T045",
+    "room": "R11",
+    "day": "D5",
+    "period": "P2"
+  },
+  {
+    "class": "C20",
+    "subject": "S2",
+    "teacher": "T066",
+    "room": "R03",
+    "day": "D1",
+    "period": "P2"
+  },
+  {
+    "class": "C20",
+    "subject": "S2",
+    "teacher": "T014",
+    "room": "R13",
+    "day": "D3",
+    "period": "P2"
+  },
+  {
+    "class": "C20",
+    "subject": "S3",
+    "teacher": "T072",
+    "room": "R04",
+    "day": "D1",
+    "period": "P4",
+    "group": "G1"
+  },
+  {
+    "class": "C20",
+    "subject": "S3",
+    "teacher": "T034",
+    "room": "R_ADD_GENERAL_02",
+    "day": "D1",
+    "period": "P4",
+    "group": "G2"
+  },
+  {
+    "class": "C20",
+    "subject": "S3",
+    "teacher": "T072",
+    "room": "R04",
+    "day": "D3",
+    "period": "P4",
+    "group": "G1"
+  },
+  {
+    "class": "C20",
+    "subject": "S3",
+    "teacher": "T008",
+    "room": "R_ADD_GENERAL_04",
+    "day": "D3",
+    "period": "P4",
+    "group": "G2"
+  },
+  {
+    "class": "C20",
+    "subject": "S3",
+    "teacher": "T014",
+    "room": "R18",
+    "day": "D5",
+    "period": "P4",
+    "group": "G1"
+  },
+  {
+    "class": "C20",
+    "subject": "S3",
+    "teacher": "T032",
+    "room": "R01",
+    "day": "D5",
+    "period": "P4",
+    "group": "G2"
+  },
+  {
+    "class": "C20",
+    "subject": "S4",
+    "teacher": "T040",
+    "room": "R16",
+    "day": "D2",
+    "period": "P5"
+  },
+  {
+    "class": "C20",
+    "subject": "S4",
+    "teacher": "T022",
+    "room": "R06",
+    "day": "D3",
+    "period": "P5"
+  },
+  {
+    "class": "C20",
+    "subject": "S4",
+    "teacher": "T040",
+    "room": "R19",
+    "day": "D5",
+    "period": "P6"
+  },
+  {
+    "class": "C20",
+    "subject": "S5",
+    "teacher": "T036",
+    "room": "R16",
+    "day": "D4",
+    "period": "P2"
+  },
+  {
+    "class": "C20",
+    "subject": "S5",
+    "teacher": "T044",
+    "room": "R15",
+    "day": "D4",
+    "period": "P7"
+  },
+  {
+    "class": "C20",
+    "subject": "S6",
+    "teacher": "T021",
+    "room": "R01",
+    "day": "D3",
+    "period": "P7"
+  },
+  {
+    "class": "C20",
+    "subject": "S6",
+    "teacher": "T013",
+    "room": "R09",
+    "day": "D4",
+    "period": "P5"
+  },
+  {
+    "class": "C20",
+    "subject": "S7",
+    "teacher": "T019",
+    "room": "R11",
+    "day": "D2",
+    "period": "P3"
+  },
+  {
+    "class": "C20",
+    "subject": "S7",
+    "teacher": "T011",
+    "room": "R07",
+    "day": "D2",
+    "period": "P4"
+  },
+  {
+    "class": "C20",
+    "subject": "S8",
+    "teacher": "T026",
+    "room": "R_ADD_GENERAL_04",
+    "day": "D2",
+    "period": "P6"
+  },
+  {
+    "class": "C20",
+    "subject": "S8",
+    "teacher": "T017",
+    "room": "R11",
+    "day": "D5",
+    "period": "P3"
+  },
+  {
+    "class": "C20",
+    "subject": "S9",
+    "teacher": "T007",
+    "room": "R20",
+    "day": "D1",
+    "period": "P5"
+  },
+  {
+    "class": "C20",
+    "subject": "S9",
+    "teacher": "T031",
+    "room": "R_ADD_GENERAL_02",
+    "day": "D4",
+    "period": "P4"
+  },
+  {
+    "class": "C20",
+    "subject": "S10",
+    "teacher": "T050",
+    "room": "R_ADD_GENERAL_01",
+    "day": "D4",
+    "period": "P6"
+  },
+  {
+    "class": "C20",
+    "subject": "S10",
+    "teacher": "T030",
+    "room": "R07",
+    "day": "D5",
+    "period": "P1"
+  },
+  {
+    "class": "C20",
+    "subject": "S11",
+    "teacher": "T001",
+    "room": "R05",
+    "day": "D1",
+    "period": "P1"
+  },
+  {
+    "class": "C20",
+    "subject": "S11",
+    "teacher": "T049",
+    "room": "R05",
+    "day": "D1",
+    "period": "P3"
+  },
+  {
+    "class": "C20",
+    "subject": "S11",
+    "teacher": "T012",
+    "room": "R08",
+    "day": "D5",
+    "period": "P5"
+  },
+  {
+    "class": "C20",
+    "subject": "S12",
+    "teacher": "T049",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D2",
+    "period": "P7",
+    "group": "G1"
+  },
+  {
+    "class": "C20",
+    "subject": "S12",
+    "teacher": "T006",
+    "room": "R18",
+    "day": "D2",
+    "period": "P7",
+    "group": "G2"
+  },
+  {
+    "class": "C20",
+    "subject": "S12",
+    "teacher": "T020",
+    "room": "R13",
+    "day": "D3",
+    "period": "P6",
+    "group": "G1"
+  },
+  {
+    "class": "C20",
+    "subject": "S12",
+    "teacher": "T009",
+    "room": "R_ADD_COMPUTERS_03",
+    "day": "D3",
+    "period": "P6",
+    "group": "G2"
+  },
+  {
+    "class": "C21",
+    "subject": "S1",
+    "teacher": "T016",
+    "room": "R03",
+    "day": "D2",
+    "period": "P5"
+  },
+  {
+    "class": "C21",
+    "subject": "S1",
+    "teacher": "T059",
+    "room": "R_ADD_GENERAL_03",
+    "day": "D3",
+    "period": "P3"
+  },
+  {
+    "class": "C21",
+    "subject": "S1",
+    "teacher": "T045",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D4",
+    "period": "P2"
+  },
+  {
+    "class": "C21",
+    "subject": "S1",
+    "teacher": "T024",
+    "room": "R13",
+    "day": "D4",
+    "period": "P5"
+  },
+  {
+    "class": "C21",
+    "subject": "S1",
+    "teacher": "T063",
+    "room": "R24",
+    "day": "D5",
+    "period": "P4"
+  },
+  {
+    "class": "C21",
+    "subject": "S2",
+    "teacher": "T033",
+    "room": "R14",
+    "day": "D1",
+    "period": "P2"
+  },
+  {
+    "class": "C21",
+    "subject": "S2",
+    "teacher": "T014",
+    "room": "R14",
+    "day": "D2",
+    "period": "P4"
+  },
+  {
+    "class": "C21",
+    "subject": "S3",
+    "teacher": "T052",
+    "room": "R23",
+    "day": "D1",
+    "period": "P4",
+    "group": "G1"
+  },
+  {
+    "class": "C21",
+    "subject": "S3",
+    "teacher": "T029",
+    "room": "R13",
+    "day": "D1",
+    "period": "P4",
+    "group": "G2"
+  },
+  {
+    "class": "C21",
+    "subject": "S3",
+    "teacher": "T037",
+    "room": "R_ADD_GENERAL_03",
+    "day": "D1",
+    "period": "P6",
+    "group": "G1"
+  },
+  {
+    "class": "C21",
+    "subject": "S3",
+    "teacher": "T032",
+    "room": "R17",
+    "day": "D1",
+    "period": "P6",
+    "group": "G2"
+  },
+  {
+    "class": "C21",
+    "subject": "S3",
+    "teacher": "T052",
+    "room": "R01",
+    "day": "D2",
+    "period": "P3",
+    "group": "G1"
+  },
+  {
+    "class": "C21",
+    "subject": "S3",
+    "teacher": "T008",
+    "room": "R07",
+    "day": "D2",
+    "period": "P3",
+    "group": "G2"
+  },
+  {
+    "class": "C21",
+    "subject": "S4",
+    "teacher": "T022",
+    "room": "R20",
+    "day": "D2",
+    "period": "P6"
+  },
+  {
+    "class": "C21",
+    "subject": "S4",
+    "teacher": "T071",
+    "room": "R19",
+    "day": "D3",
+    "period": "P4"
+  },
+  {
+    "class": "C21",
+    "subject": "S4",
+    "teacher": "T005",
+    "room": "R15",
+    "day": "D4",
+    "period": "P3"
+  },
+  {
+    "class": "C21",
+    "subject": "S5",
+    "teacher": "T025",
+    "room": "R01",
+    "day": "D3",
+    "period": "P1"
+  },
+  {
+    "class": "C21",
+    "subject": "S5",
+    "teacher": "T047",
+    "room": "R01",
+    "day": "D4",
+    "period": "P7"
+  },
+  {
+    "class": "C21",
+    "subject": "S6",
+    "teacher": "T047",
+    "room": "R19",
+    "day": "D3",
+    "period": "P6"
+  },
+  {
+    "class": "C21",
+    "subject": "S6",
+    "teacher": "T019",
+    "room": "R15",
+    "day": "D5",
+    "period": "P6"
+  },
+  {
+    "class": "C21",
+    "subject": "S7",
+    "teacher": "T021",
+    "room": "R01",
+    "day": "D3",
+    "period": "P2"
+  },
+  {
+    "class": "C21",
+    "subject": "S7",
+    "teacher": "T015",
+    "room": "R_ADD_COMPUTERS_02",
+    "day": "D3",
+    "period": "P5"
+  },
+  {
+    "class": "C21",
+    "subject": "S8",
+    "teacher": "T026",
+    "room": "R09",
+    "day": "D4",
+    "period": "P4"
+  },
+  {
+    "class": "C21",
+    "subject": "S8",
+    "teacher": "T015",
+    "room": "R01",
+    "day": "D5",
+    "period": "P3"
+  },
+  {
+    "class": "C21",
+    "subject": "S9",
+    "teacher": "T039",
+    "room": "R_ADD_GENERAL_03",
+    "day": "D2",
+    "period": "P2"
+  },
+  {
+    "class": "C21",
+    "subject": "S9",
+    "teacher": "T007",
+    "room": "R24",
+    "day": "D5",
+    "period": "P5"
+  },
+  {
+    "class": "C21",
+    "subject": "S10",
+    "teacher": "T067",
+    "room": "R23",
+    "day": "D1",
+    "period": "P3"
+  },
+  {
+    "class": "C21",
+    "subject": "S10",
+    "teacher": "T010",
+    "room": "R11",
+    "day": "D1",
+    "period": "P5"
+  },
+  {
+    "class": "C21",
+    "subject": "S11",
+    "teacher": "T009",
+    "room": "R08",
+    "day": "D1",
+    "period": "P1"
+  },
+  {
+    "class": "C21",
+    "subject": "S11",
+    "teacher": "T009",
+    "room": "R05",
+    "day": "D4",
+    "period": "P6"
+  },
+  {
+    "class": "C21",
+    "subject": "S11",
+    "teacher": "T046",
+    "room": "R21",
+    "day": "D5",
+    "period": "P7"
+  },
+  {
+    "class": "C21",
+    "subject": "S12",
+    "teacher": "T059",
+    "room": "R_ADD_COMPUTERS_04",
+    "day": "D2",
+    "period": "P1",
+    "group": "G1"
+  },
+  {
+    "class": "C21",
+    "subject": "S12",
+    "teacher": "T009",
+    "room": "R04",
+    "day": "D2",
+    "period": "P1",
+    "group": "G2"
+  },
+  {
+    "class": "C21",
+    "subject": "S12",
+    "teacher": "T059",
+    "room": "R13",
+    "day": "D5",
+    "period": "P2",
+    "group": "G1"
+  },
+  {
+    "class": "C21",
+    "subject": "S12",
+    "teacher": "T053",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D5",
+    "period": "P2",
+    "group": "G2"
+  },
+  {
+    "class": "C22",
+    "subject": "S1",
+    "teacher": "T020",
+    "room": "R24",
+    "day": "D1",
+    "period": "P3"
+  },
+  {
+    "class": "C22",
+    "subject": "S1",
+    "teacher": "T045",
+    "room": "R24",
+    "day": "D2",
+    "period": "P4"
+  },
+  {
+    "class": "C22",
+    "subject": "S1",
+    "teacher": "T024",
+    "room": "R03",
+    "day": "D3",
+    "period": "P1"
+  },
+  {
+    "class": "C22",
+    "subject": "S1",
+    "teacher": "T045",
+    "room": "R_ADD_GENERAL_01",
+    "day": "D3",
+    "period": "P2"
+  },
+  {
+    "class": "C22",
+    "subject": "S1",
+    "teacher": "T006",
+    "room": "R16",
+    "day": "D4",
+    "period": "P5"
+  },
+  {
+    "class": "C22",
+    "subject": "S2",
+    "teacher": "T016",
+    "room": "R02",
+    "day": "D2",
+    "period": "P3"
+  },
+  {
+    "class": "C22",
+    "subject": "S2",
+    "teacher": "T014",
+    "room": "R17",
+    "day": "D3",
+    "period": "P4"
+  },
+  {
+    "class": "C22",
+    "subject": "S3",
+    "teacher": "T028",
+    "room": "R11",
+    "day": "D1",
+    "period": "P1",
+    "group": "G1"
+  },
+  {
+    "class": "C22",
+    "subject": "S3",
+    "teacher": "T057",
+    "room": "R02",
+    "day": "D1",
+    "period": "P1",
+    "group": "G2"
+  },
+  {
+    "class": "C22",
+    "subject": "S3",
+    "teacher": "T008",
+    "room": "R02",
+    "day": "D2",
+    "period": "P1",
+    "group": "G1"
+  },
+  {
+    "class": "C22",
+    "subject": "S3",
+    "teacher": "T028",
+    "room": "R17",
+    "day": "D2",
+    "period": "P1",
+    "group": "G2"
+  },
+  {
+    "class": "C22",
+    "subject": "S3",
+    "teacher": "T052",
+    "room": "R_ADD_GENERAL_03",
+    "day": "D5",
+    "period": "P3",
+    "group": "G1"
+  },
+  {
+    "class": "C22",
+    "subject": "S3",
+    "teacher": "T068",
+    "room": "R02",
+    "day": "D5",
+    "period": "P3",
+    "group": "G2"
+  },
+  {
+    "class": "C22",
+    "subject": "S4",
+    "teacher": "T035",
+    "room": "R09",
+    "day": "D3",
+    "period": "P6"
+  },
+  {
+    "class": "C22",
+    "subject": "S4",
+    "teacher": "T035",
+    "room": "R01",
+    "day": "D4",
+    "period": "P2"
+  },
+  {
+    "class": "C22",
+    "subject": "S4",
+    "teacher": "T028",
+    "room": "R09",
+    "day": "D4",
+    "period": "P3"
+  },
+  {
+    "class": "C22",
+    "subject": "S5",
+    "teacher": "T013",
+    "room": "R01",
+    "day": "D1",
+    "period": "P4"
+  },
+  {
+    "class": "C22",
+    "subject": "S5",
+    "teacher": "T004",
+    "room": "R09",
+    "day": "D1",
+    "period": "P6"
+  },
+  {
+    "class": "C22",
+    "subject": "S6",
+    "teacher": "T023",
+    "room": "R16",
+    "day": "D5",
+    "period": "P5"
+  },
+  {
+    "class": "C22",
+    "subject": "S6",
+    "teacher": "T047",
+    "room": "R06",
+    "day": "D5",
+    "period": "P7"
+  },
+  {
+    "class": "C22",
+    "subject": "S7",
+    "teacher": "T015",
+    "room": "R17",
+    "day": "D1",
+    "period": "P2"
+  },
+  {
+    "class": "C22",
+    "subject": "S7",
+    "teacher": "T017",
+    "room": "R_ADD_GENERAL_03",
+    "day": "D3",
+    "period": "P5"
+  },
+  {
+    "class": "C22",
+    "subject": "S8",
+    "teacher": "T017",
+    "room": "R02",
+    "day": "D2",
+    "period": "P5"
+  },
+  {
+    "class": "C22",
+    "subject": "S8",
+    "teacher": "T007",
+    "room": "R_ADD_GENERAL_03",
+    "day": "D4",
+    "period": "P4"
+  },
+  {
+    "class": "C22",
+    "subject": "S9",
+    "teacher": "T027",
+    "room": "R06",
+    "day": "D2",
+    "period": "P2"
+  },
+  {
+    "class": "C22",
+    "subject": "S9",
+    "teacher": "T007",
+    "room": "R_ADD_GENERAL_03",
+    "day": "D5",
+    "period": "P2"
+  },
+  {
+    "class": "C22",
+    "subject": "S10",
+    "teacher": "T001",
+    "room": "R_ADD_COMPUTERS_02",
+    "day": "D3",
+    "period": "P3"
+  },
+  {
+    "class": "C22",
+    "subject": "S10",
+    "teacher": "T042",
+    "room": "R02",
+    "day": "D4",
+    "period": "P6"
+  },
+  {
+    "class": "C22",
+    "subject": "S11",
+    "teacher": "T060",
+    "room": "R05",
+    "day": "D1",
+    "period": "P5"
+  },
+  {
+    "class": "C22",
+    "subject": "S11",
+    "teacher": "T069",
+    "room": "R08",
+    "day": "D5",
+    "period": "P4"
+  },
+  {
+    "class": "C22",
+    "subject": "S11",
+    "teacher": "T042",
+    "room": "R05",
+    "day": "D5",
+    "period": "P6"
+  },
+  {
+    "class": "C22",
+    "subject": "S12",
+    "teacher": "T070",
+    "room": "R18",
+    "day": "D2",
+    "period": "P6",
+    "group": "G1"
+  },
+  {
+    "class": "C22",
+    "subject": "S12",
+    "teacher": "T060",
+    "room": "R_ADD_COMPUTERS_02",
+    "day": "D2",
+    "period": "P6",
+    "group": "G2"
+  },
+  {
+    "class": "C22",
+    "subject": "S12",
+    "teacher": "T006",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D4",
+    "period": "P7",
+    "group": "G1"
+  },
+  {
+    "class": "C22",
+    "subject": "S12",
+    "teacher": "T053",
+    "room": "R_ADD_COMPUTERS_03",
+    "day": "D4",
+    "period": "P7",
+    "group": "G2"
+  },
+  {
+    "class": "C23",
+    "subject": "S1",
+    "teacher": "T051",
+    "room": "R02",
+    "day": "D2",
+    "period": "P2"
+  },
+  {
+    "class": "C23",
+    "subject": "S1",
+    "teacher": "T024",
+    "room": "R24",
+    "day": "D3",
+    "period": "P2"
+  },
+  {
+    "class": "C23",
+    "subject": "S1",
+    "teacher": "T070",
+    "room": "R01",
+    "day": "D3",
+    "period": "P4"
+  },
+  {
+    "class": "C23",
+    "subject": "S1",
+    "teacher": "T070",
+    "room": "R13",
+    "day": "D4",
+    "period": "P3"
+  },
+  {
+    "class": "C23",
+    "subject": "S1",
+    "teacher": "T066",
+    "room": "R14",
+    "day": "D4",
+    "period": "P6"
+  },
+  {
+    "class": "C23",
+    "subject": "S2",
+    "teacher": "T072",
+    "room": "R24",
+    "day": "D1",
+    "period": "P5"
+  },
+  {
+    "class": "C23",
+    "subject": "S2",
+    "teacher": "T016",
+    "room": "R_ADD_COMPUTERS_02",
+    "day": "D5",
+    "period": "P4"
+  },
+  {
+    "class": "C23",
+    "subject": "S3",
+    "teacher": "T032",
+    "room": "R09",
+    "day": "D1",
+    "period": "P2",
+    "group": "G1"
+  },
+  {
+    "class": "C23",
+    "subject": "S3",
+    "teacher": "T072",
+    "room": "R10",
+    "day": "D1",
+    "period": "P2",
+    "group": "G2"
+  },
+  {
+    "class": "C23",
+    "subject": "S3",
+    "teacher": "T037",
+    "room": "R_ADD_GENERAL_01",
+    "day": "D3",
+    "period": "P3",
+    "group": "G1"
+  },
+  {
+    "class": "C23",
+    "subject": "S3",
+    "teacher": "T028",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D3",
+    "period": "P3",
+    "group": "G2"
+  },
+  {
+    "class": "C23",
+    "subject": "S3",
+    "teacher": "T028",
+    "room": "R12",
+    "day": "D3",
+    "period": "P5",
+    "group": "G1"
+  },
+  {
+    "class": "C23",
+    "subject": "S3",
+    "teacher": "T008",
+    "room": "R02",
+    "day": "D3",
+    "period": "P5",
+    "group": "G2"
+  },
+  {
+    "class": "C23",
+    "subject": "S4",
+    "teacher": "T068",
+    "room": "R06",
+    "day": "D3",
+    "period": "P6"
+  },
+  {
+    "class": "C23",
+    "subject": "S4",
+    "teacher": "T052",
+    "room": "R20",
+    "day": "D3",
+    "period": "P7"
+  },
+  {
+    "class": "C23",
+    "subject": "S4",
+    "teacher": "T068",
+    "room": "R15",
+    "day": "D5",
+    "period": "P2"
+  },
+  {
+    "class": "C23",
+    "subject": "S5",
+    "teacher": "T035",
+    "room": "R20",
+    "day": "D1",
+    "period": "P7"
+  },
+  {
+    "class": "C23",
+    "subject": "S5",
+    "teacher": "T002",
+    "room": "R01",
+    "day": "D5",
+    "period": "P7"
+  },
+  {
+    "class": "C23",
+    "subject": "S6",
+    "teacher": "T023",
+    "room": "R16",
+    "day": "D2",
+    "period": "P6"
+  },
+  {
+    "class": "C23",
+    "subject": "S6",
+    "teacher": "T036",
+    "room": "R09",
+    "day": "D5",
+    "period": "P5"
+  },
+  {
+    "class": "C23",
+    "subject": "S7",
+    "teacher": "T064",
+    "room": "R19",
+    "day": "D4",
+    "period": "P2"
+  },
+  {
+    "class": "C23",
+    "subject": "S7",
+    "teacher": "T023",
+    "room": "R07",
+    "day": "D4",
+    "period": "P4"
+  },
+  {
+    "class": "C23",
+    "subject": "S8",
+    "teacher": "T017",
+    "room": "R09",
+    "day": "D1",
+    "period": "P4"
+  },
+  {
+    "class": "C23",
+    "subject": "S8",
+    "teacher": "T056",
+    "room": "R_ADD_COMPUTERS_04",
+    "day": "D2",
+    "period": "P3"
+  },
+  {
+    "class": "C23",
+    "subject": "S9",
+    "teacher": "T030",
+    "room": "R19",
+    "day": "D1",
+    "period": "P3"
+  },
+  {
+    "class": "C23",
+    "subject": "S9",
+    "teacher": "T027",
+    "room": "R03",
+    "day": "D2",
+    "period": "P1"
+  },
+  {
+    "class": "C23",
+    "subject": "S10",
+    "teacher": "T061",
+    "room": "R15",
+    "day": "D1",
+    "period": "P6"
+  },
+  {
+    "class": "C23",
+    "subject": "S10",
+    "teacher": "T062",
+    "room": "R_ADD_GENERAL_01",
+    "day": "D5",
+    "period": "P3"
+  },
+  {
+    "class": "C23",
+    "subject": "S11",
+    "teacher": "T012",
+    "room": "R21",
+    "day": "D2",
+    "period": "P5"
+  },
+  {
+    "class": "C23",
+    "subject": "S11",
+    "teacher": "T054",
+    "room": "R05",
+    "day": "D4",
+    "period": "P5"
+  },
+  {
+    "class": "C23",
+    "subject": "S11",
+    "teacher": "T001",
+    "room": "R08",
+    "day": "D5",
+    "period": "P6"
+  },
+  {
+    "class": "C23",
+    "subject": "S12",
+    "teacher": "T046",
+    "room": "R13",
+    "day": "D2",
+    "period": "P4",
+    "group": "G1"
+  },
+  {
+    "class": "C23",
+    "subject": "S12",
+    "teacher": "T070",
+    "room": "R18",
+    "day": "D2",
+    "period": "P4",
+    "group": "G2"
+  },
+  {
+    "class": "C23",
+    "subject": "S12",
+    "teacher": "T069",
+    "room": "R13",
+    "day": "D4",
+    "period": "P1",
+    "group": "G1"
+  },
+  {
+    "class": "C23",
+    "subject": "S12",
+    "teacher": "T065",
+    "room": "R04",
+    "day": "D4",
+    "period": "P1",
+    "group": "G2"
+  },
+  {
+    "class": "C24",
+    "subject": "S1",
+    "teacher": "T059",
+    "room": "R_ADD_GENERAL_02",
+    "day": "D1",
+    "period": "P2"
+  },
+  {
+    "class": "C24",
+    "subject": "S1",
+    "teacher": "T053",
+    "room": "R15",
+    "day": "D2",
+    "period": "P2"
+  },
+  {
+    "class": "C24",
+    "subject": "S1",
+    "teacher": "T006",
+    "room": "R14",
+    "day": "D3",
+    "period": "P3"
+  },
+  {
+    "class": "C24",
+    "subject": "S1",
+    "teacher": "T051",
+    "room": "R08",
+    "day": "D3",
+    "period": "P5"
+  },
+  {
+    "class": "C24",
+    "subject": "S1",
+    "teacher": "T045",
+    "room": "R21",
+    "day": "D5",
+    "period": "P3"
+  },
+  {
+    "class": "C24",
+    "subject": "S2",
+    "teacher": "T014",
+    "room": "R_ADD_GENERAL_03",
+    "day": "D2",
+    "period": "P3"
+  },
+  {
+    "class": "C24",
+    "subject": "S2",
+    "teacher": "T051",
+    "room": "R23",
+    "day": "D4",
+    "period": "P1"
+  },
+  {
+    "class": "C24",
+    "subject": "S3",
+    "teacher": "T014",
+    "room": "R02",
+    "day": "D1",
+    "period": "P7",
+    "group": "G1"
+  },
+  {
+    "class": "C24",
+    "subject": "S3",
+    "teacher": "T032",
+    "room": "R03",
+    "day": "D1",
+    "period": "P7",
+    "group": "G2"
+  },
+  {
+    "class": "C24",
+    "subject": "S3",
+    "teacher": "T057",
+    "room": "R23",
+    "day": "D2",
+    "period": "P5",
+    "group": "G1"
+  },
+  {
+    "class": "C24",
+    "subject": "S3",
+    "teacher": "T008",
+    "room": "R_ADD_GENERAL_03",
+    "day": "D2",
+    "period": "P5",
+    "group": "G2"
+  },
+  {
+    "class": "C24",
+    "subject": "S3",
+    "teacher": "T072",
+    "room": "R_ADD_COMPUTERS_04",
+    "day": "D4",
+    "period": "P5",
+    "group": "G1"
+  },
+  {
+    "class": "C24",
+    "subject": "S3",
+    "teacher": "T068",
+    "room": "R_ADD_COMPUTERS_02",
+    "day": "D4",
+    "period": "P5",
+    "group": "G2"
+  },
+  {
+    "class": "C24",
+    "subject": "S4",
+    "teacher": "T025",
+    "room": "R20",
+    "day": "D2",
+    "period": "P1"
+  },
+  {
+    "class": "C24",
+    "subject": "S4",
+    "teacher": "T025",
+    "room": "R19",
+    "day": "D4",
+    "period": "P6"
+  },
+  {
+    "class": "C24",
+    "subject": "S4",
+    "teacher": "T022",
+    "room": "R01",
+    "day": "D5",
+    "period": "P5"
+  },
+  {
+    "class": "C24",
+    "subject": "S5",
+    "teacher": "T013",
+    "room": "R16",
+    "day": "D1",
+    "period": "P5"
+  },
+  {
+    "class": "C24",
+    "subject": "S5",
+    "teacher": "T025",
+    "room": "R09",
+    "day": "D5",
+    "period": "P7"
+  },
+  {
+    "class": "C24",
+    "subject": "S6",
+    "teacher": "T036",
+    "room": "R15",
+    "day": "D2",
+    "period": "P4"
+  },
+  {
+    "class": "C24",
+    "subject": "S6",
+    "teacher": "T036",
+    "room": "R10",
+    "day": "D2",
+    "period": "P6"
+  },
+  {
+    "class": "C24",
+    "subject": "S7",
+    "teacher": "T043",
+    "room": "R20",
+    "day": "D4",
+    "period": "P2"
+  },
+  {
+    "class": "C24",
+    "subject": "S7",
+    "teacher": "T017",
+    "room": "R07",
+    "day": "D5",
+    "period": "P4"
+  },
+  {
+    "class": "C24",
+    "subject": "S8",
+    "teacher": "T015",
+    "room": "R_ADD_COMPUTERS_03",
+    "day": "D1",
+    "period": "P6"
+  },
+  {
+    "class": "C24",
+    "subject": "S8",
+    "teacher": "T041",
+    "room": "R02",
+    "day": "D5",
+    "period": "P6"
+  },
+  {
+    "class": "C24",
+    "subject": "S9",
+    "teacher": "T010",
+    "room": "R_ADD_GENERAL_03",
+    "day": "D3",
+    "period": "P2"
+  },
+  {
+    "class": "C24",
+    "subject": "S9",
+    "teacher": "T003",
+    "room": "R03",
+    "day": "D3",
+    "period": "P7"
+  },
+  {
+    "class": "C24",
+    "subject": "S10",
+    "teacher": "T062",
+    "room": "R_ADD_GENERAL_01",
+    "day": "D1",
+    "period": "P4"
+  },
+  {
+    "class": "C24",
+    "subject": "S10",
+    "teacher": "T010",
+    "room": "R22",
+    "day": "D3",
+    "period": "P4"
+  },
+  {
+    "class": "C24",
+    "subject": "S11",
+    "teacher": "T009",
+    "room": "R12",
+    "day": "D1",
+    "period": "P3"
+  },
+  {
+    "class": "C24",
+    "subject": "S11",
+    "teacher": "T069",
+    "room": "R05",
+    "day": "D3",
+    "period": "P6"
+  },
+  {
+    "class": "C24",
+    "subject": "S11",
+    "teacher": "T058",
+    "room": "R08",
+    "day": "D4",
+    "period": "P4"
+  },
+  {
+    "class": "C24",
+    "subject": "S12",
+    "teacher": "T065",
+    "room": "R_ADD_COMPUTERS_01",
+    "day": "D4",
+    "period": "P3",
+    "group": "G1"
+  },
+  {
+    "class": "C24",
+    "subject": "S12",
+    "teacher": "T063",
+    "room": "R_ADD_COMPUTERS_02",
+    "day": "D4",
+    "period": "P3",
+    "group": "G2"
+  },
+  {
+    "class": "C24",
+    "subject": "S12",
+    "teacher": "T063",
+    "room": "R_ADD_COMPUTERS_04",
+    "day": "D5",
+    "period": "P2",
+    "group": "G1"
+  },
+  {
+    "class": "C24",
+    "subject": "S12",
+    "teacher": "T070",
+    "room": "R04",
+    "day": "D5",
+    "period": "P2",
+    "group": "G2"
+  }
+]

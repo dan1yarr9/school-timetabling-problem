@@ -1,0 +1,491 @@
+﻿class_id,subject,label,day,period,cell,marked_special
+7а,math,матем,D1,P1,C144,False
+7б,pe,дене,D1,P1,D144,False
+7в,math,матем,D1,P1,E144,False
+8а,chemistry,химия,D1,P1,F144,False
+8б,russian,орыс т,D1,P1,G144,False
+8в,english,ағыл,D1,P1,H144,False
+9а,math,матем,D1,P1,I144,False
+9б,geography,геогр,D1,P1,J144,False
+9в,math,матем,D1,P1,K144,False
+10а,history,тарих,D1,P1,L144,False
+10б,chemistry,химия,D1,P1,M144,False
+10в,physics,физика,D1,P1,N144,False
+11а,kazakh,қазақ т,D1,P1,O144,False
+11б,history,тарих,D1,P1,P144,False
+11в,military,БӘД,D1,P1,Q144,False
+7а,history,тарих,D1,P2,C145,False
+7б,russian,орыс т,D1,P2,D145,False
+7в,pe,дене,D1,P2,E145,False
+8а,math,матем,D1,P2,F145,False
+8б,kazakh,қазақ т,D1,P2,G145,False
+8в,pe,дене,D1,P2,H145,False
+9а,physics,физика,D1,P2,I145,False
+9б,english,ағыл,D1,P2,J145,False
+9в,biology,биол,D1,P2,K145,False
+10а,english,ағыл,D1,P2,L145,False
+10б,kazakh,қазақ т,D1,P2,M145,False
+10в,math,матем,D1,P2,N145,False
+11а,geography,геогр,D1,P2,O145,False
+11б,physics,физика,D1,P2,P145,False
+11в,history,тарих,D1,P2,Q145,False
+7а,english,ағылш,D1,P3,C146,False
+7б,history,тарих,D1,P3,D146,False
+7в,chemistry,химия,D1,P3,E146,False
+8а,kazakh,қазақ т,D1,P3,F146,False
+8б,pe,дене,D1,P3,G146,False
+8в,geography,геогр,D1,P3,H146,False
+9а,russian,орыс т,D1,P3,I146,False
+9б,history,тарих,D1,P3,J146,False
+9в,pe,дене,D1,P3,K146,False
+10а,physics,физика,D1,P3,L146,False
+10б,physics,физика,D1,P3,M146,False
+10в,kazakh,қазақ т,D1,P3,N146,False
+11а,chemistry,химия,D1,P3,O146,False
+11б,math,матем,D1,P3,P146,False
+11в,math,матем,D1,P3,Q146,False
+7а,pe,дене,D1,P4,C147,False
+7б,math,матем,D1,P4,D147,False
+7в,english,ағыл,D1,P4,E147,False
+8а,pe,дене,D1,P4,F147,False
+8б,math,матем,D1,P4,G147,False
+8в,physics,физика,D1,P4,H147,False
+9а,chemistry,химия,D1,P4,I147,False
+9б,physics,физика,D1,P4,J147,False
+9в,kazakh,қазақ т,D1,P4,K147,False
+10а,kazakh,қазақ т,D1,P4,L147,False
+10б,russian,орыс т,D1,P4,M147,False
+10в,russian,орыс т,D1,P4,N147,False
+11а,history,тарих,D1,P4,O147,False
+11б,geography,геогр,D1,P4,P147,False
+11в,kazakh,қазақ т,D1,P4,Q147,False
+7а,kazakh,қазақ т,D1,P5,C148,False
+7б,kazakh,қазақ т,D1,P5,D148,False
+7в,history,тарих,D1,P5,E148,False
+8а,english,ағылш,D1,P5,F148,False
+8б,chemistry,химия,D1,P5,G148,False
+8в,kazakh,қазақ т,D1,P5,H148,False
+9а,pe,дене,D1,P5,I148,False
+9б,math,матем,D1,P5,J148,False
+9в,geography,геогр,D1,P5,K148,False
+10а,russian,орыс т,D1,P5,L148,False
+10б,math,матем,D1,P5,M148,False
+10в,pe,дене,D1,P5,N148,False
+11а,english,ағылш,D1,P5,O148,False
+11б,russian,орыс т,D1,P5,P148,False
+11в,physics,физика,D1,P5,Q148,False
+7а,chemistry,химия,D1,P6,C149,False
+7б,chemistry,химия,D1,P6,D149,False
+7в,kazakh,қазақ т,D1,P6,E149,False
+8а,geography,геогр,D1,P6,F149,False
+8б,english,ағыл,D1,P6,G149,False
+8в,math,матем,D1,P6,H149,False
+9а,kazakh,қазақ т,D1,P6,I149,False
+9б,pe,дене,D1,P6,J149,False
+9в,russian,орыс т,D1,P6,K149,False
+10а,history,тарих,D1,P6,L149,False
+10б,biology,биолог,D1,P6,M149,False
+10в,law,құқық,D1,P6,N149,False
+11а,russian,орыс т,D1,P6,O149,False
+11б,kazakh,қазақ т,D1,P6,P149,False
+11в,biology,биолог,D1,P6,Q149,False
+7а,safety,ЗжТ/ЖК,D1,P7,C150,False
+8в,safety,ЗжТ/ЖК,D1,P7,H150,False
+7а,biology,биолог,D2,P1,C151,False
+7б,english,ағылш,D2,P1,D151,False
+7в,russian,орыс т,D2,P1,E151,False
+8а,math,матем,D2,P1,F151,False
+8б,math,матем,D2,P1,G151,False
+8в,math,матем,D2,P1,H151,False
+9а,history,тарих,D2,P1,I151,False
+9б,biology,биолог,D2,P1,J151,False
+9в,history,тарих,D2,P1,K151,False
+10а,chemistry,химия,D2,P1,L151,False
+10б,informatics,информ,D2,P1,M151,False
+10в,geography,геогр,D2,P1,N151,False
+11а,pe,дене,D2,P1,O151,False
+11б,english,ағыл,D2,P1,P151,False
+11в,kazakh,қазақ т,D2,P1,Q151,False
+7а,kazakh,қазақ т,D2,P2,C152,False
+7б,physics,физика,D2,P2,D152,False
+7в,biology,биолог,D2,P2,E152,False
+8а,kazakh,қазақ т,D2,P2,F152,False
+8б,russian,орыс т,D2,P2,G152,False
+8в,pe,дене,D2,P2,H152,False
+9а,biology,биолог,D2,P2,I152,False
+9б,chemistry,химия,D2,P2,J152,False
+9в,math,матем,D2,P2,K152,False
+10а,history,тарих,D2,P2,L152,False
+10б,math,матем,D2,P2,M152,False
+10в,math,матем,D2,P2,N152,False
+11а,history,тарих,D2,P2,O152,False
+11б,informatics,инфор,D2,P2,P152,False
+11в,english,ағыл,D2,P2,Q152,False
+7а,russian,орыс т,D2,P3,C153,False
+7б,math,матем,D2,P3,D153,False
+7в,math,матем,D2,P3,E153,False
+8а,history,тарих,D2,P3,F153,False
+8б,pe,дене,D2,P3,G153,False
+8в,kazakh,қазақ т,D2,P3,H153,False
+9а,kazakh,қазақ т,D2,P3,I153,False
+9б,math,матем,D2,P3,J153,False
+9в,chemistry,химия,D2,P3,K153,False
+10а,geography,геогр,D2,P3,L153,False
+10б,physics,физика,D2,P3,M153,False
+10в,english,ағылш,D2,P3,N153,False
+11а,russian,орыс т,D2,P3,O153,False
+11б,chemistry,химия,D2,P3,P153,False
+11в,math,матем,D2,P3,Q153,False
+7а,math,матем,D2,P4,C154,False
+7б,geography,геогр,D2,P4,D154,False
+7в,kazakh,қазақ т,D2,P4,E154,False
+8а,pe,дене,D2,P4,F154,False
+8б,physics,физика,D2,P4,G154,False
+8в,russian,орыс т,D2,P4,H154,False
+9а,pe,дене,D2,P4,I154,False
+9б,kazakh,қазақ т,D2,P4,J154,False
+9в,physics,физика,D2,P4,K154,False
+10а,math,матем,D2,P4,L154,False
+10б,english,ағылш,D2,P4,M154,False
+10в,chemistry,химия,D2,P4,N154,False
+11а,math,матем,D2,P4,O154,False
+11б,math,матем,D2,P4,P154,False
+11в,history,тарих,D2,P4,Q154,False
+7а,physics,физика,D2,P5,C155,False
+7б,kazakh,қазақ т,D2,P5,D155,False
+7в,history,тарих,D2,P5,E155,False
+8а,russian,орыс т,D2,P5,F155,False
+8б,history,тарих,D2,P5,G155,False
+8в,history,тарих,D2,P5,H155,False
+9а,math,матем,D2,P5,I155,False
+9б,english,ағылш,D2,P5,J155,False
+9в,kazakh,қазақ т,D2,P5,K155,False
+10а,english,ағылш,D2,P5,L155,False
+10б,history,тарих,D2,P5,M155,False
+10в,biology,биолог,D2,P5,N155,False
+11а,physics,физика,D2,P5,O155,False
+11б,geography,геогр,D2,P5,P155,False
+11в,informatics,информ,D2,P5,Q155,False
+7а,history,тарих,D2,P6,C156,False
+7б,biology,биолог,D2,P6,D156,False
+7в,physics,физика,D2,P6,E156,False
+8а,physics,физика,D2,P6,F156,False
+8б,kazakh,қазақ т,D2,P6,G156,False
+8в,chemistry,химия,D2,P6,H156,False
+9а,english,ағылш,D2,P6,I156,False
+9б,history,тарих,D2,P6,J156,False
+9в,biology,биол,D2,P6,K156,False
+10а,kazakh,қазақ т,D2,P6,L156,False
+10б,pe,дене,D2,P6,M156,False
+10в,history,тарих,D2,P6,N156,False
+11а,english,ағылш,D2,P6,O156,False
+11б,pe,дене,D2,P6,P156,False
+11в,russian,орыс т,D2,P6,Q156,False
+7б,safety,ЗжТ/ЖК,D2,P7,D157,False
+7в,safety,ЗжТ/ЖК,D2,P7,E157,False
+8б,biology,биол(с),D2,P7,G157,True
+9а,history,тарих,D2,P7,I157,False
+9б,russian,орыс т,D2,P7,J157,False
+9в,english,ағылш,D2,P7,K157,False
+10а,pe,дене,D2,P7,L157,False
+10б,chemistry,химия,D2,P7,M157,False
+10в,math,матем(с),D2,P7,N157,True
+11а,kazakh,қазақ т,D2,P7,O157,False
+11б,kazakh,қазақ т,D2,P7,P157,False
+11в,pe,дене,D2,P7,Q157,False
+7а,math,матем,D3,P1,C158,False
+7б,pe,дене,D3,P1,D158,False
+7в,physics,физика,D3,P1,E158,False
+8а,biology,биолог,D3,P1,F158,False
+8б,math,матем,D3,P1,G158,False
+8в,physics,физика,D3,P1,H158,False
+9а,history,тарих,D3,P1,I158,False
+9б,biology,биолог,D3,P1,J158,False
+9в,english,ағылш,D3,P1,K158,False
+10а,history,тарих,D3,P1,L158,False
+10б,russian,орыс т,D3,P1,M158,False
+10в,kazakh,қазақ т,D3,P1,N158,False
+11а,biology,биолог,D3,P1,O158,False
+11б,military,БӘД,D3,P1,P158,False
+11в,informatics,информ,D3,P1,Q158,False
+7а,kazakh,қазақ т,D3,P2,C159,False
+7б,biology,биолог,D3,P2,D159,False
+7в,geography,геогр,D3,P2,E159,False
+8а,history,тарих,D3,P2,F159,False
+8б,english,ағыл,D3,P2,G159,False
+8в,biology,биолог,D3,P2,H159,False
+9а,russian,орыс т,D3,P2,I159,False
+9б,math,матем,D3,P2,J159,False
+9в,chemistry,химия,D3,P2,K159,False
+10а,biology,биол,D3,P2,L159,False
+10б,math,матем,D3,P2,M159,False
+10в,military,БӘД,D3,P2,N159,False
+11а,informatics,инфор,D3,P2,O159,False
+11б,russian,орыс т,D3,P2,P159,False
+11в,pe,дене,D3,P2,Q159,False
+7а,pe,дене,D3,P3,C160,False
+7б,math,матем,D3,P3,D160,False
+7в,math,матем,D3,P3,E160,False
+8а,english,ағылш,D3,P3,F160,False
+8б,physics,физика,D3,P3,G160,False
+8в,history,тарих,D3,P3,H160,False
+9а,kazakh,қазақ т,D3,P3,I160,False
+9б,russian,орыс т,D3,P3,J160,False
+9в,history,тарих,D3,P3,K160,False
+10а,math,матем,D3,P3,L160,False
+10б,geography,геогр,D3,P3,M160,False
+10в,math,матем,D3,P3,N160,False
+11а,history,тарих,D3,P3,O160,False
+11б,physics,физика,D3,P3,P160,False
+11в,chemistry,химия,D3,P3,Q160,False
+7а,chemistry,химия,D3,P4,C161,False
+7б,chemistry,химия,D3,P4,D161,False
+7в,history,тарих,D3,P4,E161,False
+8а,math,матем,D3,P4,F161,False
+8б,geography,геогр,D3,P4,G161,False
+8в,math,матем,D3,P4,H161,False
+9а,english,ағылш,D3,P4,I161,False
+9б,kazakh,қазақ т,D3,P4,J161,False
+9в,pe,дене,D3,P4,K161,False
+10а,russian,орыс т,D3,P4,L161,False
+10б,kazakh,қазақ т,D3,P4,M161,False
+10в,pe,дене,D3,P4,N161,False
+11а,physics,физика,D3,P4,O161,False
+11б,biology,биолог,D3,P4,P161,False
+11в,math,матем,D3,P4,Q161,False
+7а,english,ағылш,D3,P5,C162,False
+7б,history,тарих,D3,P5,D162,False
+7в,informatics,инфор,D3,P5,E162,False
+8а,russian,орыс т,D3,P5,F162,False
+8б,chemistry,химия,D3,P5,G162,False
+8в,kazakh,қазақ т,D3,P5,H162,False
+9а,math,матем,D3,P5,I162,False
+9б,technology,технол,D3,P5,J162,False
+9в,math,матем,D3,P5,K162,False
+10а,pe,дене,D3,P5,L162,False
+10б,biology,биолог,D3,P5,M162,False
+10в,physics,физика,D3,P5,N162,False
+11а,military,БӘД,D3,P5,O162,False
+11б,math,матем,D3,P5,P162,False
+11в,physics,физика,D3,P5,Q162,False
+7а,history,тарих,D3,P6,C163,False
+7б,english,ағылш,D3,P6,D163,False
+7в,chemistry,химия,D3,P6,E163,False
+8а,informatics,информ,D3,P6,F163,False
+8б,biology,биолог,D3,P6,G163,False
+8в,russian,орыс т,D3,P6,H163,False
+9а,technology,технолог,D3,P6,I163,False
+9б,pe,дене,D3,P6,J163,False
+9в,physics,физика,D3,P6,K163,False
+10а,kazakh,қазақ т,D3,P6,L163,False
+10б,physics,физика,D3,P6,M163,False
+10в,history,тарих,D3,P6,N163,False
+11а,math,матем,D3,P6,O163,False
+11б,history,тарих,D3,P6,P163,False
+11в,geography,геогр,D3,P6,Q163,False
+7б,biology,биолог(с),D3,P7,D164,True
+7в,english,ағыл,D3,P7,E164,False
+8б,history,тарих,D3,P7,G164,False
+9а,safety,ЗжТ/ЖК,D3,P7,I164,False
+9в,russian,орыс т,D3,P7,K164,False
+10а,history,тарих,D3,P7,L164,False
+10б,safety,ЗжТ/ЖК,D3,P7,M164,False
+10в,russian,орыс т,D3,P7,N164,False
+11а,kazakh,қазақ т,D3,P7,O164,False
+11в,math,матем(с),D3,P7,Q164,True
+7а,math,матем,D4,P1,C165,False
+7б,russian,орыс т,D4,P1,D165,False
+7в,biology,биолог,D4,P1,E165,False
+8а,history,тарих,D4,P1,F165,False
+8б,biology,биолог,D4,P1,G165,False
+8в,math,матем,D4,P1,H165,False
+9а,math,матем,D4,P1,I165,False
+9б,biology,биолог,D4,P1,J165,False
+9в,english,ағылш,D4,P1,K165,False
+10а,math,матем,D4,P1,L165,False
+10б,history,тарих,D4,P1,M165,False
+10в,informatics,инфор,D4,P1,N165,False
+11а,english,ағылш,D4,P1,O165,False
+11б,physics,физика,D4,P1,P165,False
+11в,pe,дене,D4,P1,Q165,False
+7а,biology,биолог,D4,P2,C166,False
+7б,math,матем,D4,P2,D166,False
+7в,pe,дене,D4,P2,E166,False
+8а,kazakh,қазақ т,D4,P2,F166,False
+8б,russian,орыс т,D4,P2,G166,False
+8в,pe,дене,D4,P2,H166,False
+9а,history,тарих,D4,P2,I166,False
+9б,english,ағылш,D4,P2,J166,False
+9в,math,матем,D4,P2,K166,False
+10а,english,ағыл,D4,P2,L166,False
+10б,informatics,информ,D4,P2,M166,False
+10в,chemistry,химия,D4,P2,N166,False
+11а,math,матем,D4,P2,O166,False
+11б,math,матем,D4,P2,P166,False
+11в,geography,геогр,D4,P2,Q166,False
+7а,geography,геогр,D4,P3,C167,False
+7б,pe,дене,D4,P3,D167,False
+7в,physics,физика,D4,P3,E167,False
+8а,pe,дене,D4,P3,F167,False
+8б,math,матем,D4,P3,G167,False
+8в,russian,орыс т,D4,P3,H167,False
+9а,english,ағылш,D4,P3,I167,False
+9б,history,тарих,D4,P3,J167,False
+9в,informatics,информ,D4,P3,K167,False
+10а,kazakh,қазақ т,D4,P3,L167,False
+10б,kazakh,қазақ т,D4,P3,M167,False
+10в,english,ағылш,D4,P3,N167,False
+11а,history,тарих,D4,P3,O167,False
+11б,kazakh,қазақ т,D4,P3,P167,False
+11в,math,матем,D4,P3,Q167,False
+7а,pe,дене,D4,P4,C168,False
+7б,informatics,инфор,D4,P4,D168,False
+7в,math,матем,D4,P4,E168,False
+8а,russian,орыс т,D4,P4,F168,False
+8б,kazakh,қазақ т,D4,P4,G168,False
+8в,technology,техн,D4,P4,H168,False
+9а,physics,физика,D4,P4,I168,False
+9б,math,матем,D4,P4,J168,False
+9в,history,тарих,D4,P4,K168,False
+10а,physics,физика,D4,P4,L168,False
+10б,english,ағылш,D4,P4,M168,False
+10в,kazakh,қазақ т,D4,P4,N168,False
+11а,kazakh,қазақ т,D4,P4,O168,False
+11б,english,ағыл,D4,P4,P168,False
+11в,history,тарих,D4,P4,Q168,False
+7а,informatics,инфор,D4,P5,C169,False
+7б,kazakh,қазақ т,D4,P5,D169,False
+7в,russian,орыс т,D4,P5,E169,False
+8а,math,матем,D4,P5,F169,False
+8б,technology,техн,D4,P5,G169,False
+8в,english,ағыл,D4,P5,H169,False
+9а,chemistry,химия,D4,P5,I169,False
+9б,physics,физика,D4,P5,J169,False
+9в,kazakh,қазақ т,D4,P5,K169,False
+10а,biology,биолог,D4,P5,L169,False
+10б,pe,дене,D4,P5,M169,False
+10в,math,матем,D4,P5,N169,False
+11а,history,тарих,D4,P5,O169,False
+11б,pe,дене,D4,P5,P169,False
+11в,kazakh,қазақ т,D4,P5,Q169,False
+7а,russian,орыс т,D4,P6,C170,False
+7б,physics,физика,D4,P6,D170,False
+7в,kazakh,қазақ т,D4,P6,E170,False
+8а,technology,технолог,D4,P6,F170,False
+8б,pe,дене,D4,P6,G170,False
+8в,informatics,инфор,D4,P6,H170,False
+9а,geography,геогр,D4,P6,I170,False
+9б,kazakh,қазақ т,D4,P6,J170,False
+9в,physics,физ,D4,P6,K170,False
+10а,history,тарих,D4,P6,L170,False
+10б,math,матем,D4,P6,M170,False
+10в,biology,биолог,D4,P6,N170,False
+11а,chemistry,химия,D4,P6,O170,False
+11б,history,тарих,D4,P6,P170,False
+11в,english,ағыл,D4,P6,Q170,False
+8а,safety,ЗжТ/ЖК,D4,P7,F171,False
+8б,chemistry,химия(с),D4,P7,G171,True
+8в,history,тарих,D4,P7,H171,False
+9а,russian,орыс т,D4,P7,I171,False
+9в,safety,ЗжТ/ЖК,D4,P7,K171,False
+10а,chemistry,химия,D4,P7,L171,False
+11а,pe,дене,D4,P7,O171,False
+11в,math,матем(с),D4,P7,Q171,True
+7а,history,тарих,D5,P1,C172,False
+7б,english,ағылш,D5,P1,D172,False
+7в,technology,техн,D5,P1,E172,False
+8а,chemistry,химия,D5,P1,F172,False
+8б,math,матем,D5,P1,G172,False
+8в,biology,биолог,D5,P1,H172,False
+9а,biology,биолог,D5,P1,I172,False
+9б,history,тарих,D5,P1,J172,False
+9в,russian,орыс т,D5,P1,K172,False
+10а,informatics,инфор,D5,P1,L172,False
+10б,military,БӘД,D5,P1,M172,False
+10в,pe,дене,D5,P1,N172,False
+11а,russian,орыс т,D5,P1,O172,False
+11б,pe,дене,D5,P1,P172,False
+11в,physics,физика,D5,P1,Q172,False
+7а,english,ағылш,D5,P2,C173,False
+7б,biology,биол,D5,P2,D173,False
+7в,pe,дене,D5,P2,E173,False
+8а,biology,биолог,D5,P2,F173,False
+8б,kazakh,қазақ т,D5,P2,G173,False
+8в,physics,физика,D5,P2,H173,False
+9а,history,тарих,D5,P2,I173,False
+9б,chemistry,химия,D5,P2,J173,False
+9в,math,матем,D5,P2,K173,False
+10а,geography,геогр,D5,P2,L173,False
+10б,law,құқық,D5,P2,M173,False
+10в,math,матем,D5,P2,N173,False
+11а,kazakh,қазақ т,D5,P2,O173,False
+11б,informatics,инфор,D5,P2,P173,False
+11в,russian,орыс т,D5,P2,Q173,False
+7а,physics,физика,D5,P3,C174,False
+7б,kazakh,қазақ т,D5,P3,D174,False
+7в,english,ағыл,D5,P3,E174,False
+8а,math,матем,D5,P3,F174,False
+8б,informatics,инфор,D5,P3,G174,False
+8в,math,матем,D5,P3,H174,False
+9а,kazakh,қазақ т,D5,P3,I174,False
+9б,russian,орыс т,D5,P3,J174,False
+9в,pe,дене,D5,P3,K174,False
+10а,military,БӘД,D5,P3,L174,False
+10б,history,тарих,D5,P3,M174,False
+10в,geography,геогр,D5,P3,N174,False
+11а,history,тарих,D5,P3,O174,False
+11б,chemistry,химия,D5,P3,P174,False
+11в,math,матем,D5,P3,Q174,False
+7а,kazakh,қазақ т,D5,P4,C175,False
+7б,math,матем,D5,P4,D175,False
+7в,math,матем,D5,P4,E175,False
+8а,physics,физика,D5,P4,F175,False
+8б,biology,биолог,D5,P4,G175,False
+8в,english,ағыл,D5,P4,H175,False
+9а,math,матем,D5,P4,I175,False
+9б,math,матем,D5,P4,J175,False
+9в,kazakh,қазақ т,D5,P4,K175,False
+10а,russian,орыс т,D5,P4,L175,False
+10б,pe,дене,D5,P4,M175,False
+10в,informatics,инфор,D5,P4,N175,False
+11а,geography,геогр,D5,P4,O175,False
+11б,history,тарих,D5,P4,P175,False
+11в,history,тарих,D5,P4,Q175,False
+7а,math,матем,D5,P5,C176,False
+7б,technology,технол,D5,P5,D176,False
+7в,russian,орыс т,D5,P5,E176,False
+8а,history,тарих,D5,P5,F176,False
+8б,english,ағыл,D5,P5,G176,False
+8в,chemistry,химия,D5,P5,H176,False
+9а,informatics,инфор,D5,P5,I176,False
+9б,kazakh,қазақ т,D5,P5,J176,False
+9в,history,тарих,D5,P5,K176,False
+10а,kazakh,қазақ т,D5,P5,L176,False
+10б,geography,геогр,D5,P5,M176,False
+10в,history,тарих,D5,P5,N176,False
+11а,pe,дене,D5,P5,O176,False
+11б,math,матем,D5,P5,P176,False
+11в,biology,биолог,D5,P5,Q176,False
+7а,russian,орыс т,D5,P6,C177,False
+7б,history,тарих,D5,P6,D177,False
+7в,kazakh,қазақ т,D5,P6,E177,False
+8а,english,ағылш,D5,P6,F177,False
+8б,history,тарих,D5,P6,G177,False
+8в,kazakh,қазақ т,D5,P6,H177,False
+9а,pe,дене,D5,P6,I177,False
+9б,informatics,инфор,D5,P6,J177,False
+9в,technology,техн,D5,P6,K177,False
+10а,pe,дене,D5,P6,L177,False
+10б,math,матем,D5,P6,M177,False
+10в,physics,физика,D5,P6,N177,False
+11а,history,тарих,D5,P6,O177,False
+11б,biology,биолог,D5,P6,P177,False
+11в,chemistry,химия,D5,P6,Q177,False
+7а,technology,техн,D5,P7,C178,False
+7б,russian,орыс т,D5,P7,D178,False
+8а,kazakh,қазақ т,D5,P7,F178,False
+8б,safety,ЗжТ/ЖК,D5,P7,G178,False
+9б,pe,дене,D5,P7,J178,False
+10а,history,тарих,D5,P7,L178,False
+10в,math,матем(с),D5,P7,N178,True
+11а,biology,биолог,D5,P7,O178,False

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="kk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f2efe4" />
+    <meta name="description" content="10–11-сыныптарға арналған сабақ кестесі және пилот нәтижелері." />
+    <title>Мектеп кестесі</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#content">Мазмұнға өту</a>
+    <div class="shell">
+      <header class="app-header">
+        <div class="app-header-inner">
+          <nav id="primary-nav" class="primary-nav" aria-label="Негізгі бөлімдер">
+            <a href="#school" data-route="school">Мектеп пилоты</a>
+            <a href="#overview" data-route="overview" title="Қосымша тәжірибелер: S6/S12/S24 модельдік мектептері">Тәжірибелер</a>
+            <a href="#timetable" data-route="timetable">Барлық кестелер</a>
+            <a href="#comparison" data-route="comparison">Салыстыру</a>
+            <a href="#experiments" data-route="experiments">Нәтижелер</a>
+            <a href="#model" data-route="model">Модель</a>
+            <a href="#inputs" data-route="inputs">Кіріс деректері</a>
+            <a href="#live" data-route="live">Есептеу<span id="live-dot" aria-hidden="true"></span></a>
+          </nav>
+          <button id="open-command" class="command-trigger" aria-label="Жылдам іздеу" aria-haspopup="dialog" aria-controls="command-dialog"><span class="search-icon" aria-hidden="true"></span><kbd>Ctrl K</kbd></button>
+        </div>
+      </header>
+      <div class="workspace">
+        <div id="context-bar" class="context-bar" hidden>
+          <strong id="breadcrumb">Апта кестесі</strong>
+          <div id="context-tools" class="context-tools"><div id="dataset-control"></div></div>
+        </div>
+        <div id="section-navigation" class="section-navigation" hidden></div>
+        <section id="research-strip" aria-labelledby="research-question">
+          <div class="editorial-opening">
+            <div class="editorial-question">
+              <p class="small-label">Қосымша тәжірибелер · S6/S12/S24 модельдік мектептері</p>
+              <h2 id="research-question">Модель үлкен мектепке қалай масштабталады?</h2>
+              <p class="editorial-intro">Синтетикалық даналарда CP-SAT пен SCIP шешкіштері салыстырылды. Негізгі нәтиже — <a href="#school">мектеп пилоты</a>.</p>
+            </div>
+            <div class="editorial-result">
+              <p class="small-label">Жарияланған тәжірибе</p>
+              <strong class="editorial-number" id="research-median">—</strong>
+              <p>Алғашқы жарамды кестемен салыстырғанда F төмендеуінің медианасы.</p>
+            </div>
+          </div>
+          <dl class="editorial-metrics" aria-label="Қосымша тәжірибелердің көрсеткіштері">
+            <div><dt>Есептеу</dt><dd id="research-runs">—</dd></div>
+            <div><dt>CP-SAT VALID</dt><dd id="research-cp-sat">—</dd></div>
+            <div><dt>F төмендеуінің медианасы</dt><dd id="research-median-cell">—</dd></div>
+            <div><dt>Ең төмен F</dt><dd id="research-minimum">—</dd></div>
+          </dl>
+        </section>
+        <main id="content" tabindex="-1" aria-busy="true"><div class="loading-state" role="status"><h1>Кесте жүктелуде</h1><p>Нәтижелер мен кестелер дайындалуда…</p></div></main>
+        <footer><span id="dataset-provenance"></span><a class="paper-link" href="/paper.pdf" target="_blank" rel="noopener">Зерттеу жұмысы ↗</a></footer>
+      </div>
+    </div>
+    <dialog id="command-dialog" aria-labelledby="command-heading">
+      <div class="command-heading"><h2 id="command-heading">Жылдам өту</h2><button id="close-command" class="text-button" aria-label="Іздеуді жабу">Esc</button></div>
+      <label class="sr-only" for="command-search">Бөлім немесе нәтиже іздеу</label><input id="command-search" type="search" placeholder="Бөлім, S6_202 немесе solver іздеу…" autocomplete="off" autofocus />
+      <div id="command-results" class="command-results" aria-live="polite"></div>
+      <div class="command-footer"><span>↑ ↓ таңдау</span><span>Enter ашу <span class="footer-divider">·</span> Esc жабу</span></div>
+    </dialog>
+    <div id="announcement" class="sr-only" role="status" aria-live="polite"></div>
+    <script type="module" src="/app.ts"></script>
+  </body>
+</html>

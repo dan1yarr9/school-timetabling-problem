@@ -1,0 +1,1684 @@
+{
+  "lessons": [
+    {
+      "class": "10а",
+      "subject": "history",
+      "day": "D1",
+      "period": "P1",
+      "teacher": "T010",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "english",
+      "day": "D1",
+      "period": "P2",
+      "teacher": "unverified:10а:english",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "physics",
+      "day": "D1",
+      "period": "P3",
+      "teacher": "T001",
+      "room": "proxy:physics"
+    },
+    {
+      "class": "10а",
+      "subject": "kazakh",
+      "day": "D1",
+      "period": "P4",
+      "teacher": "T027",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "russian",
+      "day": "D1",
+      "period": "P5",
+      "teacher": "T028",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "history",
+      "day": "D1",
+      "period": "P6",
+      "teacher": "T010",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "chemistry",
+      "day": "D2",
+      "period": "P1",
+      "teacher": "T023",
+      "room": "proxy:chemistry"
+    },
+    {
+      "class": "10а",
+      "subject": "history",
+      "day": "D2",
+      "period": "P2",
+      "teacher": "T010",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "geography",
+      "day": "D2",
+      "period": "P3",
+      "teacher": "T038",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "math",
+      "day": "D2",
+      "period": "P4",
+      "teacher": "T015",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "english",
+      "day": "D2",
+      "period": "P5",
+      "teacher": "unverified:10а:english",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "kazakh",
+      "day": "D2",
+      "period": "P6",
+      "teacher": "T027",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "pe",
+      "day": "D2",
+      "period": "P7",
+      "teacher": "T009",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "history",
+      "day": "D3",
+      "period": "P1",
+      "teacher": "T010",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "biology",
+      "day": "D3",
+      "period": "P2",
+      "teacher": "T024",
+      "room": "proxy:biology"
+    },
+    {
+      "class": "10а",
+      "subject": "math",
+      "day": "D3",
+      "period": "P3",
+      "teacher": "T015",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "russian",
+      "day": "D3",
+      "period": "P4",
+      "teacher": "T028",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "pe",
+      "day": "D3",
+      "period": "P5",
+      "teacher": "T009",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "kazakh",
+      "day": "D3",
+      "period": "P6",
+      "teacher": "T027",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "history",
+      "day": "D3",
+      "period": "P7",
+      "teacher": "T010",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "math",
+      "day": "D4",
+      "period": "P1",
+      "teacher": "T015",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "english",
+      "day": "D4",
+      "period": "P2",
+      "teacher": "unverified:10а:english",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "kazakh",
+      "day": "D4",
+      "period": "P3",
+      "teacher": "T027",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "physics",
+      "day": "D4",
+      "period": "P4",
+      "teacher": "T001",
+      "room": "proxy:physics"
+    },
+    {
+      "class": "10а",
+      "subject": "biology",
+      "day": "D4",
+      "period": "P5",
+      "teacher": "T024",
+      "room": "proxy:biology"
+    },
+    {
+      "class": "10а",
+      "subject": "history",
+      "day": "D4",
+      "period": "P6",
+      "teacher": "T010",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "chemistry",
+      "day": "D4",
+      "period": "P7",
+      "teacher": "T023",
+      "room": "proxy:chemistry"
+    },
+    {
+      "class": "10а",
+      "subject": "informatics",
+      "day": "D5",
+      "period": "P1",
+      "teacher": "unverified:10а:informatics",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "geography",
+      "day": "D5",
+      "period": "P2",
+      "teacher": "T038",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "military",
+      "day": "D5",
+      "period": "P3",
+      "teacher": "T016",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "russian",
+      "day": "D5",
+      "period": "P4",
+      "teacher": "T028",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "kazakh",
+      "day": "D5",
+      "period": "P5",
+      "teacher": "T027",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "pe",
+      "day": "D5",
+      "period": "P6",
+      "teacher": "T009",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10а",
+      "subject": "history",
+      "day": "D5",
+      "period": "P7",
+      "teacher": "T010",
+      "room": "unverified:10а"
+    },
+    {
+      "class": "10б",
+      "subject": "chemistry",
+      "day": "D1",
+      "period": "P1",
+      "teacher": "T003",
+      "room": "proxy:chemistry"
+    },
+    {
+      "class": "10б",
+      "subject": "kazakh",
+      "day": "D1",
+      "period": "P2",
+      "teacher": "T002",
+      "room": "unverified:10б"
+    },
+    {
+      "class": "10б",
+      "subject": "physics",
+      "day": "D1",
+      "period": "P3",
+      "teacher": "T017",
+      "room": "proxy:physics"
+    },
+    {
+      "class": "10б",
+      "subject": "russian",
+      "day": "D1",
+      "period": "P4",
+      "teacher": "T011",
+      "room": "unverified:10б"
+    },
+    {
+      "class": "10б",
+      "subject": "math",
+      "day": "D1",
+      "period": "P5",
+      "teacher": "T034",
+      "room": "unverified:10б"
+    },
+    {
+      "class": "10б",
+      "subject": "biology",
+      "day": "D1",
+      "period": "P6",
+      "teacher": "T024",
+      "room": "proxy:biology"
+    },
+    {
+      "class": "10б",
+      "subject": "informatics",
+      "day": "D2",
+      "period": "P1",
+      "teacher": "unverified:10б:informatics",
+      "room": "unverified:10б"
+    },
+    {
+      "class": "10б",
+      "subject": "math",
+      "day": "D2",
+      "period": "P2",
+      "teacher": "T034",
+      "room": "unverified:10б"
+    },
+    {
+      "class": "10б",
+      "subject": "physics",
+      "day": "D2",
+      "period": "P3",
+      "teacher": "T017",
+      "room": "proxy:physics"
+    },
+    {
+      "class": "10б",
+      "subject": "english",
+      "day": "D2",
+      "period": "P4",
+      "teacher": "unverified:10б:english",
+      "room": "unverified:10б"
+    },
+    {
+      "class": "10б",
+      "subject": "history",
+      "day": "D2",
+      "period": "P5",
+      "teacher": "unverified:10б:history",
+      "room": "unverified:10б"
+    },
+    {
+      "class": "10б",
+      "subject": "pe",
+      "day": "D2",
+      "period": "P6",
+      "teacher": "T009",
+      "room": "unverified:10б"
+    },
+    {
+      "class": "10б",
+      "subject": "chemistry",
+      "day": "D2",
+      "period": "P7",
+      "teacher": "T003",
+      "room": "proxy:chemistry"
+    },
+    {
+      "class": "10б",
+      "subject": "russian",
+      "day": "D3",
+      "period": "P1",
+      "teacher": "T011",
+      "room": "unverified:10б"
+    },
+    {
+      "class": "10б",
+      "subject": "math",
+      "day": "D3",
+      "period": "P2",
+      "teacher": "T034",
+      "room": "unverified:10б"
+    },
+    {
+      "class": "10б",
+      "subject": "geography",
+      "day": "D3",
+      "period": "P3",
+      "teacher": "T038",
+      "room": "unverified:10б"
+    },
+    {
+      "class": "10б",
+      "subject": "kazakh",
+      "day": "D3",
+      "period": "P4",
+      "teacher": "T002",
+      "room": "unverified:10б"
+    },
+    {
+      "class": "10б",
+      "subject": "biology",
+      "day": "D3",
+      "period": "P5",
+      "teacher": "T024",
+      "room": "proxy:biology"
+    },
+    {
+      "class": "10б",
+      "subject": "physics",
+      "day": "D3",
+      "period": "P6",
+      "teacher": "T017",
+      "room": "proxy:physics"
+    },
+    {
+      "class": "10б",
+      "subject": "safety",
+      "day": "D3",
+      "period": "P7",
+      "teacher": "unverified:10б:safety",
+      "room": "unverified:10б"
+    },
+    {
+      "class": "10б",
+      "subject": "history",
+      "day": "D4",
+      "period": "P1",
+      "teacher": "unverified:10б:history",
+      "room": "unverified:10б"
+    },
+    {
+      "class": "10б",
+      "subject": "informatics",
+      "day": "D4",
+      "period": "P2",
+      "teacher": "unverified:10б:informatics",
+      "room": "unverified:10б"
+    },
+    {
+      "class": "10б",
+      "subject": "kazakh",
+      "day": "D4",
+      "period": "P3",
+      "teacher": "T002",
+      "room": "unverified:10б"
+    },
+    {
+      "class": "10б",
+      "subject": "english",
+      "day": "D4",
+      "period": "P4",
+      "teacher": "unverified:10б:english",
+      "room": "unverified:10б"
+    },
+    {
+      "class": "10б",
+      "subject": "pe",
+      "day": "D4",
+      "period": "P5",
+      "teacher": "T009",
+      "room": "unverified:10б"
+    },
+    {
+      "class": "10б",
+      "subject": "math",
+      "day": "D4",
+      "period": "P6",
+      "teacher": "T034",
+      "room": "unverified:10б"
+    },
+    {
+      "class": "10б",
+      "subject": "military",
+      "day": "D5",
+      "period": "P1",
+      "teacher": "T016",
+      "room": "unverified:10б"
+    },
+    {
+      "class": "10б",
+      "subject": "law",
+      "day": "D5",
+      "period": "P2",
+      "teacher": "unverified:10б:law",
+      "room": "unverified:10б"
+    },
+    {
+      "class": "10б",
+      "subject": "history",
+      "day": "D5",
+      "period": "P3",
+      "teacher": "unverified:10б:history",
+      "room": "unverified:10б"
+    },
+    {
+      "class": "10б",
+      "subject": "pe",
+      "day": "D5",
+      "period": "P4",
+      "teacher": "T009",
+      "room": "unverified:10б"
+    },
+    {
+      "class": "10б",
+      "subject": "geography",
+      "day": "D5",
+      "period": "P5",
+      "teacher": "T038",
+      "room": "unverified:10б"
+    },
+    {
+      "class": "10б",
+      "subject": "math",
+      "day": "D5",
+      "period": "P6",
+      "teacher": "T034",
+      "room": "unverified:10б"
+    },
+    {
+      "class": "10в",
+      "subject": "physics",
+      "day": "D1",
+      "period": "P1",
+      "teacher": "T017",
+      "room": "proxy:physics"
+    },
+    {
+      "class": "10в",
+      "subject": "math",
+      "day": "D1",
+      "period": "P2",
+      "teacher": "T031",
+      "room": "unverified:10в"
+    },
+    {
+      "class": "10в",
+      "subject": "kazakh",
+      "day": "D1",
+      "period": "P3",
+      "teacher": "T021",
+      "room": "unverified:10в"
+    },
+    {
+      "class": "10в",
+      "subject": "russian",
+      "day": "D1",
+      "period": "P4",
+      "teacher": "unverified:10в:russian",
+      "room": "unverified:10в"
+    },
+    {
+      "class": "10в",
+      "subject": "pe",
+      "day": "D1",
+      "period": "P5",
+      "teacher": "T009",
+      "room": "unverified:10в"
+    },
+    {
+      "class": "10в",
+      "subject": "law",
+      "day": "D1",
+      "period": "P6",
+      "teacher": "unverified:10в:law",
+      "room": "unverified:10в"
+    },
+    {
+      "class": "10в",
+      "subject": "geography",
+      "day": "D2",
+      "period": "P1",
+      "teacher": "T038",
+      "room": "unverified:10в"
+    },
+    {
+      "class": "10в",
+      "subject": "math",
+      "day": "D2",
+      "period": "P2",
+      "teacher": "T031",
+      "room": "unverified:10в"
+    },
+    {
+      "class": "10в",
+      "subject": "english",
+      "day": "D2",
+      "period": "P3",
+      "teacher": "unverified:10в:english",
+      "room": "unverified:10в"
+    },
+    {
+      "class": "10в",
+      "subject": "chemistry",
+      "day": "D2",
+      "period": "P4",
+      "teacher": "T023",
+      "room": "proxy:chemistry"
+    },
+    {
+      "class": "10в",
+      "subject": "biology",
+      "day": "D2",
+      "period": "P5",
+      "teacher": "T024",
+      "room": "proxy:biology"
+    },
+    {
+      "class": "10в",
+      "subject": "history",
+      "day": "D2",
+      "period": "P6",
+      "teacher": "unverified:10в:history",
+      "room": "unverified:10в"
+    },
+    {
+      "class": "10в",
+      "subject": "math_special",
+      "day": "D2",
+      "period": "P7",
+      "teacher": "unverified:10в:math_special",
+      "room": "unverified:10в"
+    },
+    {
+      "class": "10в",
+      "subject": "kazakh",
+      "day": "D3",
+      "period": "P1",
+      "teacher": "T021",
+      "room": "unverified:10в"
+    },
+    {
+      "class": "10в",
+      "subject": "military",
+      "day": "D3",
+      "period": "P2",
+      "teacher": "T016",
+      "room": "unverified:10в"
+    },
+    {
+      "class": "10в",
+      "subject": "math",
+      "day": "D3",
+      "period": "P3",
+      "teacher": "T031",
+      "room": "unverified:10в"
+    },
+    {
+      "class": "10в",
+      "subject": "pe",
+      "day": "D3",
+      "period": "P4",
+      "teacher": "T009",
+      "room": "unverified:10в"
+    },
+    {
+      "class": "10в",
+      "subject": "physics",
+      "day": "D3",
+      "period": "P5",
+      "teacher": "T017",
+      "room": "proxy:physics"
+    },
+    {
+      "class": "10в",
+      "subject": "history",
+      "day": "D3",
+      "period": "P6",
+      "teacher": "unverified:10в:history",
+      "room": "unverified:10в"
+    },
+    {
+      "class": "10в",
+      "subject": "russian",
+      "day": "D3",
+      "period": "P7",
+      "teacher": "unverified:10в:russian",
+      "room": "unverified:10в"
+    },
+    {
+      "class": "10в",
+      "subject": "informatics",
+      "day": "D4",
+      "period": "P1",
+      "teacher": "unverified:10в:informatics",
+      "room": "unverified:10в"
+    },
+    {
+      "class": "10в",
+      "subject": "chemistry",
+      "day": "D4",
+      "period": "P2",
+      "teacher": "T023",
+      "room": "proxy:chemistry"
+    },
+    {
+      "class": "10в",
+      "subject": "english",
+      "day": "D4",
+      "period": "P3",
+      "teacher": "unverified:10в:english",
+      "room": "unverified:10в"
+    },
+    {
+      "class": "10в",
+      "subject": "kazakh",
+      "day": "D4",
+      "period": "P4",
+      "teacher": "T021",
+      "room": "unverified:10в"
+    },
+    {
+      "class": "10в",
+      "subject": "math",
+      "day": "D4",
+      "period": "P5",
+      "teacher": "T031",
+      "room": "unverified:10в"
+    },
+    {
+      "class": "10в",
+      "subject": "biology",
+      "day": "D4",
+      "period": "P6",
+      "teacher": "T024",
+      "room": "proxy:biology"
+    },
+    {
+      "class": "10в",
+      "subject": "pe",
+      "day": "D5",
+      "period": "P1",
+      "teacher": "T009",
+      "room": "unverified:10в"
+    },
+    {
+      "class": "10в",
+      "subject": "math",
+      "day": "D5",
+      "period": "P2",
+      "teacher": "T031",
+      "room": "unverified:10в"
+    },
+    {
+      "class": "10в",
+      "subject": "geography",
+      "day": "D5",
+      "period": "P3",
+      "teacher": "T038",
+      "room": "unverified:10в"
+    },
+    {
+      "class": "10в",
+      "subject": "informatics",
+      "day": "D5",
+      "period": "P4",
+      "teacher": "unverified:10в:informatics",
+      "room": "unverified:10в"
+    },
+    {
+      "class": "10в",
+      "subject": "history",
+      "day": "D5",
+      "period": "P5",
+      "teacher": "unverified:10в:history",
+      "room": "unverified:10в"
+    },
+    {
+      "class": "10в",
+      "subject": "physics",
+      "day": "D5",
+      "period": "P6",
+      "teacher": "T017",
+      "room": "proxy:physics"
+    },
+    {
+      "class": "10в",
+      "subject": "math_special",
+      "day": "D5",
+      "period": "P7",
+      "teacher": "unverified:10в:math_special",
+      "room": "unverified:10в"
+    },
+    {
+      "class": "11а",
+      "subject": "kazakh",
+      "day": "D1",
+      "period": "P1",
+      "teacher": "T027",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "geography",
+      "day": "D1",
+      "period": "P2",
+      "teacher": "T038",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "chemistry",
+      "day": "D1",
+      "period": "P3",
+      "teacher": "T003",
+      "room": "proxy:chemistry"
+    },
+    {
+      "class": "11а",
+      "subject": "history",
+      "day": "D1",
+      "period": "P4",
+      "teacher": "T026",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "english",
+      "day": "D1",
+      "period": "P5",
+      "teacher": "unverified:11а:english",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "russian",
+      "day": "D1",
+      "period": "P6",
+      "teacher": "T011",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "pe",
+      "day": "D2",
+      "period": "P1",
+      "teacher": "T013",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "history",
+      "day": "D2",
+      "period": "P2",
+      "teacher": "T026",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "russian",
+      "day": "D2",
+      "period": "P3",
+      "teacher": "T011",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "math",
+      "day": "D2",
+      "period": "P4",
+      "teacher": "T031",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "physics",
+      "day": "D2",
+      "period": "P5",
+      "teacher": "T008",
+      "room": "proxy:physics"
+    },
+    {
+      "class": "11а",
+      "subject": "english",
+      "day": "D2",
+      "period": "P6",
+      "teacher": "unverified:11а:english",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "kazakh",
+      "day": "D2",
+      "period": "P7",
+      "teacher": "T027",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "biology",
+      "day": "D3",
+      "period": "P1",
+      "teacher": "T025",
+      "room": "proxy:biology"
+    },
+    {
+      "class": "11а",
+      "subject": "informatics",
+      "day": "D3",
+      "period": "P2",
+      "teacher": "unverified:11а:informatics",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "history",
+      "day": "D3",
+      "period": "P3",
+      "teacher": "T026",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "physics",
+      "day": "D3",
+      "period": "P4",
+      "teacher": "T008",
+      "room": "proxy:physics"
+    },
+    {
+      "class": "11а",
+      "subject": "military",
+      "day": "D3",
+      "period": "P5",
+      "teacher": "T016",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "math",
+      "day": "D3",
+      "period": "P6",
+      "teacher": "T031",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "kazakh",
+      "day": "D3",
+      "period": "P7",
+      "teacher": "T027",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "english",
+      "day": "D4",
+      "period": "P1",
+      "teacher": "unverified:11а:english",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "math",
+      "day": "D4",
+      "period": "P2",
+      "teacher": "T031",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "history",
+      "day": "D4",
+      "period": "P3",
+      "teacher": "T026",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "kazakh",
+      "day": "D4",
+      "period": "P4",
+      "teacher": "T027",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "history",
+      "day": "D4",
+      "period": "P5",
+      "teacher": "T026",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "chemistry",
+      "day": "D4",
+      "period": "P6",
+      "teacher": "T003",
+      "room": "proxy:chemistry"
+    },
+    {
+      "class": "11а",
+      "subject": "pe",
+      "day": "D4",
+      "period": "P7",
+      "teacher": "T013",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "russian",
+      "day": "D5",
+      "period": "P1",
+      "teacher": "T011",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "kazakh",
+      "day": "D5",
+      "period": "P2",
+      "teacher": "T027",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "history",
+      "day": "D5",
+      "period": "P3",
+      "teacher": "T026",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "geography",
+      "day": "D5",
+      "period": "P4",
+      "teacher": "T038",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "pe",
+      "day": "D5",
+      "period": "P5",
+      "teacher": "T013",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "history",
+      "day": "D5",
+      "period": "P6",
+      "teacher": "T026",
+      "room": "unverified:11а"
+    },
+    {
+      "class": "11а",
+      "subject": "biology",
+      "day": "D5",
+      "period": "P7",
+      "teacher": "T025",
+      "room": "proxy:biology"
+    },
+    {
+      "class": "11б",
+      "subject": "history",
+      "day": "D1",
+      "period": "P1",
+      "teacher": "T037",
+      "room": "unverified:11б"
+    },
+    {
+      "class": "11б",
+      "subject": "physics",
+      "day": "D1",
+      "period": "P2",
+      "teacher": "T001",
+      "room": "proxy:physics"
+    },
+    {
+      "class": "11б",
+      "subject": "math",
+      "day": "D1",
+      "period": "P3",
+      "teacher": "T034",
+      "room": "unverified:11б"
+    },
+    {
+      "class": "11б",
+      "subject": "geography",
+      "day": "D1",
+      "period": "P4",
+      "teacher": "T038",
+      "room": "unverified:11б"
+    },
+    {
+      "class": "11б",
+      "subject": "russian",
+      "day": "D1",
+      "period": "P5",
+      "teacher": "T028",
+      "room": "unverified:11б"
+    },
+    {
+      "class": "11б",
+      "subject": "kazakh",
+      "day": "D1",
+      "period": "P6",
+      "teacher": "T018",
+      "room": "unverified:11б"
+    },
+    {
+      "class": "11б",
+      "subject": "english",
+      "day": "D2",
+      "period": "P1",
+      "teacher": "unverified:11б:english",
+      "room": "unverified:11б"
+    },
+    {
+      "class": "11б",
+      "subject": "informatics",
+      "day": "D2",
+      "period": "P2",
+      "teacher": "unverified:11б:informatics",
+      "room": "unverified:11б"
+    },
+    {
+      "class": "11б",
+      "subject": "chemistry",
+      "day": "D2",
+      "period": "P3",
+      "teacher": "T023",
+      "room": "proxy:chemistry"
+    },
+    {
+      "class": "11б",
+      "subject": "math",
+      "day": "D2",
+      "period": "P4",
+      "teacher": "T034",
+      "room": "unverified:11б"
+    },
+    {
+      "class": "11б",
+      "subject": "geography",
+      "day": "D2",
+      "period": "P5",
+      "teacher": "T038",
+      "room": "unverified:11б"
+    },
+    {
+      "class": "11б",
+      "subject": "pe",
+      "day": "D2",
+      "period": "P6",
+      "teacher": "T013",
+      "room": "unverified:11б"
+    },
+    {
+      "class": "11б",
+      "subject": "kazakh",
+      "day": "D2",
+      "period": "P7",
+      "teacher": "T018",
+      "room": "unverified:11б"
+    },
+    {
+      "class": "11б",
+      "subject": "military",
+      "day": "D3",
+      "period": "P1",
+      "teacher": "T016",
+      "room": "unverified:11б"
+    },
+    {
+      "class": "11б",
+      "subject": "russian",
+      "day": "D3",
+      "period": "P2",
+      "teacher": "T028",
+      "room": "unverified:11б"
+    },
+    {
+      "class": "11б",
+      "subject": "physics",
+      "day": "D3",
+      "period": "P3",
+      "teacher": "T001",
+      "room": "proxy:physics"
+    },
+    {
+      "class": "11б",
+      "subject": "biology",
+      "day": "D3",
+      "period": "P4",
+      "teacher": "T025",
+      "room": "proxy:biology"
+    },
+    {
+      "class": "11б",
+      "subject": "math",
+      "day": "D3",
+      "period": "P5",
+      "teacher": "T034",
+      "room": "unverified:11б"
+    },
+    {
+      "class": "11б",
+      "subject": "history",
+      "day": "D3",
+      "period": "P6",
+      "teacher": "T037",
+      "room": "unverified:11б"
+    },
+    {
+      "class": "11б",
+      "subject": "physics",
+      "day": "D4",
+      "period": "P1",
+      "teacher": "T001",
+      "room": "proxy:physics"
+    },
+    {
+      "class": "11б",
+      "subject": "math",
+      "day": "D4",
+      "period": "P2",
+      "teacher": "T034",
+      "room": "unverified:11б"
+    },
+    {
+      "class": "11б",
+      "subject": "kazakh",
+      "day": "D4",
+      "period": "P3",
+      "teacher": "T018",
+      "room": "unverified:11б"
+    },
+    {
+      "class": "11б",
+      "subject": "english",
+      "day": "D4",
+      "period": "P4",
+      "teacher": "unverified:11б:english",
+      "room": "unverified:11б"
+    },
+    {
+      "class": "11б",
+      "subject": "pe",
+      "day": "D4",
+      "period": "P5",
+      "teacher": "T013",
+      "room": "unverified:11б"
+    },
+    {
+      "class": "11б",
+      "subject": "history",
+      "day": "D4",
+      "period": "P6",
+      "teacher": "T037",
+      "room": "unverified:11б"
+    },
+    {
+      "class": "11б",
+      "subject": "pe",
+      "day": "D5",
+      "period": "P1",
+      "teacher": "T013",
+      "room": "unverified:11б"
+    },
+    {
+      "class": "11б",
+      "subject": "informatics",
+      "day": "D5",
+      "period": "P2",
+      "teacher": "unverified:11б:informatics",
+      "room": "unverified:11б"
+    },
+    {
+      "class": "11б",
+      "subject": "chemistry",
+      "day": "D5",
+      "period": "P3",
+      "teacher": "T023",
+      "room": "proxy:chemistry"
+    },
+    {
+      "class": "11б",
+      "subject": "history",
+      "day": "D5",
+      "period": "P4",
+      "teacher": "T037",
+      "room": "unverified:11б"
+    },
+    {
+      "class": "11б",
+      "subject": "math",
+      "day": "D5",
+      "period": "P5",
+      "teacher": "T034",
+      "room": "unverified:11б"
+    },
+    {
+      "class": "11б",
+      "subject": "biology",
+      "day": "D5",
+      "period": "P6",
+      "teacher": "T025",
+      "room": "proxy:biology"
+    },
+    {
+      "class": "11в",
+      "subject": "military",
+      "day": "D1",
+      "period": "P1",
+      "teacher": "T016",
+      "room": "unverified:11в"
+    },
+    {
+      "class": "11в",
+      "subject": "history",
+      "day": "D1",
+      "period": "P2",
+      "teacher": "T026",
+      "room": "unverified:11в"
+    },
+    {
+      "class": "11в",
+      "subject": "math",
+      "day": "D1",
+      "period": "P3",
+      "teacher": "T031",
+      "room": "unverified:11в"
+    },
+    {
+      "class": "11в",
+      "subject": "kazakh",
+      "day": "D1",
+      "period": "P4",
+      "teacher": "T002",
+      "room": "unverified:11в"
+    },
+    {
+      "class": "11в",
+      "subject": "physics",
+      "day": "D1",
+      "period": "P5",
+      "teacher": "T008",
+      "room": "proxy:physics"
+    },
+    {
+      "class": "11в",
+      "subject": "biology",
+      "day": "D1",
+      "period": "P6",
+      "teacher": "T024",
+      "room": "proxy:biology"
+    },
+    {
+      "class": "11в",
+      "subject": "kazakh",
+      "day": "D2",
+      "period": "P1",
+      "teacher": "T002",
+      "room": "unverified:11в"
+    },
+    {
+      "class": "11в",
+      "subject": "english",
+      "day": "D2",
+      "period": "P2",
+      "teacher": "unverified:11в:english",
+      "room": "unverified:11в"
+    },
+    {
+      "class": "11в",
+      "subject": "math",
+      "day": "D2",
+      "period": "P3",
+      "teacher": "T031",
+      "room": "unverified:11в"
+    },
+    {
+      "class": "11в",
+      "subject": "history",
+      "day": "D2",
+      "period": "P4",
+      "teacher": "T026",
+      "room": "unverified:11в"
+    },
+    {
+      "class": "11в",
+      "subject": "informatics",
+      "day": "D2",
+      "period": "P5",
+      "teacher": "unverified:11в:informatics",
+      "room": "unverified:11в"
+    },
+    {
+      "class": "11в",
+      "subject": "russian",
+      "day": "D2",
+      "period": "P6",
+      "teacher": "T028",
+      "room": "unverified:11в"
+    },
+    {
+      "class": "11в",
+      "subject": "pe",
+      "day": "D2",
+      "period": "P7",
+      "teacher": "T013",
+      "room": "unverified:11в"
+    },
+    {
+      "class": "11в",
+      "subject": "informatics",
+      "day": "D3",
+      "period": "P1",
+      "teacher": "unverified:11в:informatics",
+      "room": "unverified:11в"
+    },
+    {
+      "class": "11в",
+      "subject": "pe",
+      "day": "D3",
+      "period": "P2",
+      "teacher": "T013",
+      "room": "unverified:11в"
+    },
+    {
+      "class": "11в",
+      "subject": "chemistry",
+      "day": "D3",
+      "period": "P3",
+      "teacher": "T023",
+      "room": "proxy:chemistry"
+    },
+    {
+      "class": "11в",
+      "subject": "math",
+      "day": "D3",
+      "period": "P4",
+      "teacher": "T031",
+      "room": "unverified:11в"
+    },
+    {
+      "class": "11в",
+      "subject": "physics",
+      "day": "D3",
+      "period": "P5",
+      "teacher": "T008",
+      "room": "proxy:physics"
+    },
+    {
+      "class": "11в",
+      "subject": "geography",
+      "day": "D3",
+      "period": "P6",
+      "teacher": "T038",
+      "room": "unverified:11в"
+    },
+    {
+      "class": "11в",
+      "subject": "math_special",
+      "day": "D3",
+      "period": "P7",
+      "teacher": "unverified:11в:math_special",
+      "room": "unverified:11в"
+    },
+    {
+      "class": "11в",
+      "subject": "pe",
+      "day": "D4",
+      "period": "P1",
+      "teacher": "T013",
+      "room": "unverified:11в"
+    },
+    {
+      "class": "11в",
+      "subject": "geography",
+      "day": "D4",
+      "period": "P2",
+      "teacher": "T038",
+      "room": "unverified:11в"
+    },
+    {
+      "class": "11в",
+      "subject": "math",
+      "day": "D4",
+      "period": "P3",
+      "teacher": "T031",
+      "room": "unverified:11в"
+    },
+    {
+      "class": "11в",
+      "subject": "history",
+      "day": "D4",
+      "period": "P4",
+      "teacher": "T026",
+      "room": "unverified:11в"
+    },
+    {
+      "class": "11в",
+      "subject": "kazakh",
+      "day": "D4",
+      "period": "P5",
+      "teacher": "T002",
+      "room": "unverified:11в"
+    },
+    {
+      "class": "11в",
+      "subject": "english",
+      "day": "D4",
+      "period": "P6",
+      "teacher": "unverified:11в:english",
+      "room": "unverified:11в"
+    },
+    {
+      "class": "11в",
+      "subject": "math_special",
+      "day": "D4",
+      "period": "P7",
+      "teacher": "unverified:11в:math_special",
+      "room": "unverified:11в"
+    },
+    {
+      "class": "11в",
+      "subject": "physics",
+      "day": "D5",
+      "period": "P1",
+      "teacher": "T008",
+      "room": "proxy:physics"
+    },
+    {
+      "class": "11в",
+      "subject": "russian",
+      "day": "D5",
+      "period": "P2",
+      "teacher": "T028",
+      "room": "unverified:11в"
+    },
+    {
+      "class": "11в",
+      "subject": "math",
+      "day": "D5",
+      "period": "P3",
+      "teacher": "T031",
+      "room": "unverified:11в"
+    },
+    {
+      "class": "11в",
+      "subject": "history",
+      "day": "D5",
+      "period": "P4",
+      "teacher": "T026",
+      "room": "unverified:11в"
+    },
+    {
+      "class": "11в",
+      "subject": "biology",
+      "day": "D5",
+      "period": "P5",
+      "teacher": "T024",
+      "room": "proxy:biology"
+    },
+    {
+      "class": "11в",
+      "subject": "chemistry",
+      "day": "D5",
+      "period": "P6",
+      "teacher": "T023",
+      "room": "proxy:chemistry"
+    }
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "category": "room_availability",
+        "detail": "14"
+      },
+      {
+        "category": "room_availability",
+        "detail": "23"
+      },
+      {
+        "category": "room_availability",
+        "detail": "26"
+      },
+      {
+        "category": "room_availability",
+        "detail": "34"
+      },
+      {
+        "category": "teacher_availability",
+        "detail": "37"
+      },
+      {
+        "category": "room_availability",
+        "detail": "52"
+      },
+      {
+        "category": "teacher_availability",
+        "detail": "101"
+      },
+      {
+        "category": "room_availability",
+        "detail": "101"
+      },
+      {
+        "category": "room_availability",
+        "detail": "109"
+      },
+      {
+        "category": "room_availability",
+        "detail": "112"
+      },
+      {
+        "category": "room_availability",
+        "detail": "134"
+      },
+      {
+        "category": "room_availability",
+        "detail": "141"
+      },
+      {
+        "category": "room_availability",
+        "detail": "148"
+      },
+      {
+        "category": "room_conflict",
+        "detail": "('proxy:physics', 'D1:P3', [2, 36])"
+      },
+      {
+        "category": "teacher_conflict",
+        "detail": "('T028', 'D1:P5', [4, 137])"
+      },
+      {
+        "category": "teacher_conflict",
+        "detail": "('T024', 'D1:P6', [39, 169])"
+      },
+      {
+        "category": "room_conflict",
+        "detail": "('proxy:biology', 'D1:P6', [39, 169])"
+      },
+      {
+        "category": "room_conflict",
+        "detail": "('proxy:physics', 'D3:P5', [83, 181])"
+      }
+    ],
+    "not_checked": [
+      "electives",
+      "individual_choice",
+      "asynchronous_or_different_subject_groups",
+      "partial_subject_splitting",
+      "alternating_weeks",
+      "travel_time",
+      "textbook_weight",
+      "within_lesson_screen_time",
+      "full_sanitary_audit",
+      "medical_or_pedagogical_effectiveness"
+    ],
+    "lesson_count": 197,
+    "class_lesson_count": 197
+  },
+  "metrics": {
+    "D": "714/5",
+    "B": "1538",
+    "Z": "47",
+    "E": "119/2790",
+    "Bn": "769/1674",
+    "Zn": "47/180",
+    "F": "10269749/40594500",
+    "I": "205394980",
+    "U": "811890000",
+    "D_LB": "198/25",
+    "D_minus_LB": "3372/25"
+  }
+}

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мектеп кестесі · Әкімшілік</title>
+  <link rel="stylesheet" href="/admin.css">
+  <script type="module" src="/admin.js"></script>
+</head>
+<body>
+  <header>
+    <div class="masthead">
+      <h1>Мектеп кестесі</h1>
+      <span class="school">Ұлттық мектеп · Атырау</span>
+    </div>
+    <nav aria-label="Жұмыс қадамдары" id="tabs">
+      <a href="#import" data-tab="import"><b>1</b> Бастапқы деректер</a>
+      <a href="#search" data-tab="search"><b>2</b> Оңтайландыру</a>
+      <a href="#schedule" data-tab="schedule"><b>3</b> Кесте</a>
+      <a href="#comparison" data-tab="comparison"><b>4</b> Салыстыру және экспорт</a>
+    </nav>
+  </header>
+  <main>
+    <p id="notice" role="status" aria-live="polite" hidden></p>
+
+    <section id="import" data-panel>
+      <h2>Бастапқы деректер</h2>
+      <p class="hint">Мектептің тарификациясы мен қолданыстағы кестесін жүктеңіз. Бағдарлама кесте нұсқаларын тауып,
+        жұмыс іске қосылғанға дейін келісуді қажет ететін айырмашылықтарды көрсетеді.</p>
+      <h3>Жұмыс кітаптары</h3>
+      <div class="controls">
+        <label>Тарификация, XLSX <input id="tariff" type="file" accept=".xlsx"></label>
+        <label>Кесте, XLSX <input id="workbook" type="file" accept=".xlsx"></label>
+        <button id="detect">Нұсқаларды табу</button>
+      </div>
+      <div id="editions" class="controls" hidden>
+        <label>Кесте нұсқасы <select id="edition"></select></label>
+        <button id="review">Сағаттар мен тағайындауларды салыстыру</button>
+      </div>
+      <div id="review-links" class="controls" hidden>
+        <a href="/api/review?lang=kk">Салыстыру есебі · KK</a>
+        <a href="/api/review?lang=ru">Салыстыру есебі · RU</a>
+        <button id="template" class="secondary">Баптау үлгісін жүктеп алу</button>
+      </div>
+      <div id="issues"></div>
+
+      <h3>Мектеп баптауы</h3>
+      <div class="controls">
+        <label>Келісілген баптау, JSON <input id="configuration" type="file" accept=".json"></label>
+        <button id="check-input">Баптауды тексеру</button>
+      </div>
+      <fieldset id="policies" disabled>
+        <legend>Оқу аптасының ережелері</legend>
+        <label>Оқушылардың бос сабақтары <select id="pupil_gaps"></select></label>
+        <label>Қосарланған сабақтар <select id="doubles"></select></label>
+        <label>Бірінші сабақтан бастау <select id="start_at_first"></select></label>
+        <label>Информатика бүкіл сыныппен <select id="unsplit_informatics"></select></label>
+      </fieldset>
+      <div id="input-report"></div>
+    </section>
+
+    <section id="search" data-panel hidden>
+      <h2>Оңтайландыру</h2>
+      <p class="hint">Іздеу тексерілген баптау бойынша жаңа кесте құрады. Нәтиже жоба нұсқасы ретінде сақталып,
+        «Кесте» қойындысында пайда болады.</p>
+      <div class="controls">
+        <label>Уақыт шегі, с <input id="limit" type="number" value="600" min="1" max="3600"></label>
+        <label>Ағындар <input id="workers" type="number" value="8" min="1" max="8"></label>
+        <label>Seed <input id="seed" type="number" value="17" min="0" max="2147483647"></label>
+        <button id="solve">Іздеуді іске қосу</button>
+        <button id="synthetic" class="secondary">Синтетикалық деректермен көрсету</button>
+      </div>
+      <p id="search-status" role="status"></p>
+      <div id="search-report"></div>
+    </section>
+
+    <section id="schedule" data-panel hidden>
+      <div class="toolbar">
+        <h2>Кесте</h2>
+        <label>Нұсқа <select id="version"></select></label>
+        <label>Көрсету <select id="view">
+          <option value="school">Бүкіл мектеп</option><option value="class_id">Сынып</option>
+          <option value="teacher">Мұғалім</option><option value="room">Кабинет</option>
+        </select></label>
+        <label id="resource-label" hidden><span id="resource-name">Сынып</span> <select id="resource"></select></label>
+        <span id="release-status" class="badge"></span>
+      </div>
+      <p id="edit-hint" class="hint"></p>
+      <div id="empty-schedule" class="empty" hidden>
+        <p>Кесте нұсқалары әлі жоқ.</p>
+        <p>«Бастапқы деректер» қойындысында деректерді жүктеп, іздеуді іске қосыңыз немесе синтетикалық
+          деректермен көрсетілім құрыңыз.</p>
+        <a href="#search" class="button">Оңтайландыруға өту</a>
+      </div>
+      <div id="edit-report"></div>
+      <div id="schedule-data"></div>
+
+      <div id="selection" class="selection" hidden>
+        <div id="selection-text"></div>
+        <button id="pin-toggle" class="secondary"></button>
+        <button id="selection-clear" class="secondary">Таңдауды алып тастау</button>
+      </div>
+
+      <div id="pending" class="pending" hidden role="region" aria-label="Сақталмаған өзгерістер">
+        <span id="pending-text"></span>
+        <button id="edit">Тексеру және сақтау</button>
+        <button id="discard" class="secondary">Өзгерістерді болдырмау</button>
+      </div>
+
+      <div id="version-actions" hidden>
+        <div class="controls" id="approve-controls" hidden>
+          <label>Бекіту туралы шешімнің нөмірі немесе сілтемесі <input id="approval" maxlength="300"></label>
+          <button id="approve">Кестені бекіту</button>
+        </div>
+        <div class="controls" id="restore-controls" hidden>
+          <span>Бұл соңғы нұсқа емес. Тек соңғы нұсқаны өзгертуге болады.</span>
+          <button id="restore" class="secondary">Осы нұсқаны ағымдағы ету</button>
+        </div>
+        <details>
+          <summary>Басқа әрекеттер</summary>
+          <div class="controls">
+            <label>Өзгертілген XLSX <input id="edit-book" type="file" accept=".xlsx"></label>
+            <button id="edit-xlsx" class="secondary">XLSX түзетулерін қолдану</button>
+            <button id="reoptimize" class="secondary">Бекітулерді ескеріп қайта оңтайландыру</button>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="comparison" data-panel hidden>
+      <h2>Салыстыру және экспорт</h2>
+      <p class="hint">Таңдалған нұсқаның көрсеткіштері салыстыру негізімен қатар берілген: іздеу тапқан кесте үшін
+        бұл мектептің бастапқы кестесі, қолмен түзету үшін одан бұрынғы нұсқа. Барлық көрсеткіште аз мән жақсы.</p>
+      <div id="metrics"></div>
+      <div class="controls" id="export-links" hidden>
+        <a id="kk-export" class="button">XLSX жүктеп алу · KK</a><a id="ru-export" class="button secondary">XLSX жүктеп алу · RU</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

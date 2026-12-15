@@ -1,0 +1,230 @@
+{
+  "id": "tiny-independent",
+  "preset": "S6",
+  "generation_seed": 101,
+  "days": {
+    "D1": [
+      "P1",
+      "P2"
+    ],
+    "D2": [
+      "P1",
+      "P2"
+    ]
+  },
+  "bells": {
+    "D1:P1": [
+      480,
+      525
+    ],
+    "D1:P2": [
+      530,
+      575
+    ],
+    "D2:P1": [
+      480,
+      525
+    ],
+    "D2:P2": [
+      530,
+      575
+    ]
+  },
+  "classes": {
+    "C01": {
+      "grade": 10,
+      "parallel": "10",
+      "language": "kk",
+      "size": 18,
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D2:P1",
+        "D2:P2"
+      ],
+      "lower": {
+        "D1": 0,
+        "D2": 0
+      },
+      "upper": {
+        "D1": 2,
+        "D2": 2
+      },
+      "eta": {
+        "D1": 2,
+        "D2": 2
+      },
+      "weekly_cap": 36
+    }
+  },
+  "subjects": {
+    "S1": {
+      "category": "math",
+      "teaching_language": "kk",
+      "equipment": [],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D2:P1",
+        "D2:P2"
+      ]
+    },
+    "S4": {
+      "category": "physics",
+      "teaching_language": "kk",
+      "equipment": [
+        "lab"
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D2:P1",
+        "D2:P2"
+      ]
+    }
+  },
+  "curriculum": {
+    "C01": {
+      "S1": {
+        "h": 1,
+        "L": 11,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "math",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S4": {
+        "h": 1,
+        "L": 9,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "physics",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      }
+    }
+  },
+  "teachers": {
+    "T001": {
+      "qualified": [
+        [
+          "C01",
+          "S1"
+        ],
+        [
+          "C01",
+          "S4"
+        ]
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D2:P1",
+        "D2:P2"
+      ],
+      "daily_cap": {
+        "D1": 2,
+        "D2": 2
+      },
+      "weekly_cap": 4
+    },
+    "T002": {
+      "qualified": [
+        [
+          "C01",
+          "S1"
+        ],
+        [
+          "C01",
+          "S4"
+        ]
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D2:P1",
+        "D2:P2"
+      ],
+      "daily_cap": {
+        "D1": 2,
+        "D2": 2
+      },
+      "weekly_cap": 4
+    }
+  },
+  "rooms": {
+    "R01": {
+      "capacity": 24,
+      "equipment": [
+        "lab"
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D2:P1",
+        "D2:P2"
+      ]
+    },
+    "R02": {
+      "capacity": 24,
+      "equipment": [
+        "lab"
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D2:P1",
+        "D2:P2"
+      ]
+    }
+  },
+  "policies": {
+    "same_teacher": false,
+    "contiguous": false
+  },
+  "fixed": [],
+  "K": {
+    "D1": "3/5",
+    "D2": "2/5"
+  },
+  "M": {
+    "D1:P1": 0,
+    "D1:P2": 1,
+    "D2:P1": 0,
+    "D2:P2": 1
+  },
+  "weights": [
+    "1/3",
+    "1/3",
+    "1/3"
+  ],
+  "normative": {
+    "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+    "standard": "https://old.adilet.zan.kz/kaz/docs/V2200029031",
+    "lookup_date": "2026-10-06",
+    "weekly_cap": 36,
+    "single_shift": true,
+    "not_checked": [
+      "electives",
+      "individual_choice",
+      "class_splitting",
+      "alternating_weeks",
+      "travel_time",
+      "textbook_weight",
+      "within_lesson_screen_time",
+      "full_sanitary_audit",
+      "medical_or_pedagogical_effectiveness"
+    ]
+  }
+}

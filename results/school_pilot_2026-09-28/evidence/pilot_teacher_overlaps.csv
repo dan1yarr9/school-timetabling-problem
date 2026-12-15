@@ -1,0 +1,6 @@
+﻿teacher,slot,classes,subjects,grid_cells,tariff_cells,scope,mapping
+T015,D2:P1,8а | 8б,math | math,F151 | G151,G27 | H27,junior_only,all_unique_candidates
+T017,D3:P1,7в | 11в,physics | informatics,E158 | Q158,F29 | R31,includes_pilot,conditional
+T030,D2:P3,7б | 9б,math | math,D153 | J153,E26 | K26,junior_only,all_unique_candidates
+T030,D5:P4,7б | 9б,math | math,D175 | J175,E26 | K26,junior_only,all_unique_candidates
+T028,D3:P7,9в | 10в,russian | russian,K164 | N164,L20 | O20,includes_pilot,conditional
