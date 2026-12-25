@@ -1,0 +1,36 @@
+{
+  "N": 225,
+  "means_Q1_Q2_Q3_exact": [
+    "803/225",
+    "803/225",
+    "91/25"
+  ],
+  "weights_exact": {
+    "wD": "819/2425",
+    "wB": "803/2425",
+    "wZ": "803/2425"
+  },
+  "weights": {
+    "wD": 0.3377319587628866,
+    "wB": 0.3311340206185567,
+    "wZ": 0.3311340206185567
+  },
+  "weights_display": {
+    "wD": "0.338",
+    "wB": "0.331",
+    "wZ": "0.331"
+  },
+  "vector_D_B_Z": [
+    "819/2425",
+    "803/2425",
+    "803/2425"
+  ],
+  "source_sha256": "da5f3796419f191caaa789488ceb716c12e66653c82ec24a08d74ae5318afd79",
+  "mapping": {
+    "Q1": "Z",
+    "Q2": "B",
+    "Q3": "D"
+  },
+  "rule": "Each selected item mean divided by sum of Q1,Q2,Q3 means",
+  "interpretation": "survey-informed priority profile; transparent heuristic, not estimated psychological coefficients"
+}

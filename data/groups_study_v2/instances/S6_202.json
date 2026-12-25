@@ -1,0 +1,4625 @@
+{
+  "id": "S6-202-groups-urban24-six-to-seven-v2",
+  "preset": "S6",
+  "generation_seed": 202,
+  "days": {
+    "D1": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7"
+    ],
+    "D2": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7"
+    ],
+    "D3": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7"
+    ],
+    "D4": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7"
+    ],
+    "D5": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7"
+    ]
+  },
+  "bells": {
+    "D1:P1": [
+      480,
+      525
+    ],
+    "D1:P2": [
+      530,
+      575
+    ],
+    "D1:P3": [
+      590,
+      635
+    ],
+    "D1:P4": [
+      640,
+      685
+    ],
+    "D1:P5": [
+      700,
+      745
+    ],
+    "D1:P6": [
+      750,
+      795
+    ],
+    "D1:P7": [
+      800,
+      845
+    ],
+    "D2:P1": [
+      480,
+      525
+    ],
+    "D2:P2": [
+      530,
+      575
+    ],
+    "D2:P3": [
+      590,
+      635
+    ],
+    "D2:P4": [
+      640,
+      685
+    ],
+    "D2:P5": [
+      700,
+      745
+    ],
+    "D2:P6": [
+      750,
+      795
+    ],
+    "D2:P7": [
+      800,
+      845
+    ],
+    "D3:P1": [
+      480,
+      525
+    ],
+    "D3:P2": [
+      530,
+      575
+    ],
+    "D3:P3": [
+      590,
+      635
+    ],
+    "D3:P4": [
+      640,
+      685
+    ],
+    "D3:P5": [
+      700,
+      745
+    ],
+    "D3:P6": [
+      750,
+      795
+    ],
+    "D3:P7": [
+      800,
+      845
+    ],
+    "D4:P1": [
+      480,
+      525
+    ],
+    "D4:P2": [
+      530,
+      575
+    ],
+    "D4:P3": [
+      590,
+      635
+    ],
+    "D4:P4": [
+      640,
+      685
+    ],
+    "D4:P5": [
+      700,
+      745
+    ],
+    "D4:P6": [
+      750,
+      795
+    ],
+    "D4:P7": [
+      800,
+      845
+    ],
+    "D5:P1": [
+      480,
+      525
+    ],
+    "D5:P2": [
+      530,
+      575
+    ],
+    "D5:P3": [
+      590,
+      635
+    ],
+    "D5:P4": [
+      640,
+      685
+    ],
+    "D5:P5": [
+      700,
+      745
+    ],
+    "D5:P6": [
+      750,
+      795
+    ],
+    "D5:P7": [
+      800,
+      845
+    ]
+  },
+  "classes": {
+    "C01": {
+      "grade": 10,
+      "parallel": "10",
+      "language": "kk",
+      "size": 24,
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ],
+      "lower": {
+        "D1": 6,
+        "D2": 6,
+        "D3": 6,
+        "D4": 6,
+        "D5": 6
+      },
+      "upper": {
+        "D1": 7,
+        "D2": 7,
+        "D3": 7,
+        "D4": 7,
+        "D5": 7
+      },
+      "eta": {
+        "D1": 7,
+        "D2": 7,
+        "D3": 7,
+        "D4": 7,
+        "D5": 7
+      },
+      "weekly_cap": 36
+    },
+    "C02": {
+      "grade": 10,
+      "parallel": "10",
+      "language": "kk",
+      "size": 24,
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ],
+      "lower": {
+        "D1": 6,
+        "D2": 6,
+        "D3": 6,
+        "D4": 6,
+        "D5": 6
+      },
+      "upper": {
+        "D1": 7,
+        "D2": 7,
+        "D3": 7,
+        "D4": 7,
+        "D5": 7
+      },
+      "eta": {
+        "D1": 7,
+        "D2": 7,
+        "D3": 7,
+        "D4": 7,
+        "D5": 7
+      },
+      "weekly_cap": 36
+    },
+    "C03": {
+      "grade": 10,
+      "parallel": "10",
+      "language": "kk",
+      "size": 24,
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ],
+      "lower": {
+        "D1": 6,
+        "D2": 6,
+        "D3": 6,
+        "D4": 6,
+        "D5": 6
+      },
+      "upper": {
+        "D1": 7,
+        "D2": 7,
+        "D3": 7,
+        "D4": 7,
+        "D5": 7
+      },
+      "eta": {
+        "D1": 7,
+        "D2": 7,
+        "D3": 7,
+        "D4": 7,
+        "D5": 7
+      },
+      "weekly_cap": 36
+    },
+    "C04": {
+      "grade": 11,
+      "parallel": "11",
+      "language": "kk",
+      "size": 24,
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ],
+      "lower": {
+        "D1": 6,
+        "D2": 6,
+        "D3": 6,
+        "D4": 6,
+        "D5": 6
+      },
+      "upper": {
+        "D1": 7,
+        "D2": 7,
+        "D3": 7,
+        "D4": 7,
+        "D5": 7
+      },
+      "eta": {
+        "D1": 7,
+        "D2": 7,
+        "D3": 7,
+        "D4": 7,
+        "D5": 7
+      },
+      "weekly_cap": 36
+    },
+    "C05": {
+      "grade": 11,
+      "parallel": "11",
+      "language": "kk",
+      "size": 24,
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ],
+      "lower": {
+        "D1": 6,
+        "D2": 6,
+        "D3": 6,
+        "D4": 6,
+        "D5": 6
+      },
+      "upper": {
+        "D1": 7,
+        "D2": 7,
+        "D3": 7,
+        "D4": 7,
+        "D5": 7
+      },
+      "eta": {
+        "D1": 7,
+        "D2": 7,
+        "D3": 7,
+        "D4": 7,
+        "D5": 7
+      },
+      "weekly_cap": 36
+    },
+    "C06": {
+      "grade": 11,
+      "parallel": "11",
+      "language": "kk",
+      "size": 24,
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ],
+      "lower": {
+        "D1": 6,
+        "D2": 6,
+        "D3": 6,
+        "D4": 6,
+        "D5": 6
+      },
+      "upper": {
+        "D1": 7,
+        "D2": 7,
+        "D3": 7,
+        "D4": 7,
+        "D5": 7
+      },
+      "eta": {
+        "D1": 7,
+        "D2": 7,
+        "D3": 7,
+        "D4": 7,
+        "D5": 7
+      },
+      "weekly_cap": 36
+    }
+  },
+  "subjects": {
+    "S1": {
+      "category": "math",
+      "teaching_language": "kk",
+      "equipment": [],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ]
+    },
+    "S2": {
+      "category": "russian_language",
+      "teaching_language": "ru",
+      "equipment": [],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ]
+    },
+    "S3": {
+      "category": "foreign_language",
+      "teaching_language": "foreign",
+      "equipment": [],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ]
+    },
+    "S4": {
+      "category": "physics",
+      "teaching_language": "kk",
+      "equipment": [
+        "lab"
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ]
+    },
+    "S5": {
+      "category": "chemistry",
+      "teaching_language": "kk",
+      "equipment": [
+        "lab"
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ]
+    },
+    "S6": {
+      "category": "biology",
+      "teaching_language": "kk",
+      "equipment": [
+        "lab"
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ]
+    },
+    "S7": {
+      "category": "history",
+      "teaching_language": "kk",
+      "equipment": [],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ]
+    },
+    "S8": {
+      "category": "kazakh_language",
+      "teaching_language": "kk",
+      "equipment": [],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ]
+    },
+    "S9": {
+      "category": "kazakh_literature",
+      "teaching_language": "kk",
+      "equipment": [],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ]
+    },
+    "S10": {
+      "category": "geography",
+      "teaching_language": "kk",
+      "equipment": [],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ]
+    },
+    "S11": {
+      "category": "physical_education",
+      "teaching_language": "kk",
+      "equipment": [
+        "gym"
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ]
+    },
+    "S12": {
+      "category": "informatics",
+      "teaching_language": "kk",
+      "equipment": [
+        "computers"
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ]
+    }
+  },
+  "curriculum": {
+    "C01": {
+      "S1": {
+        "h": 5,
+        "L": 11,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "math",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S2": {
+        "h": 2,
+        "L": 11,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "russian_language",
+        "instruction_language": "kk",
+        "teaching_language": "ru",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S3": {
+        "h": 3,
+        "L": 10,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "foreign_language",
+        "instruction_language": "kk",
+        "teaching_language": "foreign",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly.",
+        "groups": {
+          "G1": 12,
+          "G2": 12
+        }
+      },
+      "S4": {
+        "h": 3,
+        "L": 9,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "physics",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S5": {
+        "h": 2,
+        "L": 9,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "chemistry",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S6": {
+        "h": 2,
+        "L": 9,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "biology",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S7": {
+        "h": 2,
+        "L": 8,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "history",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S8": {
+        "h": 2,
+        "L": 7,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "kazakh_language",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S9": {
+        "h": 2,
+        "L": 7,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "kazakh_literature",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S10": {
+        "h": 2,
+        "L": 6,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "geography",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S11": {
+        "h": 3,
+        "L": 5,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "physical_education",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S12": {
+        "h": 2,
+        "L": 9,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "informatics",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly.",
+        "groups": {
+          "G1": 12,
+          "G2": 12
+        }
+      }
+    },
+    "C02": {
+      "S1": {
+        "h": 5,
+        "L": 11,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "math",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S2": {
+        "h": 2,
+        "L": 11,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "russian_language",
+        "instruction_language": "kk",
+        "teaching_language": "ru",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S3": {
+        "h": 3,
+        "L": 10,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "foreign_language",
+        "instruction_language": "kk",
+        "teaching_language": "foreign",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly.",
+        "groups": {
+          "G1": 12,
+          "G2": 12
+        }
+      },
+      "S4": {
+        "h": 3,
+        "L": 9,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "physics",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S5": {
+        "h": 2,
+        "L": 9,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "chemistry",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S6": {
+        "h": 2,
+        "L": 9,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "biology",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S7": {
+        "h": 2,
+        "L": 8,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "history",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S8": {
+        "h": 2,
+        "L": 7,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "kazakh_language",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S9": {
+        "h": 2,
+        "L": 7,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "kazakh_literature",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S10": {
+        "h": 2,
+        "L": 6,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "geography",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S11": {
+        "h": 3,
+        "L": 5,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "physical_education",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S12": {
+        "h": 2,
+        "L": 9,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "informatics",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly.",
+        "groups": {
+          "G1": 12,
+          "G2": 12
+        }
+      }
+    },
+    "C03": {
+      "S1": {
+        "h": 5,
+        "L": 11,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "math",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S2": {
+        "h": 2,
+        "L": 11,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "russian_language",
+        "instruction_language": "kk",
+        "teaching_language": "ru",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S3": {
+        "h": 3,
+        "L": 10,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "foreign_language",
+        "instruction_language": "kk",
+        "teaching_language": "foreign",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly.",
+        "groups": {
+          "G1": 12,
+          "G2": 12
+        }
+      },
+      "S4": {
+        "h": 3,
+        "L": 9,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "physics",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S5": {
+        "h": 2,
+        "L": 9,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "chemistry",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S6": {
+        "h": 2,
+        "L": 9,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "biology",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S7": {
+        "h": 2,
+        "L": 8,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "history",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S8": {
+        "h": 2,
+        "L": 7,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "kazakh_language",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S9": {
+        "h": 2,
+        "L": 7,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "kazakh_literature",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S10": {
+        "h": 2,
+        "L": 6,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "geography",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S11": {
+        "h": 3,
+        "L": 5,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "physical_education",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S12": {
+        "h": 2,
+        "L": 9,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "informatics",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly.",
+        "groups": {
+          "G1": 12,
+          "G2": 12
+        }
+      }
+    },
+    "C04": {
+      "S1": {
+        "h": 5,
+        "L": 11,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "math",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S2": {
+        "h": 2,
+        "L": 11,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "russian_language",
+        "instruction_language": "kk",
+        "teaching_language": "ru",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S3": {
+        "h": 3,
+        "L": 10,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "foreign_language",
+        "instruction_language": "kk",
+        "teaching_language": "foreign",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly.",
+        "groups": {
+          "G1": 12,
+          "G2": 12
+        }
+      },
+      "S4": {
+        "h": 3,
+        "L": 9,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "physics",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S5": {
+        "h": 2,
+        "L": 9,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "chemistry",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S6": {
+        "h": 2,
+        "L": 9,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "biology",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S7": {
+        "h": 2,
+        "L": 8,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "history",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S8": {
+        "h": 2,
+        "L": 7,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "kazakh_language",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S9": {
+        "h": 2,
+        "L": 7,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "kazakh_literature",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S10": {
+        "h": 2,
+        "L": 6,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "geography",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S11": {
+        "h": 3,
+        "L": 5,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "physical_education",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S12": {
+        "h": 2,
+        "L": 9,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "informatics",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly.",
+        "groups": {
+          "G1": 12,
+          "G2": 12
+        }
+      }
+    },
+    "C05": {
+      "S1": {
+        "h": 5,
+        "L": 11,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "math",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S2": {
+        "h": 2,
+        "L": 11,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "russian_language",
+        "instruction_language": "kk",
+        "teaching_language": "ru",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S3": {
+        "h": 3,
+        "L": 10,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "foreign_language",
+        "instruction_language": "kk",
+        "teaching_language": "foreign",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly.",
+        "groups": {
+          "G1": 12,
+          "G2": 12
+        }
+      },
+      "S4": {
+        "h": 3,
+        "L": 9,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "physics",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S5": {
+        "h": 2,
+        "L": 9,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "chemistry",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S6": {
+        "h": 2,
+        "L": 9,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "biology",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S7": {
+        "h": 2,
+        "L": 8,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "history",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S8": {
+        "h": 2,
+        "L": 7,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "kazakh_language",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S9": {
+        "h": 2,
+        "L": 7,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "kazakh_literature",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S10": {
+        "h": 2,
+        "L": 6,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "geography",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S11": {
+        "h": 3,
+        "L": 5,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "physical_education",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S12": {
+        "h": 2,
+        "L": 9,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "informatics",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly.",
+        "groups": {
+          "G1": 12,
+          "G2": 12
+        }
+      }
+    },
+    "C06": {
+      "S1": {
+        "h": 5,
+        "L": 11,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "math",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S2": {
+        "h": 2,
+        "L": 11,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "russian_language",
+        "instruction_language": "kk",
+        "teaching_language": "ru",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S3": {
+        "h": 3,
+        "L": 10,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "foreign_language",
+        "instruction_language": "kk",
+        "teaching_language": "foreign",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly.",
+        "groups": {
+          "G1": 12,
+          "G2": 12
+        }
+      },
+      "S4": {
+        "h": 3,
+        "L": 9,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "physics",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S5": {
+        "h": 2,
+        "L": 9,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "chemistry",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S6": {
+        "h": 2,
+        "L": 9,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "biology",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S7": {
+        "h": 2,
+        "L": 8,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "history",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S8": {
+        "h": 2,
+        "L": 7,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "kazakh_language",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S9": {
+        "h": 2,
+        "L": 7,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "kazakh_literature",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S10": {
+        "h": 2,
+        "L": 6,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "geography",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S11": {
+        "h": 3,
+        "L": 5,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "physical_education",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly."
+      },
+      "S12": {
+        "h": 2,
+        "L": 9,
+        "daily_cap": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 2,
+          "D4": 2,
+          "D5": 2
+        },
+        "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+        "lookup_date": "2026-10-06",
+        "category": "informatics",
+        "instruction_language": "kk",
+        "teaching_language": "kk",
+        "rationale": "Exact category in Appendix 4; language rule applied explicitly.",
+        "groups": {
+          "G1": 12,
+          "G2": 12
+        }
+      }
+    }
+  },
+  "teachers": {
+    "T001": {
+      "qualified": [
+        [
+          "C01",
+          "S2"
+        ],
+        [
+          "C01",
+          "S3"
+        ],
+        [
+          "C02",
+          "S2"
+        ],
+        [
+          "C02",
+          "S3"
+        ],
+        [
+          "C03",
+          "S2"
+        ],
+        [
+          "C03",
+          "S3"
+        ],
+        [
+          "C04",
+          "S2"
+        ],
+        [
+          "C04",
+          "S3"
+        ],
+        [
+          "C05",
+          "S2"
+        ],
+        [
+          "C05",
+          "S3"
+        ],
+        [
+          "C06",
+          "S2"
+        ],
+        [
+          "C06",
+          "S3"
+        ]
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ],
+      "daily_cap": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "weekly_cap": 20
+    },
+    "T002": {
+      "qualified": [
+        [
+          "C01",
+          "S7"
+        ],
+        [
+          "C01",
+          "S8"
+        ],
+        [
+          "C02",
+          "S7"
+        ],
+        [
+          "C02",
+          "S8"
+        ],
+        [
+          "C03",
+          "S7"
+        ],
+        [
+          "C03",
+          "S8"
+        ],
+        [
+          "C04",
+          "S7"
+        ],
+        [
+          "C04",
+          "S8"
+        ],
+        [
+          "C05",
+          "S7"
+        ],
+        [
+          "C05",
+          "S8"
+        ],
+        [
+          "C06",
+          "S7"
+        ],
+        [
+          "C06",
+          "S8"
+        ]
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ],
+      "daily_cap": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "weekly_cap": 20
+    },
+    "T003": {
+      "qualified": [
+        [
+          "C01",
+          "S10"
+        ],
+        [
+          "C01",
+          "S11"
+        ],
+        [
+          "C02",
+          "S10"
+        ],
+        [
+          "C02",
+          "S11"
+        ],
+        [
+          "C03",
+          "S10"
+        ],
+        [
+          "C03",
+          "S11"
+        ],
+        [
+          "C04",
+          "S10"
+        ],
+        [
+          "C04",
+          "S11"
+        ],
+        [
+          "C05",
+          "S10"
+        ],
+        [
+          "C05",
+          "S11"
+        ],
+        [
+          "C06",
+          "S10"
+        ],
+        [
+          "C06",
+          "S11"
+        ]
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ],
+      "daily_cap": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "weekly_cap": 20
+    },
+    "T004": {
+      "qualified": [
+        [
+          "C01",
+          "S11"
+        ],
+        [
+          "C01",
+          "S12"
+        ],
+        [
+          "C02",
+          "S11"
+        ],
+        [
+          "C02",
+          "S12"
+        ],
+        [
+          "C03",
+          "S11"
+        ],
+        [
+          "C03",
+          "S12"
+        ],
+        [
+          "C04",
+          "S11"
+        ],
+        [
+          "C04",
+          "S12"
+        ],
+        [
+          "C05",
+          "S11"
+        ],
+        [
+          "C05",
+          "S12"
+        ],
+        [
+          "C06",
+          "S11"
+        ],
+        [
+          "C06",
+          "S12"
+        ]
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ],
+      "daily_cap": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "weekly_cap": 20
+    },
+    "T005": {
+      "qualified": [
+        [
+          "C01",
+          "S5"
+        ],
+        [
+          "C01",
+          "S6"
+        ],
+        [
+          "C02",
+          "S5"
+        ],
+        [
+          "C02",
+          "S6"
+        ],
+        [
+          "C03",
+          "S5"
+        ],
+        [
+          "C03",
+          "S6"
+        ],
+        [
+          "C04",
+          "S5"
+        ],
+        [
+          "C04",
+          "S6"
+        ],
+        [
+          "C05",
+          "S5"
+        ],
+        [
+          "C05",
+          "S6"
+        ],
+        [
+          "C06",
+          "S5"
+        ],
+        [
+          "C06",
+          "S6"
+        ]
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ],
+      "daily_cap": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "weekly_cap": 20
+    },
+    "T006": {
+      "qualified": [
+        [
+          "C01",
+          "S2"
+        ],
+        [
+          "C01",
+          "S3"
+        ],
+        [
+          "C02",
+          "S2"
+        ],
+        [
+          "C02",
+          "S3"
+        ],
+        [
+          "C03",
+          "S2"
+        ],
+        [
+          "C03",
+          "S3"
+        ],
+        [
+          "C04",
+          "S2"
+        ],
+        [
+          "C04",
+          "S3"
+        ],
+        [
+          "C05",
+          "S2"
+        ],
+        [
+          "C05",
+          "S3"
+        ],
+        [
+          "C06",
+          "S2"
+        ],
+        [
+          "C06",
+          "S3"
+        ]
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ],
+      "daily_cap": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "weekly_cap": 20
+    },
+    "T007": {
+      "qualified": [
+        [
+          "C01",
+          "S5"
+        ],
+        [
+          "C01",
+          "S6"
+        ],
+        [
+          "C02",
+          "S5"
+        ],
+        [
+          "C02",
+          "S6"
+        ],
+        [
+          "C03",
+          "S5"
+        ],
+        [
+          "C03",
+          "S6"
+        ],
+        [
+          "C04",
+          "S5"
+        ],
+        [
+          "C04",
+          "S6"
+        ],
+        [
+          "C05",
+          "S5"
+        ],
+        [
+          "C05",
+          "S6"
+        ],
+        [
+          "C06",
+          "S5"
+        ],
+        [
+          "C06",
+          "S6"
+        ]
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ],
+      "daily_cap": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "weekly_cap": 20
+    },
+    "T008": {
+      "qualified": [
+        [
+          "C01",
+          "S3"
+        ],
+        [
+          "C01",
+          "S4"
+        ],
+        [
+          "C02",
+          "S3"
+        ],
+        [
+          "C02",
+          "S4"
+        ],
+        [
+          "C03",
+          "S3"
+        ],
+        [
+          "C03",
+          "S4"
+        ],
+        [
+          "C04",
+          "S3"
+        ],
+        [
+          "C04",
+          "S4"
+        ],
+        [
+          "C05",
+          "S3"
+        ],
+        [
+          "C05",
+          "S4"
+        ],
+        [
+          "C06",
+          "S3"
+        ],
+        [
+          "C06",
+          "S4"
+        ]
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ],
+      "daily_cap": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "weekly_cap": 20
+    },
+    "T009": {
+      "qualified": [
+        [
+          "C01",
+          "S8"
+        ],
+        [
+          "C01",
+          "S9"
+        ],
+        [
+          "C02",
+          "S8"
+        ],
+        [
+          "C02",
+          "S9"
+        ],
+        [
+          "C03",
+          "S8"
+        ],
+        [
+          "C03",
+          "S9"
+        ],
+        [
+          "C04",
+          "S8"
+        ],
+        [
+          "C04",
+          "S9"
+        ],
+        [
+          "C05",
+          "S8"
+        ],
+        [
+          "C05",
+          "S9"
+        ],
+        [
+          "C06",
+          "S8"
+        ],
+        [
+          "C06",
+          "S9"
+        ]
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ],
+      "daily_cap": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "weekly_cap": 20
+    },
+    "T010": {
+      "qualified": [
+        [
+          "C01",
+          "S4"
+        ],
+        [
+          "C01",
+          "S5"
+        ],
+        [
+          "C02",
+          "S4"
+        ],
+        [
+          "C02",
+          "S5"
+        ],
+        [
+          "C03",
+          "S4"
+        ],
+        [
+          "C03",
+          "S5"
+        ],
+        [
+          "C04",
+          "S4"
+        ],
+        [
+          "C04",
+          "S5"
+        ],
+        [
+          "C05",
+          "S4"
+        ],
+        [
+          "C05",
+          "S5"
+        ],
+        [
+          "C06",
+          "S4"
+        ],
+        [
+          "C06",
+          "S5"
+        ]
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ],
+      "daily_cap": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "weekly_cap": 20
+    },
+    "T011": {
+      "qualified": [
+        [
+          "C01",
+          "S1"
+        ],
+        [
+          "C01",
+          "S2"
+        ],
+        [
+          "C02",
+          "S1"
+        ],
+        [
+          "C02",
+          "S2"
+        ],
+        [
+          "C03",
+          "S1"
+        ],
+        [
+          "C03",
+          "S2"
+        ],
+        [
+          "C04",
+          "S1"
+        ],
+        [
+          "C04",
+          "S2"
+        ],
+        [
+          "C05",
+          "S1"
+        ],
+        [
+          "C05",
+          "S2"
+        ],
+        [
+          "C06",
+          "S1"
+        ],
+        [
+          "C06",
+          "S2"
+        ]
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ],
+      "daily_cap": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "weekly_cap": 20
+    },
+    "T012": {
+      "qualified": [
+        [
+          "C01",
+          "S3"
+        ],
+        [
+          "C01",
+          "S4"
+        ],
+        [
+          "C02",
+          "S3"
+        ],
+        [
+          "C02",
+          "S4"
+        ],
+        [
+          "C03",
+          "S3"
+        ],
+        [
+          "C03",
+          "S4"
+        ],
+        [
+          "C04",
+          "S3"
+        ],
+        [
+          "C04",
+          "S4"
+        ],
+        [
+          "C05",
+          "S3"
+        ],
+        [
+          "C05",
+          "S4"
+        ],
+        [
+          "C06",
+          "S3"
+        ],
+        [
+          "C06",
+          "S4"
+        ]
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ],
+      "daily_cap": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "weekly_cap": 20
+    },
+    "T013": {
+      "qualified": [
+        [
+          "C01",
+          "S4"
+        ],
+        [
+          "C01",
+          "S5"
+        ],
+        [
+          "C02",
+          "S4"
+        ],
+        [
+          "C02",
+          "S5"
+        ],
+        [
+          "C03",
+          "S4"
+        ],
+        [
+          "C03",
+          "S5"
+        ],
+        [
+          "C04",
+          "S4"
+        ],
+        [
+          "C04",
+          "S5"
+        ],
+        [
+          "C05",
+          "S4"
+        ],
+        [
+          "C05",
+          "S5"
+        ],
+        [
+          "C06",
+          "S4"
+        ],
+        [
+          "C06",
+          "S5"
+        ]
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ],
+      "daily_cap": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "weekly_cap": 20
+    },
+    "T014": {
+      "qualified": [
+        [
+          "C01",
+          "S12"
+        ],
+        [
+          "C01",
+          "S1"
+        ],
+        [
+          "C02",
+          "S12"
+        ],
+        [
+          "C02",
+          "S1"
+        ],
+        [
+          "C03",
+          "S12"
+        ],
+        [
+          "C03",
+          "S1"
+        ],
+        [
+          "C04",
+          "S12"
+        ],
+        [
+          "C04",
+          "S1"
+        ],
+        [
+          "C05",
+          "S12"
+        ],
+        [
+          "C05",
+          "S1"
+        ],
+        [
+          "C06",
+          "S12"
+        ],
+        [
+          "C06",
+          "S1"
+        ]
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ],
+      "daily_cap": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "weekly_cap": 20
+    },
+    "T015": {
+      "qualified": [
+        [
+          "C01",
+          "S6"
+        ],
+        [
+          "C01",
+          "S7"
+        ],
+        [
+          "C02",
+          "S6"
+        ],
+        [
+          "C02",
+          "S7"
+        ],
+        [
+          "C03",
+          "S6"
+        ],
+        [
+          "C03",
+          "S7"
+        ],
+        [
+          "C04",
+          "S6"
+        ],
+        [
+          "C04",
+          "S7"
+        ],
+        [
+          "C05",
+          "S6"
+        ],
+        [
+          "C05",
+          "S7"
+        ],
+        [
+          "C06",
+          "S6"
+        ],
+        [
+          "C06",
+          "S7"
+        ]
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ],
+      "daily_cap": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "weekly_cap": 20
+    },
+    "T016": {
+      "qualified": [
+        [
+          "C01",
+          "S9"
+        ],
+        [
+          "C01",
+          "S10"
+        ],
+        [
+          "C02",
+          "S9"
+        ],
+        [
+          "C02",
+          "S10"
+        ],
+        [
+          "C03",
+          "S9"
+        ],
+        [
+          "C03",
+          "S10"
+        ],
+        [
+          "C04",
+          "S9"
+        ],
+        [
+          "C04",
+          "S10"
+        ],
+        [
+          "C05",
+          "S9"
+        ],
+        [
+          "C05",
+          "S10"
+        ],
+        [
+          "C06",
+          "S9"
+        ],
+        [
+          "C06",
+          "S10"
+        ]
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ],
+      "daily_cap": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "weekly_cap": 20
+    },
+    "T017": {
+      "qualified": [
+        [
+          "C01",
+          "S6"
+        ],
+        [
+          "C01",
+          "S7"
+        ],
+        [
+          "C02",
+          "S6"
+        ],
+        [
+          "C02",
+          "S7"
+        ],
+        [
+          "C03",
+          "S6"
+        ],
+        [
+          "C03",
+          "S7"
+        ],
+        [
+          "C04",
+          "S6"
+        ],
+        [
+          "C04",
+          "S7"
+        ],
+        [
+          "C05",
+          "S6"
+        ],
+        [
+          "C05",
+          "S7"
+        ],
+        [
+          "C06",
+          "S6"
+        ],
+        [
+          "C06",
+          "S7"
+        ]
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ],
+      "daily_cap": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "weekly_cap": 20
+    },
+    "T018": {
+      "qualified": [
+        [
+          "C01",
+          "S1"
+        ],
+        [
+          "C01",
+          "S2"
+        ],
+        [
+          "C02",
+          "S1"
+        ],
+        [
+          "C02",
+          "S2"
+        ],
+        [
+          "C03",
+          "S1"
+        ],
+        [
+          "C03",
+          "S2"
+        ],
+        [
+          "C04",
+          "S1"
+        ],
+        [
+          "C04",
+          "S2"
+        ],
+        [
+          "C05",
+          "S1"
+        ],
+        [
+          "C05",
+          "S2"
+        ],
+        [
+          "C06",
+          "S1"
+        ],
+        [
+          "C06",
+          "S2"
+        ]
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ],
+      "daily_cap": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "weekly_cap": 20
+    }
+  },
+  "rooms": {
+    "R01": {
+      "capacity": 24,
+      "equipment": [
+        "lab"
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ]
+    },
+    "R02": {
+      "capacity": 24,
+      "equipment": [],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ]
+    },
+    "R03": {
+      "capacity": 24,
+      "equipment": [
+        "lab"
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ]
+    },
+    "R04": {
+      "capacity": 24,
+      "equipment": [
+        "gym"
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ]
+    },
+    "R05": {
+      "capacity": 24,
+      "equipment": [],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ]
+    },
+    "R06": {
+      "capacity": 24,
+      "equipment": [
+        "computers"
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ]
+    },
+    "R_ADD_COMPUTERS_01": {
+      "capacity": 24,
+      "equipment": [
+        "computers"
+      ],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ]
+    },
+    "R_ADD_GENERAL_01": {
+      "capacity": 24,
+      "equipment": [],
+      "available": [
+        "D1:P1",
+        "D1:P2",
+        "D1:P3",
+        "D1:P4",
+        "D1:P5",
+        "D1:P6",
+        "D1:P7",
+        "D2:P1",
+        "D2:P2",
+        "D2:P3",
+        "D2:P4",
+        "D2:P5",
+        "D2:P6",
+        "D2:P7",
+        "D3:P1",
+        "D3:P2",
+        "D3:P3",
+        "D3:P4",
+        "D3:P5",
+        "D3:P6",
+        "D3:P7",
+        "D4:P1",
+        "D4:P2",
+        "D4:P3",
+        "D4:P4",
+        "D4:P5",
+        "D4:P6",
+        "D4:P7",
+        "D5:P1",
+        "D5:P2",
+        "D5:P3",
+        "D5:P4",
+        "D5:P5",
+        "D5:P6",
+        "D5:P7"
+      ]
+    }
+  },
+  "policies": {
+    "same_teacher": false,
+    "contiguous": true
+  },
+  "fixed": [],
+  "K": {
+    "D1": "18/100",
+    "D2": "23/100",
+    "D3": "23/100",
+    "D4": "20/100",
+    "D5": "16/100"
+  },
+  "M": {
+    "D1:P1": 1,
+    "D1:P2": 0,
+    "D1:P3": 0,
+    "D1:P4": 1,
+    "D1:P5": 1,
+    "D1:P6": 2,
+    "D1:P7": 2,
+    "D2:P1": 1,
+    "D2:P2": 0,
+    "D2:P3": 0,
+    "D2:P4": 1,
+    "D2:P5": 1,
+    "D2:P6": 2,
+    "D2:P7": 2,
+    "D3:P1": 1,
+    "D3:P2": 0,
+    "D3:P3": 0,
+    "D3:P4": 1,
+    "D3:P5": 1,
+    "D3:P6": 2,
+    "D3:P7": 2,
+    "D4:P1": 1,
+    "D4:P2": 0,
+    "D4:P3": 0,
+    "D4:P4": 1,
+    "D4:P5": 1,
+    "D4:P6": 2,
+    "D4:P7": 2,
+    "D5:P1": 1,
+    "D5:P2": 0,
+    "D5:P3": 0,
+    "D5:P4": 1,
+    "D5:P5": 1,
+    "D5:P6": 2,
+    "D5:P7": 2
+  },
+  "weights": [
+    "819/2425",
+    "803/2425",
+    "803/2425"
+  ],
+  "normative": {
+    "source": "https://old.adilet.zan.kz/kaz/docs/V2100023890",
+    "standard": "https://old.adilet.zan.kz/kaz/docs/V2200029031",
+    "lookup_date": "2026-10-06",
+    "weekly_cap": 36,
+    "single_shift": true,
+    "not_checked": [
+      "electives",
+      "individual_choice",
+      "asynchronous_or_different_subject_groups",
+      "partial_subject_splitting",
+      "alternating_weeks",
+      "travel_time",
+      "textbook_weight",
+      "within_lesson_screen_time",
+      "full_sanitary_audit",
+      "medical_or_pedagogical_effectiveness"
+    ]
+  },
+  "instance_seed": 202,
+  "seed_details": {
+    "class_size_stream": 40202,
+    "teacher_permutation_stream": 50202,
+    "room_permutation_stream": 60202,
+    "teacher_source_indices": [
+      13,
+      6,
+      9,
+      10,
+      4,
+      1,
+      16,
+      2,
+      7,
+      15,
+      12,
+      14,
+      3,
+      11,
+      5,
+      8,
+      17,
+      0
+    ],
+    "room_source_indices": [
+      1,
+      5,
+      0,
+      3,
+      4,
+      2
+    ]
+  },
+  "parent_input_hash": "fcfb080f07e415b24fe879f5ff452010a0f8ca9ac80074fcfc1f2c3eea3eee08",
+  "study_design": {
+    "protocol": "groups-urban24-six-to-seven-v2",
+    "synthetic": true,
+    "settlement": "urban",
+    "class_size": 24,
+    "split_categories": [
+      "foreign_language",
+      "informatics"
+    ],
+    "group_sizes": [
+      12,
+      12
+    ],
+    "daily_periods": "P1-P7",
+    "division_source": "https://old.adilet.zan.kz/rus/docs/V2600039897/compare",
+    "division_paragraph": 33,
+    "source_checked": "2026-10-09",
+    "fixed_class_size_overrides_parent_class_size_stream": true,
+    "curriculum_note": "The 30-lesson curriculum remains a synthetic research plan, not a complete official curriculum.",
+    "seed_note": "Parent teacher and room permutations are preserved; class-size randomness is replaced by 24.",
+    "teacher_policy": "Keep the parent qualification pool and caps; audit necessary capacities.",
+    "room_policy": "Per six classes: 2 laboratories, 2 computer rooms, 1 gym and 3 general rooms.",
+    "daily_min": 6,
+    "daily_max": 7,
+    "daily_bounds_source": "User clarification 2026-10-09; research constraint, not a statutory daily minimum.",
+    "weekly_hours_note": "The unchanged 30-hour curriculum forces six lessons on each of five days. Seven requires more weekly subject hours.",
+    "contiguous_note": "One continuous daily block; leading/trailing empty periods are allowed by PDF equation (18).",
+    "pdf_reference": "docs/final_model_reference.pdf",
+    "pdf_sha256": "9c350bc8c3753f6227ae04965e662cd2bc8348c3b9c454ab7c0582ff8124cd72",
+    "pdf_scope_overrides": [
+      "synchronized_groups",
+      "daily_bounds_6_7",
+      "contiguous",
+      "class_size_24",
+      "expanded_rooms"
+    ],
+    "added_rooms": [
+      "R_ADD_COMPUTERS_01",
+      "R_ADD_GENERAL_01"
+    ]
+  }
+}

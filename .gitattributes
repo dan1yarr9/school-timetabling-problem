@@ -1,0 +1,4 @@
+# Preserve byte-exact evidence and source checksums on every platform.
+* -text whitespace=cr-at-eol
+# Raw scientific logs retain their original spacing and checksums.
+results/** -whitespace

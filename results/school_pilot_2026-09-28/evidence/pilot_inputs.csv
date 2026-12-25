@@ -1,0 +1,198 @@
+﻿class_id,subject,label,day,period,cell,marked_special,model_subject,model_teacher,model_room,disposition
+10а,history,тарих,D1,P1,L144,False,history,T010,unverified:10а,tariff_match_movable
+10а,english,ағыл,D1,P2,L145,False,english,unverified:10а:english,unverified:10а,unresolved_fixed
+10а,physics,физика,D1,P3,L146,False,physics,T001,proxy:physics,tariff_match_movable
+10а,kazakh,қазақ т,D1,P4,L147,False,kazakh,T027,unverified:10а,tariff_match_movable
+10а,russian,орыс т,D1,P5,L148,False,russian,T028,unverified:10а,tariff_match_movable
+10а,history,тарих,D1,P6,L149,False,history,T010,unverified:10а,tariff_match_movable
+10а,chemistry,химия,D2,P1,L151,False,chemistry,T023,proxy:chemistry,tariff_match_movable
+10а,history,тарих,D2,P2,L152,False,history,T010,unverified:10а,tariff_match_movable
+10а,geography,геогр,D2,P3,L153,False,geography,T038,unverified:10а,tariff_match_movable
+10а,math,матем,D2,P4,L154,False,math,T015,unverified:10а,tariff_match_movable
+10а,english,ағылш,D2,P5,L155,False,english,unverified:10а:english,unverified:10а,unresolved_fixed
+10а,kazakh,қазақ т,D2,P6,L156,False,kazakh,T027,unverified:10а,tariff_match_movable
+10а,pe,дене,D2,P7,L157,False,pe,T009,unverified:10а,tariff_match_fixed
+10а,history,тарих,D3,P1,L158,False,history,T010,unverified:10а,tariff_match_movable
+10а,biology,биол,D3,P2,L159,False,biology,T024,proxy:biology,tariff_match_movable
+10а,math,матем,D3,P3,L160,False,math,T015,unverified:10а,tariff_match_movable
+10а,russian,орыс т,D3,P4,L161,False,russian,T028,unverified:10а,tariff_match_movable
+10а,pe,дене,D3,P5,L162,False,pe,T009,unverified:10а,tariff_match_fixed
+10а,kazakh,қазақ т,D3,P6,L163,False,kazakh,T027,unverified:10а,tariff_match_movable
+10а,history,тарих,D3,P7,L164,False,history,T010,unverified:10а,tariff_match_movable
+10а,math,матем,D4,P1,L165,False,math,T015,unverified:10а,tariff_match_movable
+10а,english,ағыл,D4,P2,L166,False,english,unverified:10а:english,unverified:10а,unresolved_fixed
+10а,kazakh,қазақ т,D4,P3,L167,False,kazakh,T027,unverified:10а,tariff_match_movable
+10а,physics,физика,D4,P4,L168,False,physics,T001,proxy:physics,tariff_match_movable
+10а,biology,биолог,D4,P5,L169,False,biology,T024,proxy:biology,tariff_match_movable
+10а,history,тарих,D4,P6,L170,False,history,T010,unverified:10а,tariff_match_movable
+10а,chemistry,химия,D4,P7,L171,False,chemistry,T023,proxy:chemistry,tariff_match_movable
+10а,informatics,инфор,D5,P1,L172,False,informatics,unverified:10а:informatics,unverified:10а,unresolved_fixed
+10а,geography,геогр,D5,P2,L173,False,geography,T038,unverified:10а,tariff_match_movable
+10а,military,БӘД,D5,P3,L174,False,military,T016,unverified:10а,tariff_match_fixed
+10а,russian,орыс т,D5,P4,L175,False,russian,T028,unverified:10а,tariff_match_movable
+10а,kazakh,қазақ т,D5,P5,L176,False,kazakh,T027,unverified:10а,tariff_match_movable
+10а,pe,дене,D5,P6,L177,False,pe,T009,unverified:10а,tariff_match_fixed
+10а,history,тарих,D5,P7,L178,False,history,T010,unverified:10а,tariff_match_movable
+10б,chemistry,химия,D1,P1,M144,False,chemistry,T003,proxy:chemistry,tariff_match_movable
+10б,kazakh,қазақ т,D1,P2,M145,False,kazakh,T002,unverified:10б,tariff_match_movable
+10б,physics,физика,D1,P3,M146,False,physics,T017,proxy:physics,tariff_match_movable
+10б,russian,орыс т,D1,P4,M147,False,russian,T011,unverified:10б,tariff_match_movable
+10б,math,матем,D1,P5,M148,False,math,T034,unverified:10б,tariff_match_movable
+10б,biology,биолог,D1,P6,M149,False,biology,T024,proxy:biology,tariff_match_movable
+10б,informatics,информ,D2,P1,M151,False,informatics,unverified:10б:informatics,unverified:10б,unresolved_fixed
+10б,math,матем,D2,P2,M152,False,math,T034,unverified:10б,tariff_match_movable
+10б,physics,физика,D2,P3,M153,False,physics,T017,proxy:physics,tariff_match_movable
+10б,english,ағылш,D2,P4,M154,False,english,unverified:10б:english,unverified:10б,unresolved_fixed
+10б,history,тарих,D2,P5,M155,False,history,unverified:10б:history,unverified:10б,unresolved_fixed
+10б,pe,дене,D2,P6,M156,False,pe,T009,unverified:10б,tariff_match_fixed
+10б,chemistry,химия,D2,P7,M157,False,chemistry,T003,proxy:chemistry,tariff_match_movable
+10б,russian,орыс т,D3,P1,M158,False,russian,T011,unverified:10б,tariff_match_movable
+10б,math,матем,D3,P2,M159,False,math,T034,unverified:10б,tariff_match_movable
+10б,geography,геогр,D3,P3,M160,False,geography,T038,unverified:10б,tariff_match_movable
+10б,kazakh,қазақ т,D3,P4,M161,False,kazakh,T002,unverified:10б,tariff_match_movable
+10б,biology,биолог,D3,P5,M162,False,biology,T024,proxy:biology,tariff_match_movable
+10б,physics,физика,D3,P6,M163,False,physics,T017,proxy:physics,tariff_match_movable
+10б,safety,ЗжТ/ЖК,D3,P7,M164,False,safety,unverified:10б:safety,unverified:10б,unresolved_fixed
+10б,history,тарих,D4,P1,M165,False,history,unverified:10б:history,unverified:10б,unresolved_fixed
+10б,informatics,информ,D4,P2,M166,False,informatics,unverified:10б:informatics,unverified:10б,unresolved_fixed
+10б,kazakh,қазақ т,D4,P3,M167,False,kazakh,T002,unverified:10б,tariff_match_movable
+10б,english,ағылш,D4,P4,M168,False,english,unverified:10б:english,unverified:10б,unresolved_fixed
+10б,pe,дене,D4,P5,M169,False,pe,T009,unverified:10б,tariff_match_fixed
+10б,math,матем,D4,P6,M170,False,math,T034,unverified:10б,tariff_match_movable
+10б,military,БӘД,D5,P1,M172,False,military,T016,unverified:10б,tariff_match_fixed
+10б,law,құқық,D5,P2,M173,False,law,unverified:10б:law,unverified:10б,unresolved_fixed
+10б,history,тарих,D5,P3,M174,False,history,unverified:10б:history,unverified:10б,unresolved_fixed
+10б,pe,дене,D5,P4,M175,False,pe,T009,unverified:10б,tariff_match_fixed
+10б,geography,геогр,D5,P5,M176,False,geography,T038,unverified:10б,tariff_match_movable
+10б,math,матем,D5,P6,M177,False,math,T034,unverified:10б,tariff_match_movable
+10в,physics,физика,D1,P1,N144,False,physics,T017,proxy:physics,tariff_match_movable
+10в,math,матем,D1,P2,N145,False,math,T031,unverified:10в,tariff_match_movable
+10в,kazakh,қазақ т,D1,P3,N146,False,kazakh,T021,unverified:10в,tariff_match_movable
+10в,russian,орыс т,D1,P4,N147,False,russian,unverified:10в:russian,unverified:10в,unresolved_fixed
+10в,pe,дене,D1,P5,N148,False,pe,T009,unverified:10в,tariff_match_fixed
+10в,law,құқық,D1,P6,N149,False,law,unverified:10в:law,unverified:10в,unresolved_fixed
+10в,geography,геогр,D2,P1,N151,False,geography,T038,unverified:10в,tariff_match_movable
+10в,math,матем,D2,P2,N152,False,math,T031,unverified:10в,tariff_match_movable
+10в,english,ағылш,D2,P3,N153,False,english,unverified:10в:english,unverified:10в,unresolved_fixed
+10в,chemistry,химия,D2,P4,N154,False,chemistry,T023,proxy:chemistry,tariff_match_movable
+10в,biology,биолог,D2,P5,N155,False,biology,T024,proxy:biology,tariff_match_movable
+10в,history,тарих,D2,P6,N156,False,history,unverified:10в:history,unverified:10в,unresolved_fixed
+10в,math,матем(с),D2,P7,N157,True,math_special,unverified:10в:math_special,unverified:10в,unresolved_fixed
+10в,kazakh,қазақ т,D3,P1,N158,False,kazakh,T021,unverified:10в,tariff_match_movable
+10в,military,БӘД,D3,P2,N159,False,military,T016,unverified:10в,tariff_match_fixed
+10в,math,матем,D3,P3,N160,False,math,T031,unverified:10в,tariff_match_movable
+10в,pe,дене,D3,P4,N161,False,pe,T009,unverified:10в,tariff_match_fixed
+10в,physics,физика,D3,P5,N162,False,physics,T017,proxy:physics,tariff_match_movable
+10в,history,тарих,D3,P6,N163,False,history,unverified:10в:history,unverified:10в,unresolved_fixed
+10в,russian,орыс т,D3,P7,N164,False,russian,unverified:10в:russian,unverified:10в,unresolved_fixed
+10в,informatics,инфор,D4,P1,N165,False,informatics,unverified:10в:informatics,unverified:10в,unresolved_fixed
+10в,chemistry,химия,D4,P2,N166,False,chemistry,T023,proxy:chemistry,tariff_match_movable
+10в,english,ағылш,D4,P3,N167,False,english,unverified:10в:english,unverified:10в,unresolved_fixed
+10в,kazakh,қазақ т,D4,P4,N168,False,kazakh,T021,unverified:10в,tariff_match_movable
+10в,math,матем,D4,P5,N169,False,math,T031,unverified:10в,tariff_match_movable
+10в,biology,биолог,D4,P6,N170,False,biology,T024,proxy:biology,tariff_match_movable
+10в,pe,дене,D5,P1,N172,False,pe,T009,unverified:10в,tariff_match_fixed
+10в,math,матем,D5,P2,N173,False,math,T031,unverified:10в,tariff_match_movable
+10в,geography,геогр,D5,P3,N174,False,geography,T038,unverified:10в,tariff_match_movable
+10в,informatics,инфор,D5,P4,N175,False,informatics,unverified:10в:informatics,unverified:10в,unresolved_fixed
+10в,history,тарих,D5,P5,N176,False,history,unverified:10в:history,unverified:10в,unresolved_fixed
+10в,physics,физика,D5,P6,N177,False,physics,T017,proxy:physics,tariff_match_movable
+10в,math,матем(с),D5,P7,N178,True,math_special,unverified:10в:math_special,unverified:10в,unresolved_fixed
+11а,kazakh,қазақ т,D1,P1,O144,False,kazakh,T027,unverified:11а,tariff_match_movable
+11а,geography,геогр,D1,P2,O145,False,geography,T038,unverified:11а,tariff_match_movable
+11а,chemistry,химия,D1,P3,O146,False,chemistry,T003,proxy:chemistry,tariff_match_movable
+11а,history,тарих,D1,P4,O147,False,history,T026,unverified:11а,tariff_match_movable
+11а,english,ағылш,D1,P5,O148,False,english,unverified:11а:english,unverified:11а,unresolved_fixed
+11а,russian,орыс т,D1,P6,O149,False,russian,T011,unverified:11а,tariff_match_movable
+11а,pe,дене,D2,P1,O151,False,pe,T013,unverified:11а,tariff_match_fixed
+11а,history,тарих,D2,P2,O152,False,history,T026,unverified:11а,tariff_match_movable
+11а,russian,орыс т,D2,P3,O153,False,russian,T011,unverified:11а,tariff_match_movable
+11а,math,матем,D2,P4,O154,False,math,T031,unverified:11а,tariff_match_movable
+11а,physics,физика,D2,P5,O155,False,physics,T008,proxy:physics,tariff_match_movable
+11а,english,ағылш,D2,P6,O156,False,english,unverified:11а:english,unverified:11а,unresolved_fixed
+11а,kazakh,қазақ т,D2,P7,O157,False,kazakh,T027,unverified:11а,tariff_match_movable
+11а,biology,биолог,D3,P1,O158,False,biology,T025,proxy:biology,tariff_match_movable
+11а,informatics,инфор,D3,P2,O159,False,informatics,unverified:11а:informatics,unverified:11а,unresolved_fixed
+11а,history,тарих,D3,P3,O160,False,history,T026,unverified:11а,tariff_match_movable
+11а,physics,физика,D3,P4,O161,False,physics,T008,proxy:physics,tariff_match_movable
+11а,military,БӘД,D3,P5,O162,False,military,T016,unverified:11а,tariff_match_fixed
+11а,math,матем,D3,P6,O163,False,math,T031,unverified:11а,tariff_match_movable
+11а,kazakh,қазақ т,D3,P7,O164,False,kazakh,T027,unverified:11а,tariff_match_movable
+11а,english,ағылш,D4,P1,O165,False,english,unverified:11а:english,unverified:11а,unresolved_fixed
+11а,math,матем,D4,P2,O166,False,math,T031,unverified:11а,tariff_match_movable
+11а,history,тарих,D4,P3,O167,False,history,T026,unverified:11а,tariff_match_movable
+11а,kazakh,қазақ т,D4,P4,O168,False,kazakh,T027,unverified:11а,tariff_match_movable
+11а,history,тарих,D4,P5,O169,False,history,T026,unverified:11а,tariff_match_movable
+11а,chemistry,химия,D4,P6,O170,False,chemistry,T003,proxy:chemistry,tariff_match_movable
+11а,pe,дене,D4,P7,O171,False,pe,T013,unverified:11а,tariff_match_fixed
+11а,russian,орыс т,D5,P1,O172,False,russian,T011,unverified:11а,tariff_match_movable
+11а,kazakh,қазақ т,D5,P2,O173,False,kazakh,T027,unverified:11а,tariff_match_movable
+11а,history,тарих,D5,P3,O174,False,history,T026,unverified:11а,tariff_match_movable
+11а,geography,геогр,D5,P4,O175,False,geography,T038,unverified:11а,tariff_match_movable
+11а,pe,дене,D5,P5,O176,False,pe,T013,unverified:11а,tariff_match_fixed
+11а,history,тарих,D5,P6,O177,False,history,T026,unverified:11а,tariff_match_movable
+11а,biology,биолог,D5,P7,O178,False,biology,T025,proxy:biology,tariff_match_movable
+11б,history,тарих,D1,P1,P144,False,history,T037,unverified:11б,tariff_match_movable
+11б,physics,физика,D1,P2,P145,False,physics,T001,proxy:physics,tariff_match_movable
+11б,math,матем,D1,P3,P146,False,math,T034,unverified:11б,tariff_match_movable
+11б,geography,геогр,D1,P4,P147,False,geography,T038,unverified:11б,tariff_match_movable
+11б,russian,орыс т,D1,P5,P148,False,russian,T028,unverified:11б,tariff_match_movable
+11б,kazakh,қазақ т,D1,P6,P149,False,kazakh,T018,unverified:11б,tariff_match_movable
+11б,english,ағыл,D2,P1,P151,False,english,unverified:11б:english,unverified:11б,unresolved_fixed
+11б,informatics,инфор,D2,P2,P152,False,informatics,unverified:11б:informatics,unverified:11б,unresolved_fixed
+11б,chemistry,химия,D2,P3,P153,False,chemistry,T023,proxy:chemistry,tariff_match_movable
+11б,math,матем,D2,P4,P154,False,math,T034,unverified:11б,tariff_match_movable
+11б,geography,геогр,D2,P5,P155,False,geography,T038,unverified:11б,tariff_match_movable
+11б,pe,дене,D2,P6,P156,False,pe,T013,unverified:11б,tariff_match_fixed
+11б,kazakh,қазақ т,D2,P7,P157,False,kazakh,T018,unverified:11б,tariff_match_movable
+11б,military,БӘД,D3,P1,P158,False,military,T016,unverified:11б,tariff_match_fixed
+11б,russian,орыс т,D3,P2,P159,False,russian,T028,unverified:11б,tariff_match_movable
+11б,physics,физика,D3,P3,P160,False,physics,T001,proxy:physics,tariff_match_movable
+11б,biology,биолог,D3,P4,P161,False,biology,T025,proxy:biology,tariff_match_movable
+11б,math,матем,D3,P5,P162,False,math,T034,unverified:11б,tariff_match_movable
+11б,history,тарих,D3,P6,P163,False,history,T037,unverified:11б,tariff_match_movable
+11б,physics,физика,D4,P1,P165,False,physics,T001,proxy:physics,tariff_match_movable
+11б,math,матем,D4,P2,P166,False,math,T034,unverified:11б,tariff_match_movable
+11б,kazakh,қазақ т,D4,P3,P167,False,kazakh,T018,unverified:11б,tariff_match_movable
+11б,english,ағыл,D4,P4,P168,False,english,unverified:11б:english,unverified:11б,unresolved_fixed
+11б,pe,дене,D4,P5,P169,False,pe,T013,unverified:11б,tariff_match_fixed
+11б,history,тарих,D4,P6,P170,False,history,T037,unverified:11б,tariff_match_movable
+11б,pe,дене,D5,P1,P172,False,pe,T013,unverified:11б,tariff_match_fixed
+11б,informatics,инфор,D5,P2,P173,False,informatics,unverified:11б:informatics,unverified:11б,unresolved_fixed
+11б,chemistry,химия,D5,P3,P174,False,chemistry,T023,proxy:chemistry,tariff_match_movable
+11б,history,тарих,D5,P4,P175,False,history,T037,unverified:11б,tariff_match_movable
+11б,math,матем,D5,P5,P176,False,math,T034,unverified:11б,tariff_match_movable
+11б,biology,биолог,D5,P6,P177,False,biology,T025,proxy:biology,tariff_match_movable
+11в,military,БӘД,D1,P1,Q144,False,military,T016,unverified:11в,tariff_match_fixed
+11в,history,тарих,D1,P2,Q145,False,history,T026,unverified:11в,tariff_match_movable
+11в,math,матем,D1,P3,Q146,False,math,T031,unverified:11в,tariff_match_movable
+11в,kazakh,қазақ т,D1,P4,Q147,False,kazakh,T002,unverified:11в,tariff_match_movable
+11в,physics,физика,D1,P5,Q148,False,physics,T008,proxy:physics,tariff_match_movable
+11в,biology,биолог,D1,P6,Q149,False,biology,T024,proxy:biology,tariff_match_movable
+11в,kazakh,қазақ т,D2,P1,Q151,False,kazakh,T002,unverified:11в,tariff_match_movable
+11в,english,ағыл,D2,P2,Q152,False,english,unverified:11в:english,unverified:11в,unresolved_fixed
+11в,math,матем,D2,P3,Q153,False,math,T031,unverified:11в,tariff_match_movable
+11в,history,тарих,D2,P4,Q154,False,history,T026,unverified:11в,tariff_match_movable
+11в,informatics,информ,D2,P5,Q155,False,informatics,unverified:11в:informatics,unverified:11в,unresolved_fixed
+11в,russian,орыс т,D2,P6,Q156,False,russian,T028,unverified:11в,tariff_match_movable
+11в,pe,дене,D2,P7,Q157,False,pe,T013,unverified:11в,tariff_match_fixed
+11в,informatics,информ,D3,P1,Q158,False,informatics,unverified:11в:informatics,unverified:11в,unresolved_fixed
+11в,pe,дене,D3,P2,Q159,False,pe,T013,unverified:11в,tariff_match_fixed
+11в,chemistry,химия,D3,P3,Q160,False,chemistry,T023,proxy:chemistry,tariff_match_movable
+11в,math,матем,D3,P4,Q161,False,math,T031,unverified:11в,tariff_match_movable
+11в,physics,физика,D3,P5,Q162,False,physics,T008,proxy:physics,tariff_match_movable
+11в,geography,геогр,D3,P6,Q163,False,geography,T038,unverified:11в,tariff_match_movable
+11в,math,матем(с),D3,P7,Q164,True,math_special,unverified:11в:math_special,unverified:11в,unresolved_fixed
+11в,pe,дене,D4,P1,Q165,False,pe,T013,unverified:11в,tariff_match_fixed
+11в,geography,геогр,D4,P2,Q166,False,geography,T038,unverified:11в,tariff_match_movable
+11в,math,матем,D4,P3,Q167,False,math,T031,unverified:11в,tariff_match_movable
+11в,history,тарих,D4,P4,Q168,False,history,T026,unverified:11в,tariff_match_movable
+11в,kazakh,қазақ т,D4,P5,Q169,False,kazakh,T002,unverified:11в,tariff_match_movable
+11в,english,ағыл,D4,P6,Q170,False,english,unverified:11в:english,unverified:11в,unresolved_fixed
+11в,math,матем(с),D4,P7,Q171,True,math_special,unverified:11в:math_special,unverified:11в,unresolved_fixed
+11в,physics,физика,D5,P1,Q172,False,physics,T008,proxy:physics,tariff_match_movable
+11в,russian,орыс т,D5,P2,Q173,False,russian,T028,unverified:11в,tariff_match_movable
+11в,math,матем,D5,P3,Q174,False,math,T031,unverified:11в,tariff_match_movable
+11в,history,тарих,D5,P4,Q175,False,history,T026,unverified:11в,tariff_match_movable
+11в,biology,биолог,D5,P5,Q176,False,biology,T024,proxy:biology,tariff_match_movable
+11в,chemistry,химия,D5,P6,Q177,False,chemistry,T023,proxy:chemistry,tariff_match_movable

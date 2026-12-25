@@ -1,0 +1,48 @@
+permute transformed problem using random seed 17
+presolving:
+(round 1, fast)       450 del vars, 427 del conss, 0 add conss, 123 chg bounds, 0 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 6836 clqs, 0 implints
+(round 2, fast)       548 del vars, 780 del conss, 0 add conss, 123 chg bounds, 0 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 6970 clqs, 0 implints
+(round 3, medium)     607 del vars, 780 del conss, 0 add conss, 123 chg bounds, 0 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 6906 clqs, 0 implints
+(round 4, fast)       612 del vars, 844 del conss, 0 add conss, 123 chg bounds, 0 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 6906 clqs, 0 implints
+(round 5, exhaustive) 612 del vars, 851 del conss, 0 add conss, 123 chg bounds, 7 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 6906 clqs, 0 implints
+(round 6, exhaustive) 612 del vars, 851 del conss, 0 add conss, 123 chg bounds, 7 chg sides, 0 chg coeffs, 7397 upgd conss, 0 impls, 6906 clqs, 0 implints
+(round 7, medium)     612 del vars, 881 del conss, 210 add conss, 123 chg bounds, 217 chg sides, 1470 chg coeffs, 7397 upgd conss, 0 impls, 7115 clqs, 0 implints
+   (5.7s) probing: 1000/26996 (3.7%) - 0 fixings, 0 aggregations, 108495 implications, 0 bound changes
+   (5.7s) probing: 1001/26996 (3.7%) - 0 fixings, 0 aggregations, 108606 implications, 0 bound changes
+   (5.7s) probing aborted: 1000/1000 successive useless probings
+   Deactivated symmetry handling methods, since SCIP was built without symmetry detector (SYM=none).
+   Deactivated symmetry handling methods, since SCIP was built without symmetry detector (SYM=none).
+presolving (8 rounds: 8 fast, 5 medium, 3 exhaustive):
+ 612 deleted vars, 881 deleted constraints, 210 added constraints, 123 tightened bounds, 0 added holes, 217 changed sides, 1470 changed coefficients
+ 0 implications, 61591 cliques, 0 implied integral variables (0 bin, 0 int, 0 cont)
+presolved problem has 26996 variables (26996 bin, 0 int, 0 cont) and 7649 constraints
+    461 constraints of type <knapsack>
+   7116 constraints of type <setppc>
+     72 constraints of type <linear>
+transformed objective value is always integral (scale: 1)
+Presolving Time: 5.68
+
+ time | node  | left  |LP iter|LP it/n|mem/heur|mdpt |vars |cons |rows |cuts |sepa|confs|strbr|  dualbound   | primalbound  |  gap   | compl. 
+ 12.0s|     1 |     0 | 13425 |     - |   166M |   0 |  26k|7697 |7649 |   0 |  0 |  59 |   0 | 0.000000e+00 |      --      |    Inf | unknown
+ 28.5s|     1 |     0 | 35678 |     - |   178M |   0 |  26k|7697 |7663 |  67 |  1 |  60 |   0 | 0.000000e+00 |      --      |    Inf | unknown
+ 44.8s|     1 |     0 | 50078 |     - |   179M |   0 |  26k|7679 |7632 | 110 |  2 |  61 |   0 | 0.000000e+00 |      --      |    Inf | unknown
+ 60.0s|     1 |     0 | 64662 |     - |   181M |   0 |  26k|7627 |7634 | 136 |  3 |  62 |   0 | 0.000000e+00 |      --      |    Inf | unknown
+ 78.9s|     1 |     0 | 79654 |     - |   183M |   0 |  26k|7610 |7637 | 158 |  4 |  63 |   0 | 0.000000e+00 |      --      |    Inf | unknown
+ 94.0s|     1 |     0 | 94281 |     - |   186M |   0 |  26k|7603 |7668 | 197 |  5 |  65 |   0 | 0.000000e+00 |      --      |    Inf | unknown
+  113s|     1 |     0 |109385 |     - |   188M |   0 |  26k|7596 |7704 | 233 |  6 |  66 |   0 | 0.000000e+00 |      --      |    Inf | unknown
+  126s|     1 |     0 |123830 |     - |   190M |   0 |  26k|7598 |7734 | 263 |  7 |  68 |   0 | 0.000000e+00 |      --      |    Inf | unknown
+  138s|     1 |     0 |138462 |     - |   191M |   0 |  26k|7598 |7779 | 308 |  8 |  68 |   0 | 0.000000e+00 |      --      |    Inf | unknown
+  154s|     1 |     0 |152927 |     - |   193M |   0 |  26k|7599 |7809 | 338 |  9 |  69 |   0 | 0.000000e+00 |      --      |    Inf | unknown
+  170s|     1 |     0 |167596 |     - |   193M |   0 |  26k|7600 |7837 | 366 | 10 |  70 |   0 | 0.000000e+00 |      --      |    Inf | unknown
+  190s|     1 |     0 |181706 |     - |   194M |   0 |  26k|7601 |7828 | 384 | 11 |  71 |   0 | 0.000000e+00 |      --      |    Inf | unknown
+  211s|     1 |     2 |192060 |     - |   195M |   0 |  26k|7532 |7828 | 384 | 11 |  72 |  19 | 0.000000e+00 |      --      |    Inf | unknown
+o 289s|    11 |    12 |265038 |8333.2 |objpscos|   5 |  26k|7542 |7547 | 384 |  1 |  87 |  19 | 0.000000e+00 | 0.000000e+00 |   0.00%| unknown
+
+SCIP Status        : problem is solved [optimal solution found]
+Solving Time (sec) : 289.47
+Solving Nodes      : 11
+Primal Bound       : +0.00000000000000e+00 (1 solutions)
+Dual Bound         : +0.00000000000000e+00
+Gap                : 0.00 %
+{"native_status": "OPTIMAL", "validation_status": "VALID", "F": "50945057/188422500", "solve_time": 263.1133435249976}
+{'implicit_admissible_q_count': 47460, 'actual_q_variables': 0, 'formulation': 'synchronized_groups_v3', 'group_assignment_count': 210, 'variables': 27510, 'constraints': 8320, 'scale': {'Q': 100, 'U': '2261070000', 'coefficients': [2457, 240900, 4159540], 'component_upper_bounds': [310800, 3108, 180], 'W': 1554, 'Mmax': 2, 'J': 180}, 'hint_count': 0, 'build_time': 0.23735631599993212, 'start_at_first_period': True, 'start_at_first_period_constraints': 30, 'native_status': 'OPTIMAL', 'status_code': 0, 'first_solution_time': None, 'raw_objective': None, 'beta': None, 'workers': 1, 'requested_workers': 1, 'effective_workers': None, 'solver_seed': 17, 'time_limit': 600.0, 'binary_export_tolerance': 1e-06, 'thread_setting_accepted': True, 'configured_workers': 1, 'thread_setting_error': None, 'parameters': 'randomization/randomseedshift = 17\nrandomization/permutationseed = 17\nrandomization/lpseed = 17\nlimits/gap = 0\nlimits/absgap = 0\nnumerics/feastol = 1e-6\nparallel/minnthreads = 1\nlimits/solutions = 1', 'feasibility_tolerance': 1e-06, 'first_solution_note': 'MPSolver does not expose first-incumbent timing; kept null', 'solve_time': 263.1133435249976, 'solve_wall_time': 263.11344701800044, 'export_time': 0.02574384900071891}

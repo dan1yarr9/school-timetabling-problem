@@ -1,0 +1,53 @@
+{
+  "implicit_admissible_q_count": 3024000,
+  "actual_q_variables": 0,
+  "formulation": "synchronized_groups_v3",
+  "group_assignment_count": 840,
+  "variables": 404880,
+  "constraints": 33160,
+  "scale": {
+    "Q": 100,
+    "U": "9044280000",
+    "coefficients": [
+      2457,
+      240900,
+      4159540
+    ],
+    "component_upper_bounds": [
+      1243200,
+      12432,
+      720
+    ],
+    "W": 6216,
+    "Mmax": 2,
+    "J": 720
+  },
+  "hint_count": 0,
+  "build_time": 2.3105294110000614,
+  "native_status": "NOT_SOLVED",
+  "status_code": 6,
+  "first_solution_time": null,
+  "raw_objective": null,
+  "beta": null,
+  "workers": 1,
+  "requested_workers": 1,
+  "effective_workers": null,
+  "solver_seed": 17,
+  "time_limit": 600.0,
+  "binary_export_tolerance": 1e-06,
+  "thread_setting_accepted": true,
+  "configured_workers": 1,
+  "thread_setting_error": null,
+  "parameters": "randomization/randomseedshift = 17\nrandomization/permutationseed = 17\nrandomization/lpseed = 17\nlimits/gap = 0\nlimits/absgap = 0\nnumerics/feastol = 1e-6\nparallel/minnthreads = 1\nlimits/solutions = 1",
+  "feasibility_tolerance": 1e-06,
+  "first_solution_note": "MPSolver does not expose first-incumbent timing; kept null",
+  "solve_time": 600.6591214930004,
+  "solve_wall_time": 600.6591639219996,
+  "input_hash": "1471d5a09a863a1ae05676f557d851e4f1f5cc0d1a66bee96b7ec5c1432d403e",
+  "backend": "SCIP",
+  "mode": "baseline",
+  "model_version": "synchronized-groups-3.0.0",
+  "python": "3.14.2",
+  "ortools": "9.15.6755",
+  "validation_status": "NO_SOLUTION"
+}

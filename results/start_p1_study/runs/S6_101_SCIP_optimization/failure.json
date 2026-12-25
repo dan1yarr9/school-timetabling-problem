@@ -1,0 +1,6 @@
+{
+  "native_status": "NOT_SOLVED",
+  "validation_status": "NO_SOLUTION",
+  "solve_time": 551.4781877979985,
+  "reason": "No feasible timetable was exported within this run budget; no infeasibility proof is inferred."
+}

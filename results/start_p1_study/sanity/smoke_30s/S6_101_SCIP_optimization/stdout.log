@@ -1,0 +1,38 @@
+permute transformed problem using random seed 17
+presolving:
+(round 1, fast)       450 del vars, 413 del conss, 0 add conss, 112 chg bounds, 0 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 6835 clqs, 0 implints
+(round 2, fast)       564 del vars, 780 del conss, 0 add conss, 112 chg bounds, 0 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 6970 clqs, 0 implints
+(round 3, medium)     624 del vars, 780 del conss, 0 add conss, 112 chg bounds, 0 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 6905 clqs, 0 implints
+(round 4, fast)       628 del vars, 845 del conss, 0 add conss, 112 chg bounds, 0 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 6905 clqs, 0 implints
+(round 5, exhaustive) 628 del vars, 849 del conss, 0 add conss, 112 chg bounds, 4 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 6905 clqs, 0 implints
+(round 6, exhaustive) 628 del vars, 849 del conss, 0 add conss, 112 chg bounds, 4 chg sides, 0 chg coeffs, 7939 upgd conss, 0 impls, 6905 clqs, 0 implints
+(round 7, medium)     629 del vars, 879 del conss, 210 add conss, 112 chg bounds, 215 chg sides, 1471 chg coeffs, 7939 upgd conss, 0 impls, 7114 clqs, 0 implints
+   (0.3s) sparsify aborted: 752/92324 (0.8%) nonzeros canceled - in total 752 canceled nonzeros, 2256 changed coefficients, 0 added nonzeros
+(round 8, exhaustive) 629 del vars, 879 del conss, 210 add conss, 112 chg bounds, 215 chg sides, 3727 chg coeffs, 7939 upgd conss, 0 impls, 7114 clqs, 0 implints
+   (1.7s) probing: 1000/27175 (3.7%) - 0 fixings, 0 aggregations, 108552 implications, 0 bound changes
+   (1.7s) probing: 1001/27175 (3.7%) - 0 fixings, 0 aggregations, 108658 implications, 0 bound changes
+   (1.7s) probing aborted: 1000/1000 successive useless probings
+   Deactivated symmetry handling methods, since SCIP was built without symmetry detector (SYM=none).
+   Deactivated symmetry handling methods, since SCIP was built without symmetry detector (SYM=none).
+presolving (9 rounds: 9 fast, 6 medium, 4 exhaustive):
+ 629 deleted vars, 879 deleted constraints, 210 added constraints, 113 tightened bounds, 0 added holes, 215 changed sides, 3727 changed coefficients
+ 0 implications, 72271 cliques, 0 implied integral variables (0 bin, 0 int, 0 cont)
+presolved problem has 27205 variables (27175 bin, 0 int, 30 cont) and 8251 constraints
+    644 constraints of type <knapsack>
+   7115 constraints of type <setppc>
+    132 constraints of type <linear>
+    360 constraints of type <logicor>
+Presolving Time: 1.71
+
+ time | node  | left  |LP iter|LP it/n|mem/heur|mdpt |vars |cons |rows |cuts |sepa|confs|strbr|  dualbound   | primalbound  |  gap   | compl. 
+ 14.0s|     1 |     0 | 47996 |     - |   179M |   0 |  27k|8288 |8251 |   0 |  0 |  47 |   0 | 3.703306e+08 |      --      |    Inf | unknown
+ 30.0s|     1 |     0 | 91338 |     - |   192M |   0 |  27k|8288 |8268 | 158 |  1 |  48 |   0 | 3.722465e+08 |      --      |    Inf | unknown
+(node 1) LP solver hit time limit in LP 22 -- using pseudo solution instead
+
+SCIP Status        : solving was interrupted [time limit reached]
+Solving Time (sec) : 30.00
+Solving Nodes      : 1
+Primal Bound       : +1.00000000000000e+20 (0 solutions)
+Dual Bound         : +3.72246529333333e+08
+Gap                : infinite
+{"native_status": "NOT_SOLVED", "validation_status": "NO_SOLUTION", "F": null, "solve_time": 30.01759459599998}

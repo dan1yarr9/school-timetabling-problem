@@ -1,0 +1,27 @@
+name: Research integrity
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.12', '3.14']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python -m pytest
+      - run: python run.py verify-evidence
+      - run: python scripts/check_offline.py
+      - run: npm ci --prefix frontend
+      - run: npm run check --prefix frontend
+      - run: npm test --prefix frontend
+      - run: python scripts/build_frontend.py

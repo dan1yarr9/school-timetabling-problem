@@ -1,0 +1,41 @@
+permute transformed problem using random seed 17
+presolving:
+(round 1, fast)       450 del vars, 413 del conss, 0 add conss, 112 chg bounds, 0 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 6835 clqs, 0 implints
+(round 2, fast)       564 del vars, 780 del conss, 0 add conss, 112 chg bounds, 0 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 6970 clqs, 0 implints
+(round 3, medium)     624 del vars, 780 del conss, 0 add conss, 112 chg bounds, 0 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 6905 clqs, 0 implints
+(round 4, fast)       628 del vars, 845 del conss, 0 add conss, 112 chg bounds, 0 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 6905 clqs, 0 implints
+(round 5, exhaustive) 628 del vars, 849 del conss, 0 add conss, 112 chg bounds, 4 chg sides, 0 chg coeffs, 0 upgd conss, 0 impls, 6905 clqs, 0 implints
+(round 6, exhaustive) 628 del vars, 849 del conss, 0 add conss, 112 chg bounds, 4 chg sides, 0 chg coeffs, 7939 upgd conss, 0 impls, 6905 clqs, 0 implints
+(round 7, medium)     629 del vars, 879 del conss, 210 add conss, 112 chg bounds, 215 chg sides, 1471 chg coeffs, 7939 upgd conss, 0 impls, 7114 clqs, 0 implints
+   (1.3s) sparsify aborted: 752/92324 (0.8%) nonzeros canceled - in total 752 canceled nonzeros, 2256 changed coefficients, 0 added nonzeros
+(round 8, exhaustive) 629 del vars, 879 del conss, 210 add conss, 112 chg bounds, 215 chg sides, 3727 chg coeffs, 7939 upgd conss, 0 impls, 7114 clqs, 0 implints
+   (3.8s) probing: 1000/27175 (3.7%) - 0 fixings, 0 aggregations, 108552 implications, 0 bound changes
+   (3.8s) probing: 1001/27175 (3.7%) - 0 fixings, 0 aggregations, 108658 implications, 0 bound changes
+   (3.8s) probing aborted: 1000/1000 successive useless probings
+   Deactivated symmetry handling methods, since SCIP was built without symmetry detector (SYM=none).
+   Deactivated symmetry handling methods, since SCIP was built without symmetry detector (SYM=none).
+presolving (9 rounds: 9 fast, 6 medium, 4 exhaustive):
+ 629 deleted vars, 879 deleted constraints, 210 added constraints, 113 tightened bounds, 0 added holes, 215 changed sides, 3727 changed coefficients
+ 0 implications, 72271 cliques, 0 implied integral variables (0 bin, 0 int, 0 cont)
+presolved problem has 27205 variables (27175 bin, 0 int, 30 cont) and 8251 constraints
+    644 constraints of type <knapsack>
+   7115 constraints of type <setppc>
+    132 constraints of type <linear>
+    360 constraints of type <logicor>
+Presolving Time: 3.07
+
+ time | node  | left  |LP iter|LP it/n|mem/heur|mdpt |vars |cons |rows |cuts |sepa|confs|strbr|  dualbound   | primalbound  |  gap   | compl. 
+ 20.4s|     1 |     0 | 47996 |     - |   179M |   0 |  27k|8288 |8251 |   0 |  0 |  47 |   0 | 3.703306e+08 |      --      |    Inf | unknown
+ 43.1s|     1 |     0 | 94776 |     - |   192M |   0 |  27k|8288 |8268 | 158 |  1 |  48 |   0 | 4.259553e+08 |      --      |    Inf | unknown
+(node 1) numerical troubles in LP 32 -- unresolved
+(node 1) unresolved numerical troubles in LP 32 -- using pseudo solution instead (loop 1)
+  207s|     1 |     2 |513613 |     - |   192M |   0 |  27k|8250 |8268 | 158 |  1 |  49 |   0 | 4.259553e+08 |      --      |    Inf | unknown
+
+SCIP Status        : solving was interrupted [time limit reached]
+Solving Time (sec) : 300.00
+Solving Nodes      : 4
+Primal Bound       : +1.00000000000000e+20 (0 solutions)
+Dual Bound         : +4.25955341000000e+08
+Gap                : infinite
+{"native_status": "NOT_SOLVED", "validation_status": "NO_SOLUTION", "F": null, "solve_time": 273.76030031999835}
+{'implicit_admissible_q_count': 47460, 'actual_q_variables': 0, 'formulation': 'synchronized_groups_v3', 'group_assignment_count': 210, 'variables': 27720, 'constraints': 8920, 'scale': {'Q': 100, 'U': '2261070000', 'coefficients': [2457, 240900, 4159540], 'component_upper_bounds': [310800, 3108, 180], 'W': 1554, 'Mmax': 2, 'J': 180}, 'hint_count': 0, 'build_time': 0.3036952439997549, 'start_at_first_period': True, 'start_at_first_period_constraints': 30, 'native_status': 'NOT_SOLVED', 'status_code': 6, 'first_solution_time': None, 'raw_objective': None, 'beta': 0.0, 'workers': 1, 'requested_workers': 1, 'effective_workers': None, 'solver_seed': 17, 'time_limit': 300.0, 'binary_export_tolerance': 1e-06, 'thread_setting_accepted': True, 'configured_workers': 1, 'thread_setting_error': None, 'parameters': 'randomization/randomseedshift = 17\nrandomization/permutationseed = 17\nrandomization/lpseed = 17\nlimits/gap = 0\nlimits/absgap = 0\nnumerics/feastol = 1e-6\nparallel/minnthreads = 1', 'feasibility_tolerance': 1e-06, 'first_solution_note': 'MPSolver does not expose first-incumbent timing; kept null', 'solve_time': 273.76030031999835, 'solve_wall_time': 273.7605408339987}
